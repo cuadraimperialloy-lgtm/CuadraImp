@@ -360,11 +360,11 @@
           "uploadedAt": "2026-10-01T12:00:00Z"
         }
       ],
-      "status": "available",
+      "status": "sold",
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 4,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-12-04T21:50:00Z"
     },
     {
       "id": "horse-ulke",
@@ -457,8 +457,8 @@
       "level": null,
       "bloodlineEs": "Padre: Hielke 530 (AAA) · Madre: Geartsje 'fan Great Beckum' (Ster) · Abuelo directo destacado: Jurre 495 (Sport-Elite AAA).",
       "bloodlineEn": "Sire: Hielke 530 (AAA) · Dam: Geartsje 'fan Great Beckum' (Ster) · Featured maternal grandsire: Jurre 495 (Sport-Elite AAA).",
-      "descriptionEs": "Frisón europeo macho entero disponible (CEDIS: En tránsito), con registro KFPS 202401948 y Full Paper (Sí). Nacido el 2024-04-27. Microchip: •••• 4880.",
-      "descriptionEn": "European Friesian stallion available (in transit), with KFPS registration 202401948 and Full Paper (Yes). Born 2024-04-27. Microchip: •••• 4880.",
+      "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202401948 y Full Paper (Sí). Nacido el 2024-04-27. Microchip: •••• 4880.",
+      "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202401948 and Full Paper (Yes). Born 2024-04-27. Microchip: •••• 4880.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -485,11 +485,11 @@
           "uploadedAt": "2026-10-01T12:00:00Z"
         }
       ],
-      "status": "en_route",
+      "status": "available",
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 6,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z"
     },
     {
       "id": "horse-youp-grinse",
@@ -512,8 +512,8 @@
       "level": null,
       "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Auke Wendela (Sport) · Abuelo directo destacado: Bartele 472 (Sport AAA).",
       "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Auke Wendela (Sport) · Featured maternal grandsire: Bartele 472 (Sport AAA).",
-      "descriptionEs": "Frisón europeo macho entero disponible (CEDIS: En tránsito), con registro KFPS 202301185. Nacido el 2023-03-25. Microchip: •••• 3789.",
-      "descriptionEn": "European Friesian stallion available (in transit), with KFPS registration 202301185. Born 2023-03-25. Microchip: •••• 3789.",
+      "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202301185. Nacido el 2023-03-25. Microchip: •••• 3789.",
+      "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202301185. Born 2023-03-25. Microchip: •••• 3789.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -540,11 +540,11 @@
           "uploadedAt": "2026-10-01T12:00:00Z"
         }
       ],
-      "status": "en_route",
+      "status": "available",
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 7,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z"
     },
     {
       "id": "horse-yuma",
@@ -567,8 +567,8 @@
       "level": null,
       "bloodlineEs": "Padre: Epke 474 (Sport-Elite AAA) · Madre: Akkelyn K. · Abuelo directo destacado: Beart 411 (Sport Pref).",
       "bloodlineEn": "Sire: Epke 474 (Sport-Elite AAA) · Dam: Akkelyn K. · Featured maternal grandsire: Beart 411 (Sport Pref).",
-      "descriptionEs": "Frisón europeo macho entero disponible (CEDIS: En tránsito), con registro KFPS 202302533. Nacido el 2023-05-19. Microchip: •••• 2479.",
-      "descriptionEn": "European Friesian stallion available (in transit), with KFPS registration 202302533. Born 2023-05-19. Microchip: •••• 2479.",
+      "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202302533. Nacido el 2023-05-19. Microchip: •••• 2479.",
+      "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202302533. Born 2023-05-19. Microchip: •••• 2479.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -595,11 +595,11 @@
           "uploadedAt": "2026-10-01T12:00:00Z"
         }
       ],
-      "status": "en_route",
+      "status": "available",
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 8,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z"
     },
     {
       "id": "horse-youp-fan-vdv",
@@ -622,8 +622,8 @@
       "level": null,
       "bloodlineEs": "Padre: Boet 516 (Sport AAA) · Madre: Wietsche R · Abuelo directo destacado: Jouwe 485 (Sport AAA).",
       "bloodlineEn": "Sire: Boet 516 (Sport AAA) · Dam: Wietsche R · Featured maternal grandsire: Jouwe 485 (Sport AAA).",
-      "descriptionEs": "Frisón europeo macho entero disponible (CEDIS: En tránsito), con registro KFPS 202300131. Nacido el 2023-02-16. Microchip: •••• 8083.",
-      "descriptionEn": "European Friesian stallion available (in transit), with KFPS registration 202300131. Born 2023-02-16. Microchip: •••• 8083.",
+      "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202300131. Nacido el 2023-02-16. Microchip: •••• 8083.",
+      "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202300131. Born 2023-02-16. Microchip: •••• 8083.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -650,11 +650,11 @@
           "uploadedAt": "2026-10-01T12:00:00Z"
         }
       ],
-      "status": "en_route",
+      "status": "available",
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 9,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z"
     },
     {
       "id": "horse-sultan",
@@ -988,6 +988,46 @@
       "published": true,
       "sortOrder": 14,
       "updatedAt": "2026-11-13T18:00:00Z"
+    },
+    {
+      "id": "horse-ysbrandt",
+      "name": "Ysbrandt fan de Windhoeve",
+      "slug": "ysbrandt",
+      "code": "YSB",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2023-02-12",
+      "heightM": null,
+      "registrationNumber": "202300089",
+      "microchip": "3363",
+      "fullPaper": true,
+      "sire": "Teun 505 (Sport AAA)",
+      "damsire": "Stendert 447 (Sport AAA)",
+      "dam": "Nanine Ven (Kroon Sport AA)",
+      "showDam": true,
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo directo destacado: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Featured maternal grandsire: Stendert 447 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero (Estado: Vendido) con registro KFPS 202300089 y Full Paper (Sí). Nacido el 2023-02-12. Microchip: •••• 3363.",
+      "descriptionEn": "European Friesian stallion (Status: Sold) with KFPS registration 202300089 and Full Paper (Yes). Born 2023-02-12. Microchip: •••• 3363.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/brand/Logotipo_Cuadra_Imperial_Loy_isotipo_degradado.svg",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [],
+      "status": "sold",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 15,
+      "updatedAt": "2026-12-04T21:50:00Z"
     }
   ],
   "leads": [
