@@ -520,12 +520,42 @@
       "internalPriceUsd": null,
       "showFromPriceInCatalog": false,
       "coverPhoto": "/images/horses/Youp Grinse/Youp Grinse_1.jpeg",
-      "hoverPhoto": null,
+      "hoverPhoto": "/images/horses/Youp Grinse/Youp Grinse_2.jpeg",
       "gallery": [
         {
           "url": "/images/horses/Youp Grinse/Youp Grinse_1.jpeg",
           "altEs": "Youp Grinse, frisón europeo (Teun 505 x Bartele 472)",
           "altEn": "Youp Grinse, European Friesian (Teun 505 x Bartele 472)"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_2.jpeg",
+          "altEs": "Youp Grinse, perfil lateral en Zapotlanejo",
+          "altEn": "Youp Grinse, side profile in Zapotlanejo"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_3.jpeg",
+          "altEs": "Youp Grinse, conformación lateral",
+          "altEn": "Youp Grinse, side conformation"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_4.jpeg",
+          "altEs": "Youp Grinse en cuadra",
+          "altEn": "Youp Grinse in the stable"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_5.jpeg",
+          "altEs": "Youp Grinse, perfil izquierdo",
+          "altEn": "Youp Grinse, left profile"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_6.jpeg",
+          "altEs": "Youp Grinse, vista general",
+          "altEn": "Youp Grinse, full view"
+        },
+        {
+          "url": "/images/horses/Youp Grinse/Youp Grinse_7.jpeg",
+          "altEs": "Youp Grinse, medición de alzada a la cruz",
+          "altEn": "Youp Grinse, withers height measurement"
         }
       ],
       "mainVideo": "/images/horses/Youp Grinse/Youp Grinse_Trote.mp4",
@@ -1017,17 +1047,117 @@
       "internalPriceMxn": null,
       "internalPriceUsd": null,
       "showFromPriceInCatalog": false,
-      "coverPhoto": "/brand/Logotipo_Cuadra_Imperial_Loy_isotipo_degradado.svg",
-      "hoverPhoto": null,
-      "gallery": [],
-      "mainVideo": null,
-      "videoPoster": null,
-      "privateDocuments": [],
+      "coverPhoto": "/images/horses/Ysbrandt/Ysbrandt_2.jpeg",
+      "hoverPhoto": "/images/horses/Ysbrandt/Ysbrandt_1.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Ysbrandt/Ysbrandt_2.jpeg",
+          "altEs": "Ysbrandt fan de Windhoeve, frisón europeo KFPS Full Paper (Vendido)",
+          "altEn": "Ysbrandt fan de Windhoeve, European KFPS Full Paper Friesian (Sold)"
+        },
+        {
+          "url": "/images/horses/Ysbrandt/Ysbrandt_1.jpeg",
+          "altEs": "Ysbrandt fan de Windhoeve, perfil completo en cuadra",
+          "altEn": "Ysbrandt fan de Windhoeve, full profile at the stable"
+        }
+      ],
+      "mainVideo": "/images/horses/Ysbrandt/Ysbrandt_Trote.mp4",
+      "videoPoster": "/images/horses/Ysbrandt/Ysbrandt_2.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ysb-1",
+          "type": "passport",
+          "labelEs": "Pasaporte Full Paper KFPS (#202300089)",
+          "labelEn": "Full Paper KFPS Passport (#202300089)",
+          "filename": "Ysbrandt_KFPS_202300089.pdf",
+          "uploadedAt": "2026-12-04T22:14:00Z"
+        }
+      ],
       "status": "sold",
       "estimatedArrivalDate": null,
-      "published": false,
+      "published": true,
       "sortOrder": 15,
-      "updatedAt": "2026-12-04T21:50:00Z"
+      "updatedAt": "2026-12-04T22:14:00Z"
+    },
+    {
+      "id": "horse-baron",
+      "name": "Baron fan de Windhoeve",
+      "slug": "baron",
+      "code": "BAR",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2024-05-17",
+      "heightM": null,
+      "registrationNumber": "202402250",
+      "microchip": "982",
+      "fullPaper": false,
+      "sire": "Teun 505 (Sport AAA)",
+      "damsire": "Stendert 447 (Sport AAA)",
+      "dam": "Nanine Ven (Kroon Sport AA)",
+      "showDam": true,
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo directo destacado: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Featured maternal grandsire: Stendert 447 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202402250. Nacido el 2024-05-17. Microchip: •••• 982.",
+      "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202402250. Born 2024-05-17. Microchip: •••• 982.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Baron/Baron_1.jpeg",
+      "hoverPhoto": "/images/horses/Baron/Baron_6.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Baron/Baron_1.jpeg",
+          "altEs": "Baron fan de Windhoeve, frisón europeo (Teun 505 x Stendert 447) en Cuadra Imperial Loy",
+          "altEn": "Baron fan de Windhoeve, European Friesian (Teun 505 x Stendert 447) at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Baron/Baron_6.jpeg",
+          "altEs": "Baron fan de Windhoeve, perfil izquierdo",
+          "altEn": "Baron fan de Windhoeve, left profile"
+        },
+        {
+          "url": "/images/horses/Baron/Baron_4.jpeg",
+          "altEs": "Baron fan de Windhoeve en postura",
+          "altEn": "Baron fan de Windhoeve in stance"
+        },
+        {
+          "url": "/images/horses/Baron/Baron_2.jpeg",
+          "altEs": "Baron fan de Windhoeve, conformación lateral",
+          "altEn": "Baron fan de Windhoeve, side conformation"
+        },
+        {
+          "url": "/images/horses/Baron/Baron_3.jpeg",
+          "altEs": "Baron fan de Windhoeve en cuadra",
+          "altEn": "Baron fan de Windhoeve at the stable"
+        },
+        {
+          "url": "/images/horses/Baron/Baron_5.jpeg",
+          "altEs": "Baron fan de Windhoeve, vista general",
+          "altEn": "Baron fan de Windhoeve, full view"
+        }
+      ],
+      "mainVideo": "/images/horses/Baron/Baron_Trote.mp4",
+      "videoPoster": "/images/horses/Baron/Baron_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-bar-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202402250)",
+          "labelEn": "KFPS Registration (#202402250)",
+          "filename": "Baron_KFPS_202402250.pdf",
+          "uploadedAt": "2026-12-04T22:14:00Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 16,
+      "updatedAt": "2026-12-04T22:14:00Z"
     }
   ],
   "leads": [
