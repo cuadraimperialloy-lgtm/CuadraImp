@@ -465,12 +465,37 @@
       "internalPriceUsd": null,
       "showFromPriceInCatalog": false,
       "coverPhoto": "/images/horses/Brian Brobbey/Brian Brobbey_1.jpeg",
-      "hoverPhoto": null,
+      "hoverPhoto": "/images/horses/Brian Brobbey/Brian Brobbey_2.jpeg",
       "gallery": [
         {
           "url": "/images/horses/Brian Brobbey/Brian Brobbey_1.jpeg",
           "altEs": "Brian Brobbey v.d. Schans, frisón Full Paper (Hielke 530 x Jurre 495)",
           "altEn": "Brian Brobbey v.d. Schans, Full Paper Friesian (Hielke 530 x Jurre 495)"
+        },
+        {
+          "url": "/images/horses/Brian Brobbey/Brian Brobbey_2.jpeg",
+          "altEs": "Brian Brobbey v.d. Schans, perfil lateral en Zapotlanejo",
+          "altEn": "Brian Brobbey v.d. Schans, side profile in Zapotlanejo"
+        },
+        {
+          "url": "/images/horses/Brian Brobbey/Brian Brobbey_3.jpeg",
+          "altEs": "Brian Brobbey v.d. Schans, postura de conformación",
+          "altEn": "Brian Brobbey v.d. Schans, conformation stance"
+        },
+        {
+          "url": "/images/horses/Brian Brobbey/Brian Brobbey_4.jpeg",
+          "altEs": "Brian Brobbey v.d. Schans en cuadra",
+          "altEn": "Brian Brobbey v.d. Schans at the stable"
+        },
+        {
+          "url": "/images/horses/Brian Brobbey/Brian Brobbey_5.jpeg",
+          "altEs": "Brian Brobbey v.d. Schans, perfil izquierdo",
+          "altEn": "Brian Brobbey v.d. Schans, left profile"
+        },
+        {
+          "url": "/images/horses/Brian Brobbey/Brian Brobbey_6.jpeg",
+          "altEs": "Brian Brobbey v.d. Schans, vista completa",
+          "altEn": "Brian Brobbey v.d. Schans, full view"
         }
       ],
       "mainVideo": "/images/horses/Brian Brobbey/Brian Brobbey_Trote.mp4",
@@ -605,12 +630,37 @@
       "internalPriceUsd": null,
       "showFromPriceInCatalog": false,
       "coverPhoto": "/images/horses/Yuma/Yuma_1.jpeg",
-      "hoverPhoto": null,
+      "hoverPhoto": "/images/horses/Yuma/Yuma_2.jpeg",
       "gallery": [
         {
           "url": "/images/horses/Yuma/Yuma_1.jpeg",
           "altEs": "Yuma van The Ranch, frisón europeo (Epke 474 x Beart 411)",
           "altEn": "Yuma van The Ranch, European Friesian (Epke 474 x Beart 411)"
+        },
+        {
+          "url": "/images/horses/Yuma/Yuma_2.jpeg",
+          "altEs": "Yuma van The Ranch, perfil lateral en Zapotlanejo",
+          "altEn": "Yuma van The Ranch, side profile in Zapotlanejo"
+        },
+        {
+          "url": "/images/horses/Yuma/Yuma_3.jpeg",
+          "altEs": "Yuma van The Ranch, conformación lateral",
+          "altEn": "Yuma van The Ranch, side conformation"
+        },
+        {
+          "url": "/images/horses/Yuma/Yuma_4.jpeg",
+          "altEs": "Yuma van The Ranch en cuadra",
+          "altEn": "Yuma van The Ranch at the stable"
+        },
+        {
+          "url": "/images/horses/Yuma/Yuma_5.jpeg",
+          "altEs": "Yuma van The Ranch, perfil derecho",
+          "altEn": "Yuma van The Ranch, right profile"
+        },
+        {
+          "url": "/images/horses/Yuma/Yuma_6.jpeg",
+          "altEs": "Yuma van The Ranch, vista general",
+          "altEn": "Yuma van The Ranch, full view"
         }
       ],
       "mainVideo": "/images/horses/Yuma/Yuma_Trote.mp4",
@@ -660,12 +710,37 @@
       "internalPriceUsd": null,
       "showFromPriceInCatalog": false,
       "coverPhoto": "/images/horses/Youp Fan/Youp Fan_1.jpeg",
-      "hoverPhoto": null,
+      "hoverPhoto": "/images/horses/Youp Fan/Youp Fan_2.jpeg",
       "gallery": [
         {
           "url": "/images/horses/Youp Fan/Youp Fan_1.jpeg",
           "altEs": "Youp fan VDV, caballo frisón europeo (Boet 516 x Jouwe 485)",
           "altEn": "Youp fan VDV, European Friesian horse (Boet 516 x Jouwe 485)"
+        },
+        {
+          "url": "/images/horses/Youp Fan/Youp Fan_2.jpeg",
+          "altEs": "Youp fan VDV, perfil en Zapotlanejo",
+          "altEn": "Youp fan VDV, profile in Zapotlanejo"
+        },
+        {
+          "url": "/images/horses/Youp Fan/Youp Fan_3.jpeg",
+          "altEs": "Youp fan VDV, postura de conformación",
+          "altEn": "Youp fan VDV, conformation stance"
+        },
+        {
+          "url": "/images/horses/Youp Fan/Youp Fan_4.jpeg",
+          "altEs": "Youp fan VDV en cuadra",
+          "altEn": "Youp fan VDV at the stable"
+        },
+        {
+          "url": "/images/horses/Youp Fan/Youp Fan_5.jpeg",
+          "altEs": "Youp fan VDV, perfil lateral",
+          "altEn": "Youp fan VDV, side profile"
+        },
+        {
+          "url": "/images/horses/Youp Fan/Youp Fan_6.jpeg",
+          "altEs": "Youp fan VDV, vista completa",
+          "altEn": "Youp fan VDV, full view"
         }
       ],
       "mainVideo": "/images/horses/Youp Fan/Youp Fan_Trote.mp4",
@@ -1158,6 +1233,77 @@
       "published": true,
       "sortOrder": 16,
       "updatedAt": "2026-12-04T22:14:00Z"
+    },
+    {
+      "id": "horse-hermano-sultan",
+      "name": "Hermano Sultán",
+      "slug": "hermano-sultan",
+      "code": "HSU",
+      "sex": null,
+      "type": "sale",
+      "origin": "Nacional",
+      "birthDate": null,
+      "heightM": null,
+      "registrationNumber": null,
+      "microchip": null,
+      "fullPaper": null,
+      "sire": null,
+      "damsire": null,
+      "dam": null,
+      "showDam": false,
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "",
+      "bloodlineEn": "",
+      "descriptionEs": "Ejemplar frisón nacional disponible en Cuadra Imperial Loy.",
+      "descriptionEn": "Mexican-born Friesian available at Cuadra Imperial Loy.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_1.jpeg",
+      "hoverPhoto": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_3.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_1.jpeg",
+          "altEs": "Hermano Sultán, ejemplar frisón nacional en Cuadra Imperial Loy",
+          "altEn": "Hermano Sultán, Mexican-born Friesian at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_3.jpeg",
+          "altEs": "Hermano Sultán, perfil lateral",
+          "altEn": "Hermano Sultán, side profile"
+        },
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_2.jpeg",
+          "altEs": "Hermano Sultán, postura de conformación",
+          "altEn": "Hermano Sultán, conformation stance"
+        },
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_4.jpeg",
+          "altEs": "Hermano Sultán en cuadra",
+          "altEn": "Hermano Sultán at the stable"
+        },
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_5.jpeg",
+          "altEs": "Hermano Sultán, vista lateral completa",
+          "altEn": "Hermano Sultán, full side view"
+        },
+        {
+          "url": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_6.jpeg",
+          "altEs": "Hermano Sultán, detalle de porte",
+          "altEn": "Hermano Sultán, carriage detail"
+        }
+      ],
+      "mainVideo": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_Trote.mp4",
+      "videoPoster": "/images/horses/Nacionales/Hermano Sultan/Hermano Sultan_1.jpeg",
+      "privateDocuments": [],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 17,
+      "updatedAt": "2026-12-04T22:24:00Z"
     }
   ],
   "leads": [
