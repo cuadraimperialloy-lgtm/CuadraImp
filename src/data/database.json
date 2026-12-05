@@ -29,7 +29,7 @@
       "type": "stud",
       "origin": "Holanda",
       "birthDate": "2023-04-10",
-      "heightM": 1.72,
+      "heightM": 1.76,
       "registrationNumber": "202301054",
       "microchip": "0814",
       "fullPaper": true,
@@ -43,8 +43,8 @@
       "level": null,
       "bloodlineEs": "Padre: Wolter 513 (AA) · Madre: Fopkje fan de Lege Geaën (Ster) · Abuelo directo destacado: Eise 489 (Sport-Elite AAA).",
       "bloodlineEn": "Sire: Wolter 513 (AA) · Dam: Fopkje fan de Lege Geaën (Ster) · Featured maternal grandsire: Eise 489 (Sport-Elite AAA).",
-      "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202301054, Full Paper (Sí), 2e premie y 1.72 m de alzada. Nacido el 2023-04-10. Microchip: •••• 0814.",
-      "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202301054, Full Paper (Yes), 2e premie and 1.72 m height. Born 2023-04-10. Microchip: •••• 0814.",
+      "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202301054, Full Paper (Sí), 2e premie y 1.76 m de alzada. Nacido el 2023-04-10. Microchip: •••• 0814.",
+      "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202301054, Full Paper (Yes), 2e premie and 1.76 m height. Born 2023-04-10. Microchip: •••• 0814.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -55,8 +55,8 @@
       "gallery": [
         {
           "url": "/images/horses/Yde/Yde_1.jpg",
-          "altEs": "Yde fan de Kamp, caballo frisón KFPS (1.72 m, Full Paper) en Cuadra Imperial Loy",
-          "altEn": "Yde fan de Kamp, KFPS Friesian horse (1.72 m, Full Paper) at Cuadra Imperial Loy"
+          "altEs": "Yde fan de Kamp, caballo frisón KFPS (1.76 m, Full Paper) en Cuadra Imperial Loy",
+          "altEn": "Yde fan de Kamp, KFPS Friesian horse (1.76 m, Full Paper) at Cuadra Imperial Loy"
         },
         {
           "url": "/images/horses/Yde/Yde_2.jpg",
@@ -204,7 +204,7 @@
       "type": "sale",
       "origin": "Holanda",
       "birthDate": "2023-05-29",
-      "heightM": 1.67,
+      "heightM": 1.68,
       "registrationNumber": "202302638",
       "microchip": "0525",
       "fullPaper": false,
@@ -216,8 +216,8 @@
       "level": null,
       "bloodlineEs": "Padre: Pier 448 (Sport AA) · Madre: Xante · Abuelo directo destacado: Beart 411 (Sport Pref).",
       "bloodlineEn": "Sire: Pier 448 (Sport AA) · Dam: Xante · Featured maternal grandsire: Beart 411 (Sport Pref).",
-      "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202302638 y 1.67 m de alzada. Nacido el 2023-05-29. Microchip: •••• 0525.",
-      "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202302638 and 1.67 m height. Born 2023-05-29. Microchip: •••• 0525.",
+      "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202302638 y 1.68 m de alzada. Nacido el 2023-05-29. Microchip: •••• 0525.",
+      "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202302638 and 1.68 m height. Born 2023-05-29. Microchip: •••• 0525.",
       "vetSummaryEs": "",
       "vetSummaryEn": "",
       "internalPriceMxn": null,
@@ -238,8 +238,8 @@
         },
         {
           "url": "/images/horses/Ykpe/Ykpe_3.jpg",
-          "altEs": "Ypke G., porte y alzada de 1.67 m",
-          "altEn": "Ypke G., carriage and 1.67 m height"
+          "altEs": "Ypke G., porte y alzada de 1.68 m",
+          "altEn": "Ypke G., carriage and 1.68 m height"
         },
         {
           "url": "/images/horses/Ykpe/Ykpe_4.jpg",
