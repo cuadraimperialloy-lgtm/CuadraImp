@@ -15,22 +15,25 @@ import {
   Reveal,
 } from '@/components/ui/MotionPrimitives';
 import { HorseCard } from '@/components/ui/HorseCard';
-import { formatHorseSex, getHorseAgeMonths } from '@/lib/utils';
+import {
+  cleanPedigreeName,
+  formatHorseSex,
+  getHorseAgeMonths,
+  getHorseMaleAncestors,
+  getMaleAncestorRole,
+  isSoldHorseHiddenFromPublicSite,
+} from '@/lib/utils';
 import type { HorseOrigin, HorseSex, HorseStatus } from '@/types';
 
 type SortOption = 'curated' | 'youngest' | 'oldest' | 'tallest';
-
-// Helper to clean parent names removing parentheses: "Wolter 513 (AA)" -> "Wolter 513"
-const cleanSireName = (sire: string | null | undefined): string => {
-  if (!sire) return '';
-  return sire.replace(/\s*\([^)]*\)/g, '').trim();
-};
 
 export function CatalogView() {
   const { lang, dict, horses, settings, triggerWhatsApp } = useGallery();
 
   const [searchQuery, setSearchQuery] = useState('');
   const [sireFilter, setSireFilter] = useState('all');
+  const [damsireFilter, setDamsireFilter] = useState('all');
+  const [relatedStallionFilter, setRelatedStallionFilter] = useState('all');
   const [originFilter, setOriginFilter] = useState<'all' | HorseOrigin>('all');
   const [sexFilter, setSexFilter] = useState<'all' | HorseSex>('all');
   const [onlyFullPaper, setOnlyFullPaper] = useState(false);
@@ -40,18 +43,60 @@ export function CatalogView() {
   const [mobileFiltersOpen, setMobileFiltersOpen] = useState(false);
 
   const saleHorses = useMemo(
-    () => horses.filter((h) => h.type === 'sale'),
+    () =>
+      horses.filter(
+        (h) => h.type === 'sale' && !isSoldHorseHiddenFromPublicSite(h)
+      ),
     [horses]
   );
 
-  // List of unique sires formatted without parentheses
+  // List of unique direct sires formatted without parentheses
   const availableSires = useMemo(() => {
     const set = new Set<string>();
     saleHorses.forEach((h) => {
-      const clean = cleanSireName(h.sire);
+      const clean = cleanPedigreeName(h.sire);
       if (clean) set.add(clean);
     });
     return Array.from(set).sort();
+  }, [saleHorses]);
+
+  // List of unique maternal grandsires (Abuelo materno) formatted without parentheses
+  const availableDamsires = useMemo(() => {
+    const set = new Set<string>();
+    saleHorses.forEach((h) => {
+      const clean = cleanPedigreeName(h.damsire);
+      if (clean) set.add(clean);
+    });
+    return Array.from(set).sort();
+  }, [saleHorses]);
+
+  // All male stallions across 4 generations grouped into Gen 1-2 (Padres y Abuelos) and Gen 3-4 (Bisabuelos y Tatarabuelos)
+  const relatedStallionGroups = useMemo(() => {
+    const counts = new Map<string, number>();
+    const gen12Set = new Set<string>();
+
+    saleHorses.forEach((h) => {
+      const males = getHorseMaleAncestors(h);
+      males.gen12.forEach((name) => gen12Set.add(name));
+      males.all.forEach((name) => {
+        counts.set(name, (counts.get(name) || 0) + 1);
+      });
+    });
+
+    const gen12: Array<{ name: string; count: number }> = [];
+    const gen34: Array<{ name: string; count: number }> = [];
+
+    counts.forEach((count, name) => {
+      if (gen12Set.has(name)) {
+        gen12.push({ name, count });
+      } else {
+        gen34.push({ name, count });
+      }
+    });
+
+    gen12.sort((a, b) => a.name.localeCompare(b.name));
+    gen34.sort((a, b) => a.name.localeCompare(b.name));
+    return { gen12, gen34 };
   }, [saleHorses]);
 
   const filteredHorses = useMemo(() => {
@@ -64,21 +109,43 @@ export function CatalogView() {
 
       // Filter by Sire / Padre without parentheses
       if (sireFilter !== 'all') {
-        const cleanH = cleanSireName(h.sire);
+        const cleanH = cleanPedigreeName(h.sire);
         if (cleanH !== sireFilter) return false;
       }
 
-      // Search by Horse Name, Code, Sire & Dam without parentheses
+      // Filter by Maternal Grandsire / Abuelo materno without parentheses
+      if (damsireFilter !== 'all') {
+        const cleanDs = cleanPedigreeName(h.damsire);
+        if (cleanDs !== damsireFilter) return false;
+      }
+
+      // Filter by Related Stallion (any male across 4-generation bloodline)
+      if (relatedStallionFilter !== 'all') {
+        const males = getHorseMaleAncestors(h);
+        if (!males.all.includes(relatedStallionFilter)) return false;
+      }
+
+      // Search by Horse Name, Code, Sire, Dam, Damsire & full 4-gen pedigree
       if (searchQuery.trim()) {
         const q = searchQuery.toLowerCase().trim().replace(/[()]/g, '');
         const nameMatch = h.name.toLowerCase().includes(q);
         const codeMatch = h.code.toLowerCase().includes(q);
-        const sireClean = cleanSireName(h.sire).toLowerCase();
+        const sireClean = cleanPedigreeName(h.sire).toLowerCase();
         const sireMatch = sireClean.includes(q);
         const damClean = (h.dam || '').toLowerCase().replace(/[()]/g, '');
-        const damsireClean = cleanSireName(h.damsire).toLowerCase();
+        const damsireClean = cleanPedigreeName(h.damsire).toLowerCase();
         const damMatch = damClean.includes(q) || damsireClean.includes(q);
-        if (!nameMatch && !codeMatch && !sireMatch && !damMatch) return false;
+        const pedigreeMatch = h.pedigree
+          ? [
+              ...h.pedigree.gen1,
+              ...h.pedigree.gen2,
+              ...h.pedigree.gen3,
+              ...h.pedigree.gen4,
+            ].some((anc) => anc.toLowerCase().replace(/[()]/g, '').includes(q))
+          : false;
+        if (!nameMatch && !codeMatch && !sireMatch && !damMatch && !pedigreeMatch) {
+          return false;
+        }
       }
 
       return true;
@@ -109,6 +176,8 @@ export function CatalogView() {
     originFilter,
     sexFilter,
     sireFilter,
+    damsireFilter,
+    relatedStallionFilter,
     searchQuery,
     onlyFullPaper,
     onlyWithVideo,
@@ -120,6 +189,8 @@ export function CatalogView() {
     originFilter !== 'all' ||
     sexFilter !== 'all' ||
     sireFilter !== 'all' ||
+    damsireFilter !== 'all' ||
+    relatedStallionFilter !== 'all' ||
     Boolean(searchQuery.trim()) ||
     onlyFullPaper ||
     onlyWithVideo ||
@@ -129,6 +200,8 @@ export function CatalogView() {
   const clearFilters = () => {
     setSearchQuery('');
     setSireFilter('all');
+    setDamsireFilter('all');
+    setRelatedStallionFilter('all');
     setOriginFilter('all');
     setSexFilter('all');
     setOnlyFullPaper(false);
@@ -184,15 +257,15 @@ export function CatalogView() {
         {/* Desktop Clean Filter Bar */}
         <div className="hidden lg:flex flex-wrap items-center justify-between gap-4 py-3.5 px-5 bg-arena rounded-2xl mb-10 border border-linea">
           <div className="flex flex-wrap items-center gap-4 xl:gap-5">
-            {/* Search Input for Horse, Sire, Dam */}
+            {/* Search Input for Horse, Sire, Dam & 4-Gen Pedigree */}
             <div className="relative flex items-center">
               <Search className="w-3.5 h-3.5 text-tinta-diluida absolute left-3 pointer-events-none" />
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder={lang === 'es' ? 'Buscar ejemplar o padre...' : 'Search horse or sire...'}
-                className="pl-8 pr-7 py-1.5 bg-niebla border border-linea rounded-full text-[12px] text-tinta placeholder:text-tinta-diluida/70 focus:border-tinta outline-none w-[190px] xl:w-[220px]"
+                placeholder={lang === 'es' ? 'Buscar ejemplar o línea...' : 'Search horse or bloodline...'}
+                className="pl-8 pr-7 py-1.5 bg-niebla border border-linea rounded-full text-[12px] text-tinta placeholder:text-tinta-diluida/70 focus:border-tinta outline-none w-[185px] xl:w-[210px]"
               />
               {searchQuery && (
                 <button
@@ -216,12 +289,87 @@ export function CatalogView() {
                 aria-label={lang === 'es' ? 'Filtrar por padre' : 'Filter by sire'}
                 className="bg-transparent text-[13px] font-medium text-tinta border-b border-linea pb-0.5 focus:border-tinta outline-none max-w-[140px] truncate"
               >
-                <option value="all">{lang === 'es' ? 'Todos los padres' : 'All Sires'}</option>
+                <option value="all">{lang === 'es' ? 'Todos' : 'All'}</option>
                 {availableSires.map((sire) => (
                   <option key={sire} value={sire}>
                     {sire}
                   </option>
                 ))}
+              </select>
+            </div>
+
+            {/* Maternal Grandsire / Abuelo materno Filter */}
+            <div className="flex items-center gap-2">
+              <span className="text-[11px] uppercase tracking-[0.16em] text-tinta-diluida">
+                {lang === 'es' ? 'Abuelo mat.' : 'Maternal GS'}:
+              </span>
+              <select
+                value={damsireFilter}
+                onChange={(e) => setDamsireFilter(e.target.value)}
+                aria-label={
+                  lang === 'es'
+                    ? 'Filtrar por abuelo materno'
+                    : 'Filter by maternal grandsire'
+                }
+                className="bg-transparent text-[13px] font-medium text-tinta border-b border-linea pb-0.5 focus:border-tinta outline-none max-w-[140px] truncate"
+              >
+                <option value="all">{lang === 'es' ? 'Todos' : 'All'}</option>
+                {availableDamsires.map((ds) => (
+                  <option key={ds} value={ds}>
+                    {ds}
+                  </option>
+                ))}
+              </select>
+            </div>
+
+            {/* Related Stallion / Línea de sangre (4 generaciones) */}
+            <div className="flex items-center gap-2">
+              <span className="text-[11px] uppercase tracking-[0.16em] text-bronce font-semibold">
+                {lang === 'es' ? 'Relacionado' : 'Related'}:
+              </span>
+              <select
+                value={relatedStallionFilter}
+                onChange={(e) => setRelatedStallionFilter(e.target.value)}
+                aria-label={
+                  lang === 'es'
+                    ? 'Filtrar por semental relacionado en las 4 generaciones'
+                    : 'Filter by related stallion across 4 generations'
+                }
+                className="bg-transparent text-[13px] font-medium text-tinta border-b border-bronce/60 pb-0.5 focus:border-tinta outline-none max-w-[175px] truncate"
+              >
+                <option value="all">
+                  {lang === 'es' ? 'Cualquier línea (4 gen.)' : 'Any bloodline (4 gen.)'}
+                </option>
+                {relatedStallionGroups.gen12.length > 0 && (
+                  <optgroup
+                    label={
+                      lang === 'es'
+                        ? 'Padres y Abuelos (Gen. 1–2)'
+                        : 'Sires & Grandsires (Gen. 1–2)'
+                    }
+                  >
+                    {relatedStallionGroups.gen12.map((item) => (
+                      <option key={`g12-${item.name}`} value={item.name}>
+                        {item.name} ({item.count})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
+                {relatedStallionGroups.gen34.length > 0 && (
+                  <optgroup
+                    label={
+                      lang === 'es'
+                        ? 'Bisabuelos y Tatarabuelos (Gen. 3–4)'
+                        : 'Great-Grandsires (Gen. 3–4)'
+                    }
+                  >
+                    {relatedStallionGroups.gen34.map((item) => (
+                      <option key={`g34-${item.name}`} value={item.name}>
+                        {item.name} ({item.count})
+                      </option>
+                    ))}
+                  </optgroup>
+                )}
               </select>
             </div>
 
@@ -434,6 +582,75 @@ export function CatalogView() {
                   </select>
                 </div>
 
+                {/* Mobile Maternal Grandsire Filter */}
+                <div>
+                  <label className="block text-[11px] uppercase tracking-[0.18em] text-tinta-diluida mb-2">
+                    {lang === 'es' ? 'Abuelo materno' : 'Maternal Grandsire'}
+                  </label>
+                  <select
+                    value={damsireFilter}
+                    onChange={(e) => setDamsireFilter(e.target.value)}
+                    className="w-full h-11 px-3 bg-niebla border border-linea text-[14px]"
+                  >
+                    <option value="all">
+                      {lang === 'es' ? 'Todos los abuelos maternos' : 'All Maternal Grandsires'}
+                    </option>
+                    {availableDamsires.map((ds) => (
+                      <option key={ds} value={ds}>
+                        {ds}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
+                {/* Mobile Related Stallion Filter (4 Generations) */}
+                <div>
+                  <label className="block text-[11px] uppercase tracking-[0.18em] text-bronce font-semibold mb-2">
+                    {lang === 'es'
+                      ? 'Relacionado (Semental en 4 generaciones)'
+                      : 'Related Stallion (4-Gen Bloodline)'}
+                  </label>
+                  <select
+                    value={relatedStallionFilter}
+                    onChange={(e) => setRelatedStallionFilter(e.target.value)}
+                    className="w-full h-11 px-3 bg-niebla border border-bronce/60 text-[14px]"
+                  >
+                    <option value="all">
+                      {lang === 'es' ? 'Cualquier línea de sangre' : 'Any bloodline'}
+                    </option>
+                    {relatedStallionGroups.gen12.length > 0 && (
+                      <optgroup
+                        label={
+                          lang === 'es'
+                            ? 'Padres y Abuelos (Gen. 1–2)'
+                            : 'Sires & Grandsires (Gen. 1–2)'
+                        }
+                      >
+                        {relatedStallionGroups.gen12.map((item) => (
+                          <option key={`mg12-${item.name}`} value={item.name}>
+                            {item.name} ({item.count})
+                          </option>
+                        ))}
+                      </optgroup>
+                    )}
+                    {relatedStallionGroups.gen34.length > 0 && (
+                      <optgroup
+                        label={
+                          lang === 'es'
+                            ? 'Bisabuelos y Tatarabuelos (Gen. 3–4)'
+                            : 'Great-Grandsires (Gen. 3–4)'
+                        }
+                      >
+                        {relatedStallionGroups.gen34.map((item) => (
+                          <option key={`mg34-${item.name}`} value={item.name}>
+                            {item.name} ({item.count})
+                          </option>
+                        ))}
+                      </optgroup>
+                    )}
+                  </select>
+                </div>
+
                 <div>
                   <label className="block text-[11px] uppercase tracking-[0.18em] text-tinta-diluida mb-2">
                     {dict.catalog.filters.origin}
@@ -470,6 +687,9 @@ export function CatalogView() {
                     </option>
                     <option value="potro">
                       {formatHorseSex('potro', lang)}
+                    </option>
+                    <option value="yegua">
+                      {formatHorseSex('yegua', lang)}
                     </option>
                   </select>
                 </div>
@@ -565,6 +785,39 @@ export function CatalogView() {
           </div>
         )}
 
+        {/* Active Related Bloodline Indicator */}
+        {relatedStallionFilter !== 'all' && (
+          <div className="mb-6 px-4 py-3 rounded-2xl bg-arena border border-bronce/40 flex flex-wrap items-center justify-between gap-3">
+            <p className="text-[13.5px] text-tinta">
+              {lang === 'es' ? (
+                <>
+                  Mostrando{' '}
+                  <strong className="tabular-specs">{filteredHorses.length}</strong>{' '}
+                  {filteredHorses.length === 1 ? 'ejemplar' : 'ejemplares'} con
+                  sangre de{' '}
+                  <strong className="text-bronce">{relatedStallionFilter}</strong>{' '}
+                  en su pedigrí KFPS de 4 generaciones.
+                </>
+              ) : (
+                <>
+                  Showing{' '}
+                  <strong className="tabular-specs">{filteredHorses.length}</strong>{' '}
+                  {filteredHorses.length === 1 ? 'horse' : 'horses'} carrying{' '}
+                  <strong className="text-bronce">{relatedStallionFilter}</strong>{' '}
+                  in their 4-generation KFPS pedigree.
+                </>
+              )}
+            </p>
+            <button
+              type="button"
+              onClick={() => setRelatedStallionFilter('all')}
+              className="text-[11px] uppercase tracking-[0.16em] text-bronce font-semibold hover:text-tinta underline"
+            >
+              {lang === 'es' ? 'Quitar filtro' : 'Clear filter'}
+            </button>
+          </div>
+        )}
+
         {/* Horses Grid or Empty State */}
         {filteredHorses.length === 0 ? (
           <div className="py-20 text-center max-w-lg mx-auto flex flex-col items-center gap-6">
@@ -591,14 +844,25 @@ export function CatalogView() {
           </div>
         ) : (
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
-            {filteredHorses.map((horse, idx) => (
-              <HorseCard
-                key={horse.id}
-                horse={horse}
-                priority={idx < 4}
-                index={idx}
-              />
-            ))}
+            {filteredHorses.map((horse, idx) => {
+              const roleLabel =
+                relatedStallionFilter !== 'all'
+                  ? getMaleAncestorRole(horse, relatedStallionFilter, lang)
+                  : null;
+              return (
+                <HorseCard
+                  key={horse.id}
+                  horse={horse}
+                  priority={idx < 4}
+                  index={idx}
+                  bloodlineHighlight={
+                    roleLabel
+                      ? { stallion: relatedStallionFilter, role: roleLabel }
+                      : null
+                  }
+                />
+              );
+            })}
           </div>
         )}
       </div>

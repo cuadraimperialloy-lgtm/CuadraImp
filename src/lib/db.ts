@@ -10,7 +10,10 @@ import type {
   SiteSettings,
 } from '@/types';
 import initialSeedData from '@/lib/seed';
-import { getLast4MicrochipDigits } from '@/lib/utils';
+import {
+  getLast4MicrochipDigits,
+  isSoldHorseHiddenFromPublicSite,
+} from '@/lib/utils';
 
 const DB_FILE_PATH = path.join(process.cwd(), 'src', 'data', 'database.json');
 const TMP_DB_PATH = path.join(os.tmpdir(), 'cuadra-database.json');
@@ -98,15 +101,20 @@ export function writeDatabase(data: DatabaseSchema): void {
 }
 
 /**
- * Convierte un AdminHorse en PublicHorse eliminando estrictamente el precio interno
- * y las rutas de documentos privados para cumplir el criterio de aceptación:
- * "El precio interno nunca llega al navegador público (verificar en el HTML y en las respuestas de la API)."
+ * Convierte un AdminHorse en PublicHorse eliminando estrictamente precios internos,
+ * datos personales de clientes/compradores (LFPDPPP) y rutas de documentos privados.
  */
 export function toPublicHorse(horse: AdminHorse): PublicHorse {
   const {
     internalPriceMxn: _mxn,
     internalPriceUsd: _usd,
     privateDocuments,
+    buyerName: _buyerName,
+    buyerPhone: _buyerPhone,
+    buyerCity: _buyerCity,
+    buyerEmail: _buyerEmail,
+    salePriceMxn: _salePriceMxn,
+    saleNotes: _saleNotes,
     ...publicFields
   } = horse;
 
@@ -120,7 +128,13 @@ export function toPublicHorse(horse: AdminHorse): PublicHorse {
 export function getPublicHorses(): PublicHorse[] {
   const db = readDatabase();
   return db.horses
-    .filter((h) => h.published && h.status !== 'draft' && h.status !== 'archived')
+    .filter(
+      (h) =>
+        h.published &&
+        h.status !== 'draft' &&
+        h.status !== 'archived' &&
+        !isSoldHorseHiddenFromPublicSite(h)
+    )
     .sort((a, b) => a.sortOrder - b.sortOrder)
     .map(toPublicHorse);
 }
@@ -140,7 +154,8 @@ export function getPublicHorseBySlug(slug: string): PublicHorse | null {
       h.slug.toLowerCase() === slug.toLowerCase() &&
       h.published &&
       h.status !== 'draft' &&
-      h.status !== 'archived'
+      h.status !== 'archived' &&
+      !isSoldHorseHiddenFromPublicSite(h)
   );
   return found ? toPublicHorse(found) : null;
 }

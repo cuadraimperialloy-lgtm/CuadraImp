@@ -14,6 +14,7 @@ import {
   StatusTag,
 } from '@/components/ui/Primitives';
 import { Reveal } from '@/components/ui/MotionPrimitives';
+import { HorsePedigreeSummary } from '@/components/ui/HorsePedigreeSummary';
 import { buildWhatsAppMessage } from '@/lib/whatsapp';
 
 function CleanPageHeader({
@@ -120,21 +121,14 @@ export function StallionsView() {
                     <h2 className="font-display-split font-bold text-[30px] text-tinta">
                       {stallion.name}
                     </h2>
-                    {stallion.sire && (
-                      <p className="text-[14px] text-tinta-diluida mt-1">
-                        {dict.horseDetail.sirePrefix} {stallion.sire}
-                      </p>
-                    )}
-                    {stallion.heightM && (
-                      <p className="text-[14px] text-tinta-diluida tabular-specs mt-0.5">
-                        {stallion.heightM.toFixed(2)} m
-                      </p>
-                    )}
-                    <p className="text-[14.5px] text-tinta-diluida mt-3 leading-relaxed">
-                      {lang === 'es'
-                        ? stallion.bloodlineEs
-                        : stallion.bloodlineEn}
-                    </p>
+                    <HorsePedigreeSummary
+                      sire={stallion.sire}
+                      damsire={stallion.damsire}
+                      birthDate={stallion.birthDate}
+                      heightM={stallion.heightM}
+                      lang={lang}
+                      className="mt-3"
+                    />
                   </div>
                 </div>
 

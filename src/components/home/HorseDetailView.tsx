@@ -27,6 +27,8 @@ import {
   WhatsAppIcon,
 } from '@/components/ui/Primitives';
 import { Reveal } from '@/components/ui/MotionPrimitives';
+import { PedigreeTree4Gen } from '@/components/ui/PedigreeTree4Gen';
+import { RelatedAccessoriesCarousel } from '@/components/store/RelatedAccessoriesCarousel';
 
 export function HorseDetailView({ horse }: { horse: PublicHorse }) {
   const {
@@ -209,6 +211,14 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
         },
       ]
       : []),
+    ...(horse.pedigree?.gen2?.[0]
+      ? [
+        {
+          field: lang === 'es' ? 'Abuelo paterno' : 'Paternal Grandsire',
+          info: horse.pedigree.gen2[0],
+        },
+      ]
+      : []),
     ...(horse.dam
       ? [
         {
@@ -222,8 +232,8 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
         {
           field:
             lang === 'es'
-              ? 'Abuelo directo destacado'
-              : 'Featured Maternal Grandsire',
+              ? 'Abuelo materno'
+              : 'Maternal Grandsire',
           info: horse.damsire,
         },
       ]
@@ -529,62 +539,154 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
         </div>
       </div>
 
-      {/* Visual Pedigree Diagram */}
-      {(horse.sire || horse.dam || horse.damsire) && (
-        <div className="mt-4 bg-arena/70 border border-linea rounded-[14px] p-4">
-          <p className="text-[10.5px] uppercase tracking-[0.2em] text-tinta-diluida mb-3">
-            {lang === 'es'
-              ? 'ÁRBOL GENEALÓGICO DIRECTO · KFPS'
-              : 'DIRECT PEDIGREE TREE · KFPS'}
-          </p>
-          <div className={`grid gap-2.5 items-stretch ${isDesktop ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-3'}`}>
-            <div className="bg-niebla border border-tinta p-3 rounded-[10px]">
-              <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
-                {lang === 'es' ? 'EJEMPLAR' : 'HORSE'}
-              </span>
-              <strong className="font-display-split font-bold text-[22px] text-tinta leading-none">
-                {horse.name}
-              </strong>
-              {horse.registrationNumber && (
-                <span className="block text-[11px] text-tinta-diluida mt-0.5 tabular-specs">
-                  Reg. {horse.registrationNumber}
-                </span>
-              )}
+      {/* Visual Pedigree Summary / Full 4-Gen Tree on Mobile */}
+      {horse.pedigree ? (
+        isDesktop ? (
+          <div className="mt-4 bg-arena/70 border border-linea rounded-[14px] p-4 space-y-3">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-[10.5px] uppercase tracking-[0.2em] text-tinta-diluida font-semibold">
+                {lang === 'es'
+                  ? 'LINAJE KFPS · 4 GENERACIONES'
+                  : 'KFPS LINEAGE · 4 GENERATIONS'}
+              </p>
+              <button
+                type="button"
+                onClick={() => setActiveDocModal('pedigree')}
+                className="text-[11px] uppercase tracking-[0.14em] text-bronce font-semibold hover:text-tinta transition-colors"
+              >
+                {lang === 'es' ? 'Ver árbol completo →' : 'View full tree →'}
+              </button>
             </div>
 
-            <div className="bg-niebla border border-linea p-3 rounded-[10px]">
-              <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
-                {lang === 'es' ? 'PADRE (SIRE)' : 'SIRE'}
-              </span>
-              <strong className="text-[14.5px] font-semibold text-tinta block mt-0.5">
-                {horse.sire || '—'}
-              </strong>
-            </div>
-
-            <div className="bg-niebla border border-linea p-3 rounded-[10px] flex flex-col gap-1.5">
-              <div>
-                <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
-                  {lang === 'es' ? 'MADRE (DAM)' : 'DAM'}
-                </span>
-                <strong className="text-[14px] font-semibold text-tinta block">
-                  {horse.dam || '—'}
-                </strong>
-              </div>
-              {horse.damsire && (
-                <div className="pt-1.5 border-t border-linea">
-                  <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
-                    {lang === 'es'
-                      ? 'ABUELO MATERNO (DAMSIRE)'
-                      : 'DAMSIRE'}
+            <div className="grid grid-cols-1 gap-2.5">
+              {/* Paternal Line */}
+              <div className="bg-niebla border border-linea border-l-2 border-l-bronce/70 p-3 rounded-[10px] space-y-1.5">
+                <div>
+                  <span className="block text-[9.5px] uppercase tracking-[0.18em] text-bronce font-semibold">
+                    {lang === 'es' ? 'PADRE (SIRE)' : 'SIRE'}
                   </span>
-                  <strong className="text-[13px] font-medium text-tinta block">
-                    {horse.damsire}
+                  <strong className="text-[14px] font-semibold text-tinta block mt-0.5">
+                    {horse.pedigree.gen1[0]}
                   </strong>
                 </div>
-              )}
+                <div className="pt-1.5 border-t border-linea grid grid-cols-2 gap-2">
+                  <div>
+                    <span className="block text-[9px] uppercase tracking-[0.14em] text-tinta-diluida">
+                      {lang === 'es' ? 'Abuelo paterno' : 'Paternal grandsire'}
+                    </span>
+                    <span className="text-[12px] font-medium text-tinta block leading-tight mt-0.5">
+                      {horse.pedigree.gen2[0]}
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-[9px] uppercase tracking-[0.14em] text-tinta-diluida">
+                      {lang === 'es' ? 'Abuela paterna' : 'Paternal granddam'}
+                    </span>
+                    <span className="text-[12px] font-medium text-tinta block leading-tight mt-0.5">
+                      {horse.pedigree.gen2[1]}
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Maternal Line */}
+              <div className="bg-niebla border border-linea p-3 rounded-[10px] space-y-1.5">
+                <div>
+                  <span className="block text-[9.5px] uppercase tracking-[0.18em] text-bronce font-semibold">
+                    {lang === 'es' ? 'MADRE (DAM)' : 'DAM'}
+                  </span>
+                  <strong className="text-[14px] font-semibold text-tinta block mt-0.5">
+                    {horse.pedigree.gen1[1]}
+                  </strong>
+                </div>
+                <div className="pt-1.5 border-t border-linea grid grid-cols-2 gap-2">
+                  <div>
+                    <span className="block text-[9px] uppercase tracking-[0.14em] text-tinta-diluida">
+                      {lang === 'es' ? 'Abuelo materno' : 'Maternal grandsire'}
+                    </span>
+                    <span className="text-[12px] font-medium text-tinta block leading-tight mt-0.5">
+                      {horse.pedigree.gen2[2]}
+                    </span>
+                  </div>
+                  <div>
+                    <span className="block text-[9px] uppercase tracking-[0.14em] text-tinta-diluida">
+                      {lang === 'es' ? 'Abuela materna' : 'Maternal granddam'}
+                    </span>
+                    <span className="text-[12px] font-medium text-tinta block leading-tight mt-0.5">
+                      {horse.pedigree.gen2[3]}
+                    </span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
+        ) : (
+          <div className="mt-5">
+            <PedigreeTree4Gen
+              horseName={horse.name}
+              registrationNumber={horse.registrationNumber}
+              pedigree={horse.pedigree}
+              lang={lang}
+            />
+          </div>
+        )
+      ) : (
+        (horse.sire || horse.dam || horse.damsire) && (
+          <div className="mt-4 bg-arena/70 border border-linea rounded-[14px] p-4">
+            <p className="text-[10.5px] uppercase tracking-[0.2em] text-tinta-diluida mb-3">
+              {lang === 'es'
+                ? 'ÁRBOL GENEALÓGICO DIRECTO · KFPS'
+                : 'DIRECT PEDIGREE TREE · KFPS'}
+            </p>
+            <div className={`grid gap-2.5 items-stretch ${isDesktop ? 'grid-cols-1' : 'grid-cols-1 md:grid-cols-3'}`}>
+              <div className="bg-niebla border border-tinta p-3 rounded-[10px]">
+                <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
+                  {lang === 'es' ? 'EJEMPLAR' : 'HORSE'}
+                </span>
+                <strong className="font-display-split font-bold text-[22px] text-tinta leading-none">
+                  {horse.name}
+                </strong>
+                {horse.registrationNumber && (
+                  <span className="block text-[11px] text-tinta-diluida mt-0.5 tabular-specs">
+                    Reg. {horse.registrationNumber}
+                  </span>
+                )}
+              </div>
+
+              <div className="bg-niebla border border-linea p-3 rounded-[10px]">
+                <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
+                  {lang === 'es' ? 'PADRE (SIRE)' : 'SIRE'}
+                </span>
+                <strong className="text-[14.5px] font-semibold text-tinta block mt-0.5">
+                  {horse.sire || '—'}
+                </strong>
+              </div>
+
+              <div className="bg-niebla border border-linea p-3 rounded-[10px] flex flex-col gap-1.5">
+                <div>
+                  <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
+                    {lang === 'es' ? 'MADRE (DAM)' : 'DAM'}
+                  </span>
+                  <strong className="text-[14px] font-semibold text-tinta block">
+                    {horse.dam || '—'}
+                  </strong>
+                </div>
+                {horse.damsire && (
+                  <div className="pt-1.5 border-t border-linea">
+                    <span className="block text-[9.5px] uppercase tracking-[0.18em] text-tinta-diluida">
+                      {lang === 'es'
+                        ? 'ABUELO MATERNO (DAMSIRE)'
+                        : 'DAMSIRE'}
+                    </span>
+                    <strong className="text-[13px] font-medium text-tinta block">
+                      {horse.damsire}
+                    </strong>
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        )
       )}
     </div>
   );
@@ -612,7 +714,15 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
                   : 'Genealogical Registry'}
               </h3>
               <p className="text-[12px] text-tinta-diluida truncate">
-                KFPS · {horse.registrationNumber ? `Reg. #${horse.registrationNumber}` : 'Pedigree Tree'}
+                KFPS ·{' '}
+                {horse.pedigree
+                  ? lang === 'es'
+                    ? '4 generaciones'
+                    : '4 generations'
+                  : 'Pedigree'}
+                {horse.registrationNumber
+                  ? ` · Reg. #${horse.registrationNumber}`
+                  : ''}
               </p>
             </div>
           </div>
@@ -785,6 +895,9 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
         {horse.mainVideo && <Reveal>{renderVideo(false)}</Reveal>}
         <Reveal>{renderDocumentation(false)}</Reveal>
         <Reveal>{renderClosingCta(false)}</Reveal>
+        <Reveal>
+          <RelatedAccessoriesCarousel horseName={horse.name} />
+        </Reveal>
       </div>
 
       {/* =====================================================================
@@ -811,6 +924,51 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
             <Reveal delay={0.14}>{renderClosingCta(true)}</Reveal>
           </div>
         </div>
+
+        {/* FULL-WIDTH 4-GENERATION KFPS PEDIGREE SECTION (DESKTOP) */}
+        {horse.pedigree && (
+          <Reveal delay={0.1} className="mt-14 pt-12 border-t border-linea">
+            <div className="flex flex-wrap items-end justify-between gap-4 mb-5">
+              <div>
+                <p className="text-[11px] uppercase tracking-[0.22em] text-bronce font-semibold mb-1">
+                  {lang === 'es'
+                    ? 'REGISTRO GENEALÓGICO OFICIAL · KFPS'
+                    : 'OFFICIAL GENEALOGICAL REGISTRY · KFPS'}
+                </p>
+                <h2 className="font-display-split font-bold text-[30px] xl:text-[34px] text-tinta uppercase leading-none">
+                  {lang === 'es'
+                    ? 'Árbol genealógico · 4 generaciones'
+                    : 'Pedigree Tree · 4 Generations'}
+                </h2>
+              </div>
+
+              <a
+                href={`/api/horses/${horse.slug}/pdf?type=registro&lang=${lang}&download=1`}
+                download={`${horse.name} - Registro Genealogico.pdf`}
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-[10px] bg-polder text-niebla text-[11px] font-semibold uppercase tracking-[0.16em] hover:opacity-90 transition-opacity"
+              >
+                <FileText className="w-3.5 h-3.5 text-champagne" />
+                <span>
+                  {lang === 'es'
+                    ? 'Descargar certificado PDF'
+                    : 'Download PDF certificate'}
+                </span>
+              </a>
+            </div>
+
+            <PedigreeTree4Gen
+              horseName={horse.name}
+              registrationNumber={horse.registrationNumber}
+              pedigree={horse.pedigree}
+              lang={lang}
+            />
+          </Reveal>
+        )}
+
+        {/* RELATED ACCESSORIES & SADDLERY CAROUSEL (DESKTOP) */}
+        <Reveal delay={0.12}>
+          <RelatedAccessoriesCarousel horseName={horse.name} />
+        </Reveal>
       </div>
 
       {/* Photo Lightbox Modal */}
@@ -845,7 +1003,11 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="w-full max-w-[860px] max-h-[88vh] bg-niebla border border-tinta rounded-[18px] overflow-hidden flex flex-col justify-between shadow-2xl"
+            className={`w-full ${
+              activeDocModal === 'pedigree' && horse.pedigree
+                ? 'max-w-[1180px]'
+                : 'max-w-[860px]'
+            } max-h-[90vh] bg-niebla border border-tinta rounded-[18px] overflow-hidden flex flex-col justify-between shadow-2xl`}
           >
             {/* Top Toolbar */}
             <div className="bg-polder text-niebla px-5 sm:px-7 py-4 flex flex-wrap items-center justify-between gap-3 shrink-0">
@@ -923,69 +1085,80 @@ export function HorseDetailView({ horse }: { horse: PublicHorse }) {
                     )}
                   </div>
 
-                  {/* Prestigious 3-Column Genealogical Tree */}
-                  <div className="mt-8">
-                    <p className="text-[11px] uppercase tracking-[0.22em] text-tinta-diluida text-center mb-6 font-semibold">
-                      {lang === 'es'
-                        ? 'ÁRBOL GENEALÓGICO DIRECTO · LINAJE VERIFICADO'
-                        : 'DIRECT PEDIGREE TREE · VERIFIED BLOODLINE'}
-                    </p>
+                  {/* Complete 4-Generation Pedigree Tree (or Direct Fallback) */}
+                  <div className="mt-7">
+                    {horse.pedigree ? (
+                      <PedigreeTree4Gen
+                        horseName={horse.name}
+                        registrationNumber={horse.registrationNumber}
+                        pedigree={horse.pedigree}
+                        lang={lang}
+                      />
+                    ) : (
+                      <>
+                        <p className="text-[11px] uppercase tracking-[0.22em] text-tinta-diluida text-center mb-6 font-semibold">
+                          {lang === 'es'
+                            ? 'ÁRBOL GENEALÓGICO DIRECTO · LINAJE VERIFICADO'
+                            : 'DIRECT PEDIGREE TREE · VERIFIED BLOODLINE'}
+                        </p>
 
-                    <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-                      {/* Column 1: Subject Horse */}
-                      <div className="md:col-span-4 bg-polder text-niebla border-2 border-champagne rounded-[14px] p-5 text-center shadow-sm">
-                        <span className="block text-[10px] uppercase tracking-[0.22em] text-champagne font-semibold">
-                          {lang === 'es' ? 'EJEMPLAR' : 'HORSE'}
-                        </span>
-                        <strong className="block font-display-split font-bold text-[28px] text-niebla uppercase leading-tight mt-1">
-                          {horse.name}
-                        </strong>
-                        {horse.registrationNumber && (
-                          <span className="block text-[12px] text-niebla/80 mt-1 tabular-specs">
-                            Reg. #{horse.registrationNumber}
-                          </span>
-                        )}
-                      </div>
+                        <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                          {/* Column 1: Subject Horse */}
+                          <div className="md:col-span-4 bg-polder text-niebla border-2 border-champagne rounded-[14px] p-5 text-center shadow-sm">
+                            <span className="block text-[10px] uppercase tracking-[0.22em] text-champagne font-semibold">
+                              {lang === 'es' ? 'EJEMPLAR' : 'HORSE'}
+                            </span>
+                            <strong className="block font-display-split font-bold text-[28px] text-niebla uppercase leading-tight mt-1">
+                              {horse.name}
+                            </strong>
+                            {horse.registrationNumber && (
+                              <span className="block text-[12px] text-niebla/80 mt-1 tabular-specs">
+                                Reg. #{horse.registrationNumber}
+                              </span>
+                            )}
+                          </div>
 
-                      {/* Column 2: Sire & Dam */}
-                      <div className="md:col-span-4 flex flex-col gap-4">
-                        <div className="bg-niebla border border-polder/40 rounded-[14px] p-5 shadow-sm">
-                          <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
-                            {lang === 'es'
-                              ? 'PADRE (LINAJE PATERNO)'
-                              : 'SIRE (PATERNAL LINE)'}
-                          </span>
-                          <strong className="block text-[19px] font-semibold text-tinta mt-1">
-                            {horse.sire || '—'}
-                          </strong>
+                          {/* Column 2: Sire & Dam */}
+                          <div className="md:col-span-4 flex flex-col gap-4">
+                            <div className="bg-niebla border border-polder/40 rounded-[14px] p-5 shadow-sm">
+                              <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
+                                {lang === 'es'
+                                  ? 'PADRE (LINAJE PATERNO)'
+                                  : 'SIRE (PATERNAL LINE)'}
+                              </span>
+                              <strong className="block text-[19px] font-semibold text-tinta mt-1">
+                                {horse.sire || '—'}
+                              </strong>
+                            </div>
+
+                            <div className="bg-niebla border border-polder/40 rounded-[14px] p-5 shadow-sm">
+                              <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
+                                {lang === 'es'
+                                  ? 'MADRE (LINAJE MATERNO)'
+                                  : 'DAM (MATERNAL LINE)'}
+                              </span>
+                              <strong className="block text-[18px] font-semibold text-tinta mt-1">
+                                {horse.dam || '—'}
+                              </strong>
+                            </div>
+                          </div>
+
+                          {/* Column 3: Maternal Grandsire (Damsire) */}
+                          <div className="md:col-span-4 flex flex-col justify-end">
+                            <div className="bg-niebla border border-bronce/40 rounded-[14px] p-5 shadow-sm">
+                              <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
+                                {lang === 'es'
+                                  ? 'ABUELO MATERNO'
+                                  : 'MATERNAL GRANDSIRE'}
+                              </span>
+                              <strong className="block text-[18px] font-semibold text-tinta mt-1">
+                                {horse.damsire || '—'}
+                              </strong>
+                            </div>
+                          </div>
                         </div>
-
-                        <div className="bg-niebla border border-polder/40 rounded-[14px] p-5 shadow-sm">
-                          <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
-                            {lang === 'es'
-                              ? 'MADRE (LINAJE MATERNO)'
-                              : 'DAM (MATERNAL LINE)'}
-                          </span>
-                          <strong className="block text-[18px] font-semibold text-tinta mt-1">
-                            {horse.dam || '—'}
-                          </strong>
-                        </div>
-                      </div>
-
-                      {/* Column 3: Maternal Grandsire (Damsire) */}
-                      <div className="md:col-span-4 flex flex-col justify-end">
-                        <div className="bg-niebla border border-bronce/40 rounded-[14px] p-5 shadow-sm">
-                          <span className="block text-[10px] uppercase tracking-[0.2em] text-bronce font-semibold">
-                            {lang === 'es'
-                              ? 'ABUELO MATERNO DESTACADO'
-                              : 'FEATURED MATERNAL GRANDSIRE'}
-                          </span>
-                          <strong className="block text-[18px] font-semibold text-tinta mt-1">
-                            {horse.damsire || '—'}
-                          </strong>
-                        </div>
-                      </div>
-                    </div>
+                      </>
+                    )}
                   </div>
                 </div>
               ) : (

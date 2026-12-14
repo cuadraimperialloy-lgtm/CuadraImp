@@ -6,6 +6,8 @@ import { normalizeLocale } from '@/lib/i18n';
 import { HorseDetailView } from '@/components/home/HorseDetailView';
 import { ProductHorseSchema } from '@/components/seo/StructuredData';
 
+export const revalidate = 3600;
+
 export function generateStaticParams() {
   const horses = getPublicHorses();
   return ['es', 'en'].flatMap((lang) =>

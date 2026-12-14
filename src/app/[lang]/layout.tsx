@@ -3,10 +3,14 @@ import type { Metadata } from 'next';
 import { getPublicHorses, getSiteSettings } from '@/lib/db';
 import { getDictionary, normalizeLocale } from '@/lib/i18n';
 import { GalleryProvider } from '@/context/GalleryContext';
+import { StoreCartProvider } from '@/context/StoreCartContext';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { GlobalOverlays } from '@/components/layout/GlobalOverlays';
+import { CartDrawer } from '@/components/store/CartDrawer';
 import { LocalBusinessSchema } from '@/components/seo/StructuredData';
+
+export const revalidate = 3600;
 
 export function generateStaticParams() {
   return [{ lang: 'es' }, { lang: 'en' }];
@@ -54,11 +58,14 @@ export default async function LangLayout({
 
   return (
     <GalleryProvider lang={lang} horses={horses} settings={settings}>
-      <LocalBusinessSchema lang={lang} />
-      <Header />
-      <main>{children}</main>
-      <Footer />
-      <GlobalOverlays />
+      <StoreCartProvider>
+        <LocalBusinessSchema lang={lang} />
+        <Header />
+        <main>{children}</main>
+        <Footer />
+        <GlobalOverlays />
+        <CartDrawer />
+      </StoreCartProvider>
     </GalleryProvider>
   );
 }

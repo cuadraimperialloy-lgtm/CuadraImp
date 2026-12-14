@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import { NextRequest, NextResponse } from 'next/server';
+import type { HorsePedigree } from '@/types';
 import { getPublicHorseBySlug, getSiteSettings } from '@/lib/db';
 import {
   calculateHorseAge,
@@ -119,10 +120,23 @@ function loadPublicJpeg(publicRelativeUrl: string | null | undefined): JpegImage
   return null;
 }
 
+function splitPedigreeLabel(raw: string): { name: string; predicate: string } {
+  const match = raw.match(/^(.*?)\s*\(([^)]+)\)\s*$/);
+  if (!match) {
+    return { name: raw.trim(), predicate: '' };
+  }
+  return { name: match[1].trim(), predicate: match[2].trim() };
+}
+
+function truncateText(text: string, maxChars: number): string {
+  if (text.length <= maxChars) return text;
+  return text.slice(0, Math.max(1, maxChars - 3)).trimEnd() + '...';
+}
+
 /**
- * Builds a valid single-page A4 PDF (595 x 842 pt) with Proposal 1 styling.
- * - 'registro': ONLY the horse's name, registration number, and a prestigious KFPS genealogical tree.
- * - 'ficha': Full technical sheet with main photo, presentation, characteristics, registry, and pedigree.
+ * Builds a valid single-page A4 PDF with Proposal 1 styling.
+ * - 'registro': Landscape A4 (842 x 595 pt) 4-generation KFPS genealogical tree when pedigree exists (portrait fallback otherwise).
+ * - 'ficha': Portrait A4 (595 x 842 pt) full technical sheet with main photo, presentation, characteristics, registry, and pedigree.
  */
 function generateHorsePdfBuffer(params: {
   docType: 'registro' | 'ficha';
@@ -143,6 +157,7 @@ function generateHorsePdfBuffer(params: {
   sire: string;
   dam: string;
   damsire: string;
+  pedigree: HorsePedigree | null;
   level: string;
   description: string;
   bloodline: string;
@@ -170,6 +185,7 @@ function generateHorsePdfBuffer(params: {
     sire,
     dam,
     damsire,
+    pedigree,
     level,
     description,
     bloodline,
@@ -180,13 +196,275 @@ function generateHorsePdfBuffer(params: {
   } = params;
 
   const isRegistro = docType === 'registro';
+  const isLandscapePedigree = isRegistro && Boolean(pedigree);
+  const pageW = isLandscapePedigree ? 842 : 595;
+  const pageH = isLandscapePedigree ? 595 : 842;
   const embedImage = !isRegistro ? coverImage : null;
   const ops: string[] = [];
 
   // 1. Page Background: Piedra Caliza Mate (#F4F2ED -> 0.957 0.949 0.929)
   ops.push('0.957 0.949 0.929 rg');
-  ops.push('0 0 595 842 re f');
+  ops.push(`0 0 ${pageW} ${pageH} re f`);
 
+  if (isLandscapePedigree && pedigree) {
+    // =========================================================================
+    // LANDSCAPE A4 (842 x 595): COMPLETE 4-GENERATION KFPS PEDIGREE CERTIFICATE
+    // =========================================================================
+    // Top Header Banner (Carbón Mate)
+    ops.push('0.094 0.094 0.086 rg 28 524 786 46 re f');
+    ops.push('0.776 0.698 0.541 RG 0.8 w 42 544 m 800 544 l S');
+
+    ops.push(
+      'BT /F2 13.5 Tf 0.957 0.949 0.929 rg 42 553 Td (' +
+        pdfEscape('CUADRA IMPERIAL LOY') +
+        ') Tj ET'
+    );
+    ops.push(
+      'BT /F1 8 Tf 0.776 0.698 0.541 rg 42 531 Td (' +
+        pdfEscape(
+          lang === 'es'
+            ? 'REGISTRO GENEALOGICO KFPS  -  ARBOL DE 4 GENERACIONES'
+            : 'KFPS GENEALOGICAL REGISTRY  -  4-GENERATION PEDIGREE TREE'
+        ) +
+        ') Tj ET'
+    );
+
+    if (registrationNumber && registrationNumber !== 'N/A') {
+      ops.push(
+        'BT /F2 9.5 Tf 0.957 0.949 0.929 rg 655 553 Td (' +
+          pdfEscape(`REG. KFPS: ${registrationNumber}`) +
+          ') Tj ET'
+      );
+    }
+
+    // Outer Certificate Frame
+    ops.push('0.918 0.902 0.875 rg 28 58 786 458 re f');
+    ops.push('0.130 0.098 0.082 RG 1.1 w 28 58 786 458 re S');
+    ops.push('0.776 0.698 0.541 RG 0.5 w 32 62 778 450 re S');
+
+    // Subject Horse Title Bar inside Frame
+    ops.push(
+      'BT /F2 16.5 Tf 0.094 0.094 0.086 rg 40 493 Td (' +
+        pdfEscape(name.toUpperCase()) +
+        ') Tj ET'
+    );
+
+    const subtitleParts: string[] = [];
+    if (registrationNumber && registrationNumber !== 'N/A') {
+      subtitleParts.push(
+        lang === 'es'
+          ? `Registro KFPS #${registrationNumber}`
+          : `KFPS Reg. #${registrationNumber}`
+      );
+    }
+    if (awards && awards !== '—') subtitleParts.push(awards);
+    if (fullPaper && fullPaper !== 'N/A' && fullPaper !== 'No') {
+      subtitleParts.push('Full Paper');
+    }
+    if (subtitleParts.length > 0) {
+      ops.push(
+        'BT /F1 8.5 Tf 0.490 0.420 0.290 rg 40 480 Td (' +
+          pdfEscape(subtitleParts.join('   |   ')) +
+          ') Tj ET'
+      );
+    }
+
+    ops.push(
+      'BT /F1 7.5 Tf 0.431 0.416 0.388 rg 520 494 Td (' +
+        pdfEscape(
+          'KONINKLIJKE VERENIGING HET FRIESCH PAARDEN-STAMBOEK (KFPS)'
+        ) +
+        ') Tj ET'
+    );
+
+    // 4-Column Table Geometry: x = 40..802 (w = 762), header y = 458..474, tree y = 74..458 (h = 384)
+    const tableX = 40;
+    const tableW = 762;
+    const colW = tableW / 4; // 190.5
+    const headerY = 458;
+    const headerH = 16;
+    const gridBottom = 74;
+    const gridH = 384; // 16 * 24
+
+    // Column Header Strip
+    ops.push(`0.094 0.094 0.086 rg ${tableX} ${headerY} ${tableW} ${headerH} re f`);
+    const colHeaders =
+      lang === 'es'
+        ? [
+            'GEN. 1 - PADRES',
+            'GEN. 2 - ABUELOS',
+            'GEN. 3 - BISABUELOS',
+            'GEN. 4 - TATARABUELOS',
+          ]
+        : [
+            'GEN. 1 - PARENTS',
+            'GEN. 2 - GRANDPARENTS',
+            'GEN. 3 - GREAT-GRANDPARENTS',
+            'GEN. 4 - 2ND GREAT-GRANDPARENTS',
+          ];
+
+    colHeaders.forEach((hdr, cIdx) => {
+      const cx = tableX + cIdx * colW;
+      ops.push(
+        `BT /F2 7.5 Tf 0.776 0.698 0.541 rg ${(cx + 6).toFixed(1)} ${headerY + 5} Td (${pdfEscape(hdr)}) Tj ET`
+      );
+    });
+
+    const gen1Roles = lang === 'es' ? ['PADRE', 'MADRE'] : ['SIRE', 'DAM'];
+    const gen2Roles =
+      lang === 'es'
+        ? ['ABUELO PATERNO', 'ABUELA PATERNA', 'ABUELO MATERNO', 'ABUELA MATERNA']
+        : ['PATERNAL GRANDSIRE', 'PATERNAL GRANDDAM', 'MATERNAL GRANDSIRE', 'MATERNAL GRANDDAM'];
+
+    const generations: Array<{ items: string[]; tier: 1 | 2 | 3 | 4 }> = [
+      { items: pedigree.gen1, tier: 1 },
+      { items: pedigree.gen2, tier: 2 },
+      { items: pedigree.gen3, tier: 3 },
+      { items: pedigree.gen4, tier: 4 },
+    ];
+
+    generations.forEach(({ items, tier }, colIdx) => {
+      const cx = tableX + colIdx * colW;
+      const cellH = gridH / items.length;
+
+      items.forEach((raw, rowIdx) => {
+        // Top-to-bottom order: rowIdx 0 is at the top of the grid
+        const cellTop = gridBottom + gridH - rowIdx * cellH;
+        const cellBottom = cellTop - cellH;
+        const isMale = rowIdx % 2 === 0;
+        const { name: ancName, predicate } = splitPedigreeLabel(raw);
+
+        // Background fill
+        if (isMale) {
+          ops.push(
+            `0.968 0.962 0.948 rg ${cx.toFixed(1)} ${cellBottom.toFixed(1)} ${colW.toFixed(1)} ${cellH.toFixed(1)} re f`
+          );
+          // Subtle bronze left bar for stallions/males
+          ops.push(
+            `0.776 0.698 0.541 rg ${cx.toFixed(1)} ${cellBottom.toFixed(1)} 2.2 ${cellH.toFixed(1)} re f`
+          );
+        } else {
+          ops.push(
+            `0.935 0.922 0.896 rg ${cx.toFixed(1)} ${cellBottom.toFixed(1)} ${colW.toFixed(1)} ${cellH.toFixed(1)} re f`
+          );
+        }
+
+        // Cell border
+        ops.push(
+          `0.82 0.79 0.74 RG 0.45 w ${cx.toFixed(1)} ${cellBottom.toFixed(1)} ${colW.toFixed(1)} ${cellH.toFixed(1)} re S`
+        );
+
+        const textX = (cx + 7).toFixed(1);
+        const midY = cellBottom + cellH / 2;
+
+        if (tier === 1) {
+          ops.push(
+            `BT /F2 7 Tf 0.490 0.420 0.290 rg ${textX} ${(midY + 18).toFixed(1)} Td (${pdfEscape(gen1Roles[rowIdx])}) Tj ET`
+          );
+          const nameLines = wrapText(ancName, 26).slice(0, 2);
+          let ty = midY + 4;
+          nameLines.forEach((nl) => {
+            ops.push(
+              `BT /F2 10.5 Tf 0.094 0.094 0.086 rg ${textX} ${ty.toFixed(1)} Td (${pdfEscape(nl)}) Tj ET`
+            );
+            ty -= 12.5;
+          });
+          if (predicate) {
+            ops.push(
+              `BT /F1 8 Tf 0.431 0.416 0.388 rg ${textX} ${(ty - 1).toFixed(1)} Td (${pdfEscape(truncateText(predicate, 34))}) Tj ET`
+            );
+          }
+        } else if (tier === 2) {
+          ops.push(
+            `BT /F2 6.5 Tf 0.490 0.420 0.290 rg ${textX} ${(midY + 14).toFixed(1)} Td (${pdfEscape(gen2Roles[rowIdx])}) Tj ET`
+          );
+          const nameLines = wrapText(ancName, 29).slice(0, 2);
+          let ty = midY + 2;
+          nameLines.forEach((nl) => {
+            ops.push(
+              `BT /F2 9 Tf 0.094 0.094 0.086 rg ${textX} ${ty.toFixed(1)} Td (${pdfEscape(nl)}) Tj ET`
+            );
+            ty -= 11;
+          });
+          if (predicate) {
+            ops.push(
+              `BT /F1 7.2 Tf 0.431 0.416 0.388 rg ${textX} ${(ty - 1).toFixed(1)} Td (${pdfEscape(truncateText(predicate, 36))}) Tj ET`
+            );
+          }
+        } else if (tier === 3) {
+          const nameLines = wrapText(ancName, 32).slice(0, 2);
+          if (nameLines.length === 1) {
+            const nameY = predicate ? midY + 2 : midY - 3;
+            ops.push(
+              `BT /F2 8 Tf 0.094 0.094 0.086 rg ${textX} ${nameY.toFixed(1)} Td (${pdfEscape(nameLines[0])}) Tj ET`
+            );
+            if (predicate) {
+              ops.push(
+                `BT /F1 6.6 Tf 0.431 0.416 0.388 rg ${textX} ${(midY - 8.5).toFixed(1)} Td (${pdfEscape(truncateText(predicate, 40))}) Tj ET`
+              );
+            }
+          } else {
+            ops.push(
+              `BT /F2 7.6 Tf 0.094 0.094 0.086 rg ${textX} ${(midY + 7).toFixed(1)} Td (${pdfEscape(nameLines[0])}) Tj ET`
+            );
+            ops.push(
+              `BT /F2 7.6 Tf 0.094 0.094 0.086 rg ${textX} ${(midY - 2.5).toFixed(1)} Td (${pdfEscape(nameLines[1])}) Tj ET`
+            );
+            if (predicate) {
+              ops.push(
+                `BT /F1 6.3 Tf 0.431 0.416 0.388 rg ${textX} ${(midY - 11.5).toFixed(1)} Td (${pdfEscape(truncateText(predicate, 40))}) Tj ET`
+              );
+            }
+          }
+        } else {
+          // Tier 4: 16 rows x 24 pt height
+          const shortName = truncateText(ancName, 36);
+          if (predicate) {
+            ops.push(
+              `BT /F2 7.1 Tf 0.094 0.094 0.086 rg ${textX} ${(cellBottom + 13.5).toFixed(1)} Td (${pdfEscape(shortName)}) Tj ET`
+            );
+            ops.push(
+              `BT /F1 5.9 Tf 0.431 0.416 0.388 rg ${textX} ${(cellBottom + 4.8).toFixed(1)} Td (${pdfEscape(truncateText(predicate, 44))}) Tj ET`
+            );
+          } else {
+            ops.push(
+              `BT /F2 7.3 Tf 0.094 0.094 0.086 rg ${textX} ${(cellBottom + 9.2).toFixed(1)} Td (${pdfEscape(shortName)}) Tj ET`
+            );
+          }
+        }
+      });
+    });
+
+    // Crisp outer border around the 4-gen table + paternal/maternal divider line at exact midpoint
+    ops.push(`0.130 0.098 0.082 RG 0.9 w ${tableX} ${gridBottom} ${tableW} ${gridH + headerH} re S`);
+    const midGridY = gridBottom + gridH / 2;
+    ops.push(`0.490 0.420 0.290 RG 1.2 w ${tableX} ${midGridY} m ${tableX + tableW} ${midGridY} l S`);
+
+    // Subtle legend inside bottom of certificate frame
+    ops.push(
+      'BT /F1 7.2 Tf 0.431 0.416 0.388 rg 40 65 Td (' +
+        pdfEscape(
+          lang === 'es'
+            ? 'Genealogia de 4 generaciones verificada conforme al certificado de origen KFPS. Barra dorada: semental (macho).'
+            : '4-generation pedigree verified per original KFPS registration certificate. Gold accent: stallion (male).'
+        ) +
+        ') Tj ET'
+    );
+
+    // Compact Landscape Bottom Footer Box
+    ops.push('0.918 0.902 0.875 rg 28 20 786 30 re f');
+    ops.push('0.094 0.094 0.086 RG 0.8 w 28 20 786 30 re S');
+    ops.push(
+      'BT /F2 8.5 Tf 0.094 0.094 0.086 rg 40 37 Td (' +
+        pdfEscape('CUADRA IMPERIAL LOY  -  ZAPOTLANEJO Y LA BARCA, JALISCO, MEXICO') +
+        ') Tj ET'
+    );
+    ops.push(
+      'BT /F1 8 Tf 0.431 0.416 0.388 rg 40 26 Td (' +
+        pdfEscape(`WhatsApp Oficial: ${whatsapp}   |   Correo: ${email}   |   Visitas privadas con cita previa`) +
+        ') Tj ET'
+    );
+  } else {
   // 2. Top Header Banner: Carbón Mate (#181816 -> 0.094 0.094 0.086)
   ops.push('0.094 0.094 0.086 rg');
   ops.push('36 742 523 66 re f');
@@ -496,6 +774,9 @@ function generateHorsePdfBuffer(params: {
         ? [[lang === 'es' ? 'Full Paper / Premios' : 'Full Paper / Awards', `${fullPaper}  |  ${awards}`] as [string, string]]
         : []),
       [lang === 'es' ? 'Padre (Sire)' : 'Sire', sire],
+      ...(pedigree?.gen2?.[0]
+        ? [[lang === 'es' ? 'Abuelo Paterno' : 'Paternal Grandsire', pedigree.gen2[0]] as [string, string]]
+        : []),
       [lang === 'es' ? 'Madre (Dam)' : 'Dam', dam],
       [lang === 'es' ? 'Abuelo Materno (Damsire)' : 'Maternal Grandsire', damsire],
       [lang === 'es' ? 'Nacionalidad' : 'Nationality', origin],
@@ -556,6 +837,7 @@ function generateHorsePdfBuffer(params: {
       ) +
       ') Tj ET'
   );
+  }
 
   const streamContent = ops.join('\n');
   const streamBuffer = Buffer.from(streamContent, 'latin1');
@@ -601,7 +883,7 @@ function generateHorsePdfBuffer(params: {
   startObj(3);
   const xObjectRef = embedImage ? ' /XObject << /Im1 7 0 R >>' : '';
   pushStr(
-    `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >>${xObjectRef} >> /Contents 6 0 R >>`
+    `<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${pageW} ${pageH}] /Resources << /Font << /F1 4 0 R /F2 5 0 R >>${xObjectRef} >> /Contents 6 0 R >>`
   );
   endObj();
 
@@ -736,6 +1018,7 @@ export async function GET(
     sire: horse.sire || 'N/A',
     dam: horse.dam || 'N/A',
     damsire: horse.damsire || 'N/A',
+    pedigree: horse.pedigree || null,
     level: formatDomaLevel(horse.level, lang) || '—',
     description: lang === 'es' ? horse.descriptionEs : horse.descriptionEn,
     bloodline: lang === 'es' ? horse.bloodlineEs : horse.bloodlineEn,

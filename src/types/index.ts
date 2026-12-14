@@ -53,6 +53,34 @@ export interface PrivateDocument {
   uploadedAt: string;
 }
 
+export interface HorsePedigree {
+  /** Generación 1 (2): [Padre, Madre] */
+  gen1: [string, string];
+  /** Generación 2 (4): [Abuelo paterno, Abuela paterna, Abuelo materno, Abuela materna] */
+  gen2: [string, string, string, string];
+  /** Generación 3 (8): Bisabuelos y bisabuelas en orden KFPS (lado paterno -> lado materno) */
+  gen3: [string, string, string, string, string, string, string, string];
+  /** Generación 4 (16): Tatarabuelos y tatarabuelas en orden KFPS (lado paterno -> lado materno) */
+  gen4: [
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+    string,
+  ];
+}
+
 export interface AdminHorse {
   id: string;
   name: string;
@@ -70,6 +98,7 @@ export interface AdminHorse {
   damsire: string | null;
   dam: string | null;
   showDam: boolean;
+  pedigree?: HorsePedigree | null;
   awards: ControlledAward[];
   level: DomaLevel;
   bloodlineEs: string;
@@ -82,6 +111,14 @@ export interface AdminHorse {
   internalPriceMxn: number | null;
   internalPriceUsd: number | null;
   showFromPriceInCatalog: boolean;
+  // SALE & CLIENT DATA (PRIVATE - NEVER SENT TO PUBLIC CLIENT, EXCEPT soldAt FOR 30-DAY VISIBILITY)
+  soldAt?: string | null; // YYYY-MM-DD (after 30 days hidden from public site; never deleted in panel)
+  buyerName?: string | null;
+  buyerPhone?: string | null;
+  buyerCity?: string | null;
+  buyerEmail?: string | null;
+  salePriceMxn?: number | null;
+  saleNotes?: string | null;
   // MEDIA
   coverPhoto: string;
   hoverPhoto: string | null;
@@ -97,10 +134,18 @@ export interface AdminHorse {
   updatedAt: string;
 }
 
-// Public DTO strips internalPriceMxn, internalPriceUsd, microchip number, and raw private docs
+// Public DTO strips internal prices, client/buyer PII, and raw private docs
 export type PublicHorse = Omit<
   AdminHorse,
-  'internalPriceMxn' | 'internalPriceUsd' | 'privateDocuments'
+  | 'internalPriceMxn'
+  | 'internalPriceUsd'
+  | 'privateDocuments'
+  | 'buyerName'
+  | 'buyerPhone'
+  | 'buyerCity'
+  | 'buyerEmail'
+  | 'salePriceMxn'
+  | 'saleNotes'
 > & {
   availableDocumentTypes: Array<'passport' | 'pedigree' | 'vet_report' | 'xrays'>;
 };

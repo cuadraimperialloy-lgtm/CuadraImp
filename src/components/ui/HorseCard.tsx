@@ -7,45 +7,29 @@ import { motion } from 'framer-motion';
 import { Bookmark } from 'lucide-react';
 import type { PublicHorse } from '@/types';
 import { useGallery } from '@/context/GalleryContext';
-import {
-  calculateHorseAge,
-  formatHorseStatus,
-} from '@/lib/utils';
+import { formatHorseStatus } from '@/lib/utils';
+import { HorsePedigreeSummary } from '@/components/ui/HorsePedigreeSummary';
 
 export function HorseCard({
   horse,
   index = 0,
   priority = false,
+  bloodlineHighlight = null,
 }: {
   horse: PublicHorse;
   index?: number;
   priority?: boolean;
+  bloodlineHighlight?: { stallion: string; role: string } | null;
 }) {
   const router = useRouter();
   const { lang, dict, isSelected, toggleSelection } = useGallery();
   const [hovered, setHovered] = useState(false);
 
   const saved = isSelected(horse.slug);
-  const ageText = calculateHorseAge(horse.birthDate, lang);
   const statusText =
     horse.type === 'stud'
       ? dict.home.stallions.studOnlyTag
       : formatHorseStatus(horse.status, lang);
-
-  const metaParts: string[] = [];
-  if (horse.sire) {
-    metaParts.push(
-      horse.damsire
-        ? `${horse.sire} × ${horse.damsire}`
-        : `${dict.home.collection.sirePrefix} ${horse.sire}`
-    );
-  }
-  if (ageText) {
-    metaParts.push(ageText);
-  }
-  if (horse.heightM) {
-    metaParts.push(`${horse.heightM.toFixed(2)} m`);
-  }
 
   const detailHref = `/${lang}/ejemplares/${horse.slug}`;
   const primaryAlt =
@@ -162,10 +146,30 @@ export function HorseCard({
           </div>
         </div>
 
-        {metaParts.length > 0 && (
-          <p className="text-[14.5px] text-tinta-diluida tabular-specs pt-0.5">
-            {metaParts.join(' · ')}
-          </p>
+        <HorsePedigreeSummary
+          sire={horse.sire}
+          damsire={horse.damsire}
+          birthDate={horse.birthDate}
+          heightM={horse.heightM}
+          lang={lang}
+          className="pt-1"
+        />
+
+        {bloodlineHighlight && (
+          <div className="pt-0.5">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-niebla border border-bronce/40 text-[11px] text-tinta tabular-specs">
+              <span className="w-1.5 h-1.5 rounded-full bg-bronce shrink-0" />
+              <span className="text-tinta-diluida">
+                {lang === 'es' ? 'Línea' : 'Line'}:
+              </span>
+              <strong className="font-semibold text-tinta">
+                {bloodlineHighlight.stallion}
+              </strong>
+              <span className="text-bronce font-medium">
+                · {bloodlineHighlight.role}
+              </span>
+            </span>
+          </div>
         )}
 
         {/* Clean Action Footer */}

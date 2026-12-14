@@ -18,14 +18,15 @@ import {
 } from '@/components/ui/Primitives';
 import { Reveal } from '@/components/ui/MotionPrimitives';
 import { HorseCard } from '@/components/ui/HorseCard';
+import { HorsePedigreeSummary } from '@/components/ui/HorsePedigreeSummary';
 
 const HERO_SHOWCASE = [
   {
     name: 'Yde fan de Kamp',
     code: 'YDE',
     slug: 'yde',
-    tagEs: 'Wolter 513 (AA) × Eise 489 (Sport-Elite AAA) · 1.72 m · Full Paper',
-    tagEn: 'Wolter 513 (AA) × Eise 489 (Sport-Elite AAA) · 1.72 m · Full Paper',
+    tagEs: 'Wolter 513 × Eise 489 · 1.76 m · Full Paper',
+    tagEn: 'Wolter 513 × Eise 489 · 1.76 m · Full Paper',
     photo: '/images/horses/Yde/Yde_1.jpg',
     video: '/images/horses/Yde/Yde_Trote.mp4',
   },
@@ -33,8 +34,8 @@ const HERO_SHOWCASE = [
     name: 'Xavi fan Veldzicht',
     code: 'XAV',
     slug: 'xavi',
-    tagEs: 'Wolter 513 (AA) × Fabe 348 (Sport Pref) · Full Paper',
-    tagEn: 'Wolter 513 (AA) × Fabe 348 (Sport Pref) · Full Paper',
+    tagEs: 'Wolter 513 × Tsjalke 397 · Full Paper',
+    tagEn: 'Wolter 513 × Tsjalke 397 · Full Paper',
     photo: '/images/horses/Xavi/Xavi_1.jpg',
     video: '/images/horses/Xavi/Xavi_1.mp4',
   },
@@ -42,8 +43,8 @@ const HERO_SHOWCASE = [
     name: 'Wilco WT fan de Boerdam',
     code: 'WIL',
     slug: 'wilco',
-    tagEs: 'Tiede 501 (Sport AAA) × Alwin 469 (Sport Pref AAA) · Ster · Full Paper',
-    tagEn: 'Tiede 501 (Sport AAA) × Alwin 469 (Sport Pref AAA) · Ster · Full Paper',
+    tagEs: 'Tiede 501 × Hette 481 · Ster · Full Paper',
+    tagEn: 'Tiede 501 × Hette 481 · Ster · Full Paper',
     photo: '/images/horses/Wilco/Wilco_1.jpg',
     video: '/images/horses/Wilco/Wilco_Trote.mp4',
   },
@@ -51,8 +52,8 @@ const HERO_SHOWCASE = [
     name: 'Aylan',
     code: 'AYL',
     slug: 'aylan',
-    tagEs: 'Hilbrand 525 (Sport AAA) × Hette 481 (Sport AAA) · 1.65 m · 2e premie',
-    tagEn: 'Hilbrand 525 (Sport AAA) × Hette 481 (Sport AAA) · 1.65 m · 2e premie',
+    tagEs: 'Hilbrand 525 × Menne 496 · 1.65 m · 2e premie',
+    tagEn: 'Hilbrand 525 × Menne 496 · 1.65 m · 2e premie',
     photo: '/images/horses/Aylan/Aylan_1.jpg',
     video: '/images/horses/Aylan/Aylan_Trote.mp4',
   },
@@ -278,11 +279,15 @@ export function HomeView() {
                       <h3 className="font-display-split font-bold text-[28px] text-tinta uppercase">
                         {stallion.name}
                       </h3>
-                      <p className="text-[14px] text-tinta-diluida mt-2 leading-relaxed">
-                        {lang === 'es'
-                          ? stallion.bloodlineEs
-                          : stallion.bloodlineEn}
-                      </p>
+                      <HorsePedigreeSummary
+                        sire={stallion.sire}
+                        damsire={stallion.damsire}
+                        birthDate={stallion.birthDate}
+                        heightM={stallion.heightM}
+                        lang={lang}
+                        compact
+                        className="mt-2.5"
+                      />
                     </div>
                   </div>
 

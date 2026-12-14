@@ -41,8 +41,8 @@
         "2e premie"
       ],
       "level": null,
-      "bloodlineEs": "Padre: Wolter 513 (AA) · Madre: Fopkje fan de Lege Geaën (Ster) · Abuelo directo destacado: Eise 489 (Sport-Elite AAA).",
-      "bloodlineEn": "Sire: Wolter 513 (AA) · Dam: Fopkje fan de Lege Geaën (Ster) · Featured maternal grandsire: Eise 489 (Sport-Elite AAA).",
+      "bloodlineEs": "Padre: Wolter 513 (AA) · Madre: Fopkje fan de Lege Geaën (Ster) · Abuelo materno: Eise 489 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Wolter 513 (AA) · Dam: Fopkje fan de Lege Geaën (Ster) · Maternal grandsire: Eise 489 (Sport-Elite AAA).",
       "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202301054, Full Paper (Sí), 2e premie y 1.76 m de alzada. Nacido el 2023-04-10. Microchip: •••• 0814.",
       "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202301054, Full Paper (Yes), 2e premie and 1.76 m height. Born 2023-04-10. Microchip: •••• 0814.",
       "vetSummaryEs": "",
@@ -108,7 +108,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 1,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Wolter 513 (AA)",
+          "Fopkje fan de Lege Geaën (Ster)"
+        ],
+        "gen2": [
+          "Fabe 348 (Sport Pref)",
+          "Zandra fân Bartlehiem (Ster Pref *6)",
+          "Eise 489 (Sport-Elite AAA)",
+          "Liaukje fan de Lege Geaën (Ster Sport Pref *6)"
+        ],
+        "gen3": [
+          "Melle 311 (Sport)",
+          "Kee (Ster)",
+          "Karst 362",
+          "Idske fan 'e Efterwei (Ster Pref *7)",
+          "Maurits 437 (Sport)",
+          "Lieke fan Hylpen (Ster Pref Prest *4)",
+          "Folkert 353 (Sport Pref)",
+          "Tamarinde (Ster Pref *7)"
+        ],
+        "gen4": [
+          "Frans 289",
+          "Woltje (Ster Pref *4)",
+          "Romke 234",
+          "Hilja (Ster)",
+          "Doeke 287",
+          "Romkje (Ster Pref *6)",
+          "Naen 264 (Pref)",
+          "Tjallie (Ster)",
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Olof 315 (Sport Pref)",
+          "Wieke fan Hylpen (Ster Pref *6)",
+          "Feitse 293 (Pref)",
+          "Leentsje J. (Ster Pref *5)",
+          "Sander 269",
+          "Maaike-T (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-aylan",
@@ -124,15 +170,15 @@
       "microchip": "4959",
       "fullPaper": false,
       "sire": "Hilbrand 525 (Sport AAA)",
-      "damsire": "Hette 481 (Sport AAA)",
+      "damsire": "Menne 496 (Sport AA)",
       "dam": "Madelief van Schafer",
       "showDam": true,
       "awards": [
         "2e premie"
       ],
       "level": null,
-      "bloodlineEs": "Padre: Hilbrand 525 (Sport AAA) · Madre: Madelief van Schafer · Abuelo directo destacado: Hette 481 (Sport AAA).",
-      "bloodlineEn": "Sire: Hilbrand 525 (Sport AAA) · Dam: Madelief van Schafer · Featured maternal grandsire: Hette 481 (Sport AAA).",
+      "bloodlineEs": "Padre: Hilbrand 525 (Sport AAA) · Madre: Madelief van Schafer · Abuelo materno: Menne 496 (Sport AA).",
+      "bloodlineEn": "Sire: Hilbrand 525 (Sport AAA) · Dam: Madelief van Schafer · Maternal grandsire: Menne 496 (Sport AA).",
       "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202400235, 2e premie y 1.65 m de alzada. Nacido el 2024-02-25. Microchip: •••• 4959.",
       "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202400235, 2e premie and 1.65 m height. Born 2024-02-25. Microchip: •••• 4959.",
       "vetSummaryEs": "",
@@ -145,8 +191,8 @@
       "gallery": [
         {
           "url": "/images/horses/Aylan/Aylan_1.jpg",
-          "altEs": "Aylan, frisón europeo (Hilbrand 525 x Hette 481) en Zapotlanejo",
-          "altEn": "Aylan, European Friesian (Hilbrand 525 x Hette 481) in Zapotlanejo"
+          "altEs": "Aylan, frisón europeo (Hilbrand 525 x Menne 496) en Zapotlanejo",
+          "altEn": "Aylan, European Friesian (Hilbrand 525 x Menne 496) in Zapotlanejo"
         },
         {
           "url": "/images/horses/Aylan/Aylan_2.jpg",
@@ -193,7 +239,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 2,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Hilbrand 525 (Sport AAA)",
+          "Madelief van Schafer"
+        ],
+        "gen2": [
+          "Hette 481 (Sport AAA)",
+          "Sjoukje B. (Kroon AA)",
+          "Menne 496 (Sport AA)",
+          "Renske Siewe (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Norbert 444 (Sport Pref AAA)",
+          "Tsjikke Z.",
+          "Alwin 469 (Sport Pref AAA)",
+          "Blomkje fan 'e Hynsteblom (Ster)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Nynke fan 't Skânswyke (Ster Pref AAA *6)",
+          "Lolke 371 (Sport)",
+          "Siewe (Ster)"
+        ],
+        "gen4": [
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Rindert 406 (Sport)",
+          "Winneke J. (Ster)",
+          "Felle 422 (Sport)",
+          "Waldiena B.L. (Ster)",
+          "Haitse 425 (Sport-Elite)",
+          "Terkje fan 'e Hynsteblom (Ster Pref AA *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Beart 411 (Sport Pref)",
+          "Eefke fan de Bosk (Ster Pref *4)",
+          "Oege 267 (Pref)",
+          "Zwaantje F. (Ster)",
+          "Wicher 334",
+          "Tjitske v.d. V. (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-ykpe",
@@ -209,13 +301,13 @@
       "microchip": "0525",
       "fullPaper": false,
       "sire": "Pier 448 (Sport AA)",
-      "damsire": "Beart 411 (Sport Pref)",
+      "damsire": "Take 455 (Sport AA)",
       "dam": "Xante",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Pier 448 (Sport AA) · Madre: Xante · Abuelo directo destacado: Beart 411 (Sport Pref).",
-      "bloodlineEn": "Sire: Pier 448 (Sport AA) · Dam: Xante · Featured maternal grandsire: Beart 411 (Sport Pref).",
+      "bloodlineEs": "Padre: Pier 448 (Sport AA) · Madre: Xante · Abuelo materno: Take 455 (Sport AA).",
+      "bloodlineEn": "Sire: Pier 448 (Sport AA) · Dam: Xante · Maternal grandsire: Take 455 (Sport AA).",
       "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202302638 y 1.68 m de alzada. Nacido el 2023-05-29. Microchip: •••• 0525.",
       "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202302638 and 1.68 m height. Born 2023-05-29. Microchip: •••• 0525.",
       "vetSummaryEs": "",
@@ -228,8 +320,8 @@
       "gallery": [
         {
           "url": "/images/horses/Ykpe/Ykpe_1.jpg",
-          "altEs": "Ypke G., frisón KFPS (Pier 448 x Beart 411) en Zapotlanejo",
-          "altEn": "Ypke G., KFPS Friesian (Pier 448 x Beart 411) in Zapotlanejo"
+          "altEs": "Ypke G., frisón KFPS (Pier 448 x Take 455) en Zapotlanejo",
+          "altEn": "Ypke G., KFPS Friesian (Pier 448 x Take 455) in Zapotlanejo"
         },
         {
           "url": "/images/horses/Ykpe/Ykpe_2.jpg",
@@ -281,7 +373,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 3,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Pier 448 (Sport AA)",
+          "Xante"
+        ],
+        "gen2": [
+          "Beart 411 (Sport Pref)",
+          "Jikke N. (Ster)",
+          "Take 455 (Sport AA)",
+          "Amber G."
+        ],
+        "gen3": [
+          "Jasper 366 (Sport Elite Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Aiso 279",
+          "Frisianna (Pref *4)",
+          "Jakob 302 (Sport)",
+          "Iemkje ut 'e Reiden (Ster Pref Prest *5)",
+          "Brandus 345 (Sport Pref)",
+          "Femke van de Gonda"
+        ],
+        "gen4": [
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Feitse 293 (Pref)",
+          "Kingke (Model Pref *4)",
+          "Tsjalling 235 (Pref)",
+          "Lipkjen (Model Pref *5)",
+          "Mark 232 (Pref)",
+          "Mariannaa",
+          "Naen 264 (Pref)",
+          "Tunke (Ster)",
+          "Oltman 317",
+          "Atsje H. (Ster Pref *5)",
+          "Reitse 272 (Sport Pref)",
+          "Hoogheid (Ster)",
+          "Sape 381 (Sport)",
+          "Liskje (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-tebbe",
@@ -298,12 +436,12 @@
       "fullPaper": false,
       "sire": "Gerben 479 (Sport AAA)",
       "damsire": "Wytse 462 (Sport-Elite AAA)",
-      "dam": "Anne Anne S",
+      "dam": "Anne Anne S.",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Gerben 479 (Sport AAA) · Madre: Anne Anne S · Abuelo directo destacado: Wytse 462 (Sport-Elite AAA).",
-      "bloodlineEn": "Sire: Gerben 479 (Sport AAA) · Dam: Anne Anne S · Featured maternal grandsire: Wytse 462 (Sport-Elite AAA).",
+      "bloodlineEs": "Padre: Gerben 479 (Sport AAA) · Madre: Anne Anne S. · Abuelo materno: Wytse 462 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Gerben 479 (Sport AAA) · Dam: Anne Anne S. · Maternal grandsire: Wytse 462 (Sport-Elite AAA).",
       "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202203577 y 1.66 m de alzada. Nacido el 2022-05-17. Microchip: •••• 2320.",
       "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202203577 and 1.66 m height. Born 2022-05-17. Microchip: •••• 2320.",
       "vetSummaryEs": "",
@@ -364,7 +502,54 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 4,
-      "updatedAt": "2026-12-04T21:50:00Z"
+      "updatedAt": "2026-12-04T21:50:00Z",
+      "pedigree": {
+        "gen1": [
+          "Gerben 479 (Sport AAA)",
+          "Anne Anne S."
+        ],
+        "gen2": [
+          "Doaitsen 420 (Sport)",
+          "Seija van de Olde Mette Moate (Ster Pref A *7)",
+          "Wytse 462 (Sport-Elite AAA)",
+          "Caroliena"
+        ],
+        "gen3": [
+          "Wander 352",
+          "Wieke van Schuilenburg (Model Pref Prest *6)",
+          "Sape 381 (Sport)",
+          "Wobcke van 't Geerland (Ster Pref Prest *7)",
+          "Arjen 417 (Sport)",
+          "Wilinda K. (Ster Pref *7)",
+          "Fetse 349 (Sport)",
+          "Lotte S. (Ster)"
+        ],
+        "gen4": [
+          "Barteld 292",
+          "Nylke S. (Ster Pref *4)",
+          "Reitse 272 (Sport Pref)",
+          "Bertina (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Olcha (Model Pref Prest *6)",
+          "Rypke 321",
+          "Ourenske (Ster Pref *5)",
+          "Erik 351 (Sport)",
+          "Femke v. Hiddum (Ster)",
+          "Oege 267 (Pref)",
+          "Rix (Model Pref *9)",
+          "Feitse 293 (Pref)",
+          "Ordina B. (Ster)",
+          "Piter 312",
+          "Betsie van d' Oosteresch"
+        ]
+      },
+      "soldAt": "2026-12-04",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-ulke",
@@ -380,13 +565,13 @@
       "microchip": "3634",
       "fullPaper": false,
       "sire": "Gerben 479 (Sport AAA)",
-      "damsire": "Doaitsen 420 (Sport)",
+      "damsire": "Teeuwis 389 (Sport)",
       "dam": "Teuntje van 't Heidehoefke",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Gerben 479 (Sport AAA) · Madre: Teuntje van 't Heidehoefke · Abuelo directo destacado: Doaitsen 420 (Sport).",
-      "bloodlineEn": "Sire: Gerben 479 (Sport AAA) · Dam: Teuntje van 't Heidehoefke · Featured maternal grandsire: Doaitsen 420 (Sport).",
+      "bloodlineEs": "Padre: Gerben 479 (Sport AAA) · Madre: Teuntje van 't Heidehoefke · Abuelo materno: Teeuwis 389 (Sport).",
+      "bloodlineEn": "Sire: Gerben 479 (Sport AAA) · Dam: Teuntje van 't Heidehoefke · Maternal grandsire: Teeuwis 389 (Sport).",
       "descriptionEs": "Frisón europeo macho entero ubicado en CEDIS Zapotlanejo, con registro KFPS 202201735 y 1.64 m de alzada. Nacido el 2022-04-25. Microchip: •••• 3634.",
       "descriptionEn": "European Friesian stallion located at CEDIS Zapotlanejo, with KFPS registration 202201735 and 1.64 m height. Born 2022-04-25. Microchip: •••• 3634.",
       "vetSummaryEs": "",
@@ -434,7 +619,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 5,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Gerben 479 (Sport AAA)",
+          "Teuntje van 't Heidehoefke"
+        ],
+        "gen2": [
+          "Doaitsen 420 (Sport)",
+          "Seija van de Olde Mette Moate (Ster Pref A *6)",
+          "Teeuwis 389 (Sport)",
+          "Froukje van 't Heidehoefke"
+        ],
+        "gen3": [
+          "Wander 352",
+          "Wieke van Schuilenburg (Model Pref Prest *6)",
+          "Sape 381 (Sport)",
+          "Wobcke van 't Geerland (Ster Pref Prest *7)",
+          "Fetse 349 (Sport)",
+          "Anke van 't Leegmar (Ster)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Britt v.d. Smalbemde"
+        ],
+        "gen4": [
+          "Barteld 292",
+          "Nylke S. (Ster Pref *4)",
+          "Reitse 272 (Sport Pref)",
+          "Bertina (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Olcha (Model Pref Prest *6)",
+          "Rypke 321",
+          "Ourenske (Ster Pref *5)",
+          "Feitse 293 (Pref)",
+          "Ordina B. (Ster)",
+          "Reitse 272 (Sport Pref)",
+          "Leidy (Ster)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Sjaard 320",
+          "Ischa v.d. Smalbemde (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-brian-brobbey",
@@ -450,13 +681,13 @@
       "microchip": "4880",
       "fullPaper": true,
       "sire": "Hielke 530 (AAA)",
-      "damsire": "Jurre 495 (Sport-Elite AAA)",
+      "damsire": "Tsjalke 397",
       "dam": "Geartsje 'fan Great Beckum' (Ster)",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Hielke 530 (AAA) · Madre: Geartsje 'fan Great Beckum' (Ster) · Abuelo directo destacado: Jurre 495 (Sport-Elite AAA).",
-      "bloodlineEn": "Sire: Hielke 530 (AAA) · Dam: Geartsje 'fan Great Beckum' (Ster) · Featured maternal grandsire: Jurre 495 (Sport-Elite AAA).",
+      "bloodlineEs": "Padre: Hielke 530 (AAA) · Madre: Geartsje 'fan Great Beckum' (Ster) · Abuelo materno: Tsjalke 397.",
+      "bloodlineEn": "Sire: Hielke 530 (AAA) · Dam: Geartsje 'fan Great Beckum' (Ster) · Maternal grandsire: Tsjalke 397.",
       "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202401948 y Full Paper (Sí). Nacido el 2024-04-27. Microchip: •••• 4880.",
       "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202401948 and Full Paper (Yes). Born 2024-04-27. Microchip: •••• 4880.",
       "vetSummaryEs": "",
@@ -469,8 +700,8 @@
       "gallery": [
         {
           "url": "/images/horses/Brian Brobbey/Brian Brobbey_1.jpeg",
-          "altEs": "Brian Brobbey v.d. Schans, frisón Full Paper (Hielke 530 x Jurre 495)",
-          "altEn": "Brian Brobbey v.d. Schans, Full Paper Friesian (Hielke 530 x Jurre 495)"
+          "altEs": "Brian Brobbey v.d. Schans, frisón Full Paper (Hielke 530 x Tsjalke 397)",
+          "altEn": "Brian Brobbey v.d. Schans, Full Paper Friesian (Hielke 530 x Tsjalke 397)"
         },
         {
           "url": "/images/horses/Brian Brobbey/Brian Brobbey_2.jpeg",
@@ -514,7 +745,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 6,
-      "updatedAt": "2026-12-04T21:52:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z",
+      "pedigree": {
+        "gen1": [
+          "Hielke 530 (AAA)",
+          "Geartsje 'fan Great Beckum' (Ster)"
+        ],
+        "gen2": [
+          "Jurre 495 (Sport-Elite AAA)",
+          "Hester L.W. (Ster Pref *4)",
+          "Tsjalke 397",
+          "Maya \"Fan Great Beckum\" (Ster)"
+        ],
+        "gen3": [
+          "Maurits 437 (Sport)",
+          "Teatske L. (Ster Pref Prest *5)",
+          "Jisse 433 (Sport AAA)",
+          "Wytske fan Sinserhûs (Ster Pref *5)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Time 398",
+          "Martzen 'fan Great Beckum' (Model Pref AA *5)"
+        ],
+        "gen4": [
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Grietsje (Ster)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Brecht (Ster)",
+          "Tsjerk 328 (Sport Pref)",
+          "Rasty (Ster Pref *5)",
+          "Tamme 276",
+          "Bontsje (Ster Pref *5)",
+          "Doeke 287",
+          "Ellie (Ster Pref *7)",
+          "Fetse 349 (Sport)",
+          "Katinga (Ster Pref Prest *5)",
+          "Reitse 272 (Sport Pref)",
+          "Neatocht (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-youp-grinse",
@@ -530,13 +807,13 @@
       "microchip": "3789",
       "fullPaper": false,
       "sire": "Teun 505 (Sport AAA)",
-      "damsire": "Bartele 472 (Sport AAA)",
+      "damsire": "Tsjalke 397",
       "dam": "Auke Wendela (Sport)",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Auke Wendela (Sport) · Abuelo directo destacado: Bartele 472 (Sport AAA).",
-      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Auke Wendela (Sport) · Featured maternal grandsire: Bartele 472 (Sport AAA).",
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Auke Wendela (Sport) · Abuelo materno: Tsjalke 397.",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Auke Wendela (Sport) · Maternal grandsire: Tsjalke 397.",
       "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202301185. Nacido el 2023-03-25. Microchip: •••• 3789.",
       "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202301185. Born 2023-03-25. Microchip: •••• 3789.",
       "vetSummaryEs": "",
@@ -549,8 +826,8 @@
       "gallery": [
         {
           "url": "/images/horses/Youp Grinse/Youp Grinse_1.jpeg",
-          "altEs": "Youp Grinse, frisón europeo (Teun 505 x Bartele 472)",
-          "altEn": "Youp Grinse, European Friesian (Teun 505 x Bartele 472)"
+          "altEs": "Youp Grinse, frisón europeo (Teun 505 x Tsjalke 397)",
+          "altEn": "Youp Grinse, European Friesian (Teun 505 x Tsjalke 397)"
         },
         {
           "url": "/images/horses/Youp Grinse/Youp Grinse_2.jpeg",
@@ -599,7 +876,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 7,
-      "updatedAt": "2026-12-04T21:52:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z",
+      "pedigree": {
+        "gen1": [
+          "Teun 505 (Sport AAA)",
+          "Auke Wendela (Sport)"
+        ],
+        "gen2": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *7)",
+          "Tsjalke 397",
+          "Wendela W."
+        ],
+        "gen3": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster AA)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Anton 343 (Sport Pref)",
+          "Geralde"
+        ],
+        "gen4": [
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Zilver Boszorg (Ster Pref Prest *6)",
+          "Brandus 345 (Sport Pref)",
+          "Elske (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Tamme 276",
+          "Bontsje (Ster Pref *5)",
+          "Doeke 287",
+          "Ellie (Ster Pref *7)",
+          "Oege 267 (Pref)",
+          "Iduna (Ster Pref Prest *10)",
+          "Lute 304 (Sport)",
+          "Odilla (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-yuma",
@@ -615,13 +938,13 @@
       "microchip": "2479",
       "fullPaper": false,
       "sire": "Epke 474 (Sport-Elite AAA)",
-      "damsire": "Beart 411 (Sport Pref)",
+      "damsire": "Wierd 409 (Sport)",
       "dam": "Akkelyn K.",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Epke 474 (Sport-Elite AAA) · Madre: Akkelyn K. · Abuelo directo destacado: Beart 411 (Sport Pref).",
-      "bloodlineEn": "Sire: Epke 474 (Sport-Elite AAA) · Dam: Akkelyn K. · Featured maternal grandsire: Beart 411 (Sport Pref).",
+      "bloodlineEs": "Padre: Epke 474 (Sport-Elite AAA) · Madre: Akkelyn K. · Abuelo materno: Wierd 409 (Sport).",
+      "bloodlineEn": "Sire: Epke 474 (Sport-Elite AAA) · Dam: Akkelyn K. · Maternal grandsire: Wierd 409 (Sport).",
       "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202302533. Nacido el 2023-05-19. Microchip: •••• 2479.",
       "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202302533. Born 2023-05-19. Microchip: •••• 2479.",
       "vetSummaryEs": "",
@@ -634,8 +957,8 @@
       "gallery": [
         {
           "url": "/images/horses/Yuma/Yuma_1.jpeg",
-          "altEs": "Yuma van The Ranch, frisón europeo (Epke 474 x Beart 411)",
-          "altEn": "Yuma van The Ranch, European Friesian (Epke 474 x Beart 411)"
+          "altEs": "Yuma van The Ranch, frisón europeo (Epke 474 x Wierd 409)",
+          "altEn": "Yuma van The Ranch, European Friesian (Epke 474 x Wierd 409)"
         },
         {
           "url": "/images/horses/Yuma/Yuma_2.jpeg",
@@ -679,7 +1002,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 8,
-      "updatedAt": "2026-12-04T21:52:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z",
+      "pedigree": {
+        "gen1": [
+          "Epke 474 (Sport-Elite AAA)",
+          "Akkelyn K."
+        ],
+        "gen2": [
+          "Beart 411 (Sport Pref)",
+          "Klaske Evaa D. (Ster)",
+          "Wierd 409 (Sport)",
+          "Gjetsje W. (Ster)"
+        ],
+        "gen3": [
+          "Jasper 366 (Sport Elite Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Anton 343 (Sport Pref)",
+          "Evaa (Ster)",
+          "Folkert 353 (Sport Pref)",
+          "Tsjitske ut de Poder (Ster Pref *5)",
+          "Jurjen 303",
+          "Jeltsje W."
+        ],
+        "gen4": [
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Feitse 293 (Pref)",
+          "Kingke (Model Pref *4)",
+          "Oege 267 (Pref)",
+          "Iduna (Ster Pref Prest *10)",
+          "Reitse 272 (Sport Pref)",
+          "Saapke (Ster Pref *4)",
+          "Feitse 293 (Pref)",
+          "Leentsje J. (Ster Pref *5)",
+          "Reitse 272 (Sport Pref)",
+          "Gayke (Ster)",
+          "Teake 273",
+          "Tiny (Model Pref *8)",
+          "Jochem 259 (Sport Pref)",
+          "Lyster (Model)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-youp-fan-vdv",
@@ -695,13 +1064,13 @@
       "microchip": "8083",
       "fullPaper": false,
       "sire": "Boet 516 (Sport AAA)",
-      "damsire": "Jouwe 485 (Sport AAA)",
+      "damsire": "Alke 468 (Sport AA)",
       "dam": "Wietsche R",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Boet 516 (Sport AAA) · Madre: Wietsche R · Abuelo directo destacado: Jouwe 485 (Sport AAA).",
-      "bloodlineEn": "Sire: Boet 516 (Sport AAA) · Dam: Wietsche R · Featured maternal grandsire: Jouwe 485 (Sport AAA).",
+      "bloodlineEs": "Padre: Boet 516 (Sport AAA) · Madre: Wietsche R · Abuelo materno: Alke 468 (Sport AA).",
+      "bloodlineEn": "Sire: Boet 516 (Sport AAA) · Dam: Wietsche R · Maternal grandsire: Alke 468 (Sport AA).",
       "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202300131. Nacido el 2023-02-16. Microchip: •••• 8083.",
       "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202300131. Born 2023-02-16. Microchip: •••• 8083.",
       "vetSummaryEs": "",
@@ -714,8 +1083,8 @@
       "gallery": [
         {
           "url": "/images/horses/Youp Fan/Youp Fan_1.jpeg",
-          "altEs": "Youp fan VDV, caballo frisón europeo (Boet 516 x Jouwe 485)",
-          "altEn": "Youp fan VDV, European Friesian horse (Boet 516 x Jouwe 485)"
+          "altEs": "Youp fan VDV, caballo frisón europeo (Boet 516 x Alke 468)",
+          "altEn": "Youp fan VDV, European Friesian horse (Boet 516 x Alke 468)"
         },
         {
           "url": "/images/horses/Youp Fan/Youp Fan_2.jpeg",
@@ -759,7 +1128,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 9,
-      "updatedAt": "2026-12-04T21:52:00Z"
+      "updatedAt": "2026-12-04T21:52:00Z",
+      "pedigree": {
+        "gen1": [
+          "Boet 516 (Sport AAA)",
+          "Wietsche R"
+        ],
+        "gen2": [
+          "Jouwe 485 (Sport AAA)",
+          "Nynke Ven (Ster)",
+          "Alke 468 (Sport AA)",
+          "Iris van Klaverfjouwer (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Pier 448 (Sport AA)",
+          "Ryanne V. (Kroon Sport *0)",
+          "Uldrik 457 (AAA)",
+          "Imkje v.d. Heikant (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Wiske van 't Oost (Ster Pref *8)",
+          "Otte 375",
+          "Kyra van Klaverfjouwer (Ster)"
+        ],
+        "gen4": [
+          "Beart 411 (Sport Pref)",
+          "Jikke N. (Ster)",
+          "Folkert 353 (Sport Pref)",
+          "Wike V. (Ster Pref *4)",
+          "Dries 421 (Sport)",
+          "Eeke fan 'e Vesta Hoeve (Ster Pref *4)",
+          "Sytse 385",
+          "Silke J. (Ster)",
+          "Melle 311 (Sport)",
+          "Kee (Ster)",
+          "Jakob 302 (Sport)",
+          "Dienke (Ster Pref *5)",
+          "Dirk 298 (Sport)",
+          "Mefrou (Model Pref Prest *11)",
+          "Olof 315 (Sport Pref)",
+          "Roelfke (Ster Pref *7)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-sultan",
@@ -810,7 +1225,15 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 10,
-      "updatedAt": "2026-11-21T10:00:00Z"
+      "updatedAt": "2026-11-21T10:00:00Z",
+      "pedigree": null,
+      "soldAt": "2026-11-21",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-theo",
@@ -826,15 +1249,15 @@
       "microchip": "9303",
       "fullPaper": false,
       "sire": "Fonger 478 (Sport AAA)",
-      "damsire": "Olgert 445 (Sport-Elite AAA)",
+      "damsire": "Ait 410",
       "dam": "Wieteke",
       "showDam": true,
       "awards": [
         "3e premie"
       ],
       "level": null,
-      "bloodlineEs": "Padre: Fonger 478 (Sport AAA) · Madre: Wieteke · Abuelo directo destacado: Olgert 445 (Sport-Elite AAA).",
-      "bloodlineEn": "Sire: Fonger 478 (Sport AAA) · Dam: Wieteke · Featured maternal grandsire: Olgert 445 (Sport-Elite AAA).",
+      "bloodlineEs": "Padre: Fonger 478 (Sport AAA) · Madre: Wieteke · Abuelo materno: Ait 410.",
+      "bloodlineEn": "Sire: Fonger 478 (Sport AAA) · Dam: Wieteke · Maternal grandsire: Ait 410.",
       "descriptionEs": "Frisón europeo macho entero (Estado: Vendido) con registro KFPS 202202641 y 3e premie. Nacido el 2022-06-02. Microchip: •••• 9303.",
       "descriptionEn": "European Friesian stallion (Status: Sold) with KFPS registration 202202641 and 3e premie. Born 2022-06-02. Microchip: •••• 9303.",
       "vetSummaryEs": "",
@@ -873,7 +1296,54 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 11,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Fonger 478 (Sport AAA)",
+          "Wieteke"
+        ],
+        "gen2": [
+          "Olgert 445 (Sport-Elite AAA)",
+          "Liese (Ster)",
+          "Ait 410",
+          "Johanneke (Ster)"
+        ],
+        "gen3": [
+          "Ulke 338 (Sport)",
+          "Sjoukje E. (Ster)",
+          "Doeke 287",
+          "Renske (Model)",
+          "Feitse 293 (Pref)",
+          "Martzen 'fan Great Beckum' (Model Pref AA *5)",
+          "Heinse 354 (Sport Pref)",
+          "Katrina (Ster)"
+        ],
+        "gen4": [
+          "Tjimme 275",
+          "Fabiolaa (Ster Pref Prest *5)",
+          "Atse 342",
+          "Elbricht (Model Pref Prest *8)",
+          "Peke 268 (Sport)",
+          "Marianne III. (Ster Pref)",
+          "Reitse 272 (Sport Pref)",
+          "Elbricht (Model Pref Prest *8)",
+          "Jochem 259 (Sport Pref)",
+          "Lysebet (Ster Pref *8)",
+          "Reitse 272 (Sport Pref)",
+          "Neatocht (Ster)",
+          "Leffert 306 (Sport Pref)",
+          "Ljutske (Ster Prest)",
+          "Sierk 326",
+          "Janienke"
+        ]
+      },
+      "soldAt": "2026-11-13",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-yente",
@@ -890,14 +1360,14 @@
       "fullPaper": true,
       "sire": "Teun 505 (Sport AAA)",
       "damsire": "Norbert 444 (Sport Pref AAA)",
-      "dam": "Mila fan Stal Bellefleur (Kroon AA)",
+      "dam": "Mila fân Stal Bellefleur (Kroon AA)",
       "showDam": true,
       "awards": [
         "1e premie y Ster"
       ],
       "level": null,
-      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Mila fan Stal Bellefleur (Kroon AA) · Abuelo directo destacado: Norbert 444 (Sport Pref AAA).",
-      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Mila fan Stal Bellefleur (Kroon AA) · Featured maternal grandsire: Norbert 444 (Sport Pref AAA).",
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Mila fân Stal Bellefleur (Kroon AA) · Abuelo materno: Norbert 444 (Sport Pref AAA).",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Mila fân Stal Bellefleur (Kroon AA) · Maternal grandsire: Norbert 444 (Sport Pref AAA).",
       "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202302602, Full Paper (Sí), 1e premie y Ster, y 1.66 m de alzada. Nacido el 2023-05-28. Microchip: •••• 0493.",
       "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202302602, Full Paper (Yes), 1e premie & Ster, and 1.66 m height. Born 2023-05-28. Microchip: •••• 0493.",
       "vetSummaryEs": "",
@@ -945,7 +1415,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 12,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Teun 505 (Sport AAA)",
+          "Mila fân Stal Bellefleur (Kroon AA)"
+        ],
+        "gen2": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *9)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Zarien M. (Ster Pref Prest *6)"
+        ],
+        "gen3": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Felle 422 (Sport)",
+          "Yvet M. (Ster Pref *9)"
+        ],
+        "gen4": [
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Zilver Boszorg (Ster Pref Prest *6)",
+          "Brandus 345 (Sport Pref)",
+          "Elske (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Feitse 293 (Pref)",
+          "Wijkje (Model Pref Prest *11)",
+          "Hearke 254 (Sport Pref)",
+          "Cevia (Ster Pref *6)",
+          "Lolke 371 (Sport)",
+          "Zorinda D. (Ster Pref *5)",
+          "Lammert 260 (Pref)",
+          "Tura (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-wilco",
@@ -961,15 +1477,15 @@
       "microchip": "6284",
       "fullPaper": true,
       "sire": "Tiede 501 (Sport AAA)",
-      "damsire": "Alwin 469 (Sport Pref AAA)",
+      "damsire": "Hette 481 (Sport AAA)",
       "dam": "Ziba M (Ster)",
       "showDam": true,
       "awards": [
         "Ster"
       ],
       "level": null,
-      "bloodlineEs": "Padre: Tiede 501 (Sport AAA) · Madre: Ziba M (Ster) · Abuelo directo destacado: Alwin 469 (Sport Pref AAA).",
-      "bloodlineEn": "Sire: Tiede 501 (Sport AAA) · Dam: Ziba M (Ster) · Featured maternal grandsire: Alwin 469 (Sport Pref AAA).",
+      "bloodlineEs": "Padre: Tiede 501 (Sport AAA) · Madre: Ziba M (Ster) · Abuelo materno: Hette 481 (Sport AAA).",
+      "bloodlineEn": "Sire: Tiede 501 (Sport AAA) · Dam: Ziba M (Ster) · Maternal grandsire: Hette 481 (Sport AAA).",
       "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202301998, Full Paper (Sí), predicado Ster y 1.65 m de alzada. Nacido el 2023-04-26. Microchip: •••• 6284.",
       "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202301998, Full Paper (Yes), Ster predicate and 1.65 m height. Born 2023-04-26. Microchip: •••• 6284.",
       "vetSummaryEs": "",
@@ -1017,7 +1533,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 13,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Tiede 501 (Sport AAA)",
+          "Ziba M (Ster)"
+        ],
+        "gen2": [
+          "Alwin 469 (Sport Pref AAA)",
+          "Corrine Z. (Ster Pref Prest *5)",
+          "Hette 481 (Sport AAA)",
+          "Escada M. (Kroon Sport AA)"
+        ],
+        "gen3": [
+          "Felle 422 (Sport)",
+          "Waldiena B.L. (Ster)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Floor Brechtsje (Ster Pref *4)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Tsjikke Z.",
+          "Doaitsen 420 (Sport)",
+          "Quincy fan de Ketting (Ster Pref Prest *5)"
+        ],
+        "gen4": [
+          "Lolke 371 (Sport)",
+          "Zorinda D. (Ster Pref *5)",
+          "Tsjerk 328 (Sport Pref)",
+          "Jildou fan Vriesburg (Pref *4)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Teunis 332 (Sport Pref)",
+          "Brechtsje (Ster Pref *5)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Rindert 406 (Sport)",
+          "Winneke J. (Ster)",
+          "Wander 352",
+          "Wieke van Schuilenburg (Model Pref Prest *6)",
+          "Teunis 332 (Sport Pref)",
+          "Margo (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-xavi",
@@ -1033,13 +1595,13 @@
       "microchip": "5141",
       "fullPaper": true,
       "sire": "Wolter 513 (AA)",
-      "damsire": "Fabe 348 (Sport Pref)",
+      "damsire": "Tsjalke 397",
       "dam": "Tanja fan de Mayhoeve (Kroon Pref AA *5)",
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Wolter 513 (AA) · Madre: Tanja fan de Mayhoeve (Kroon Pref AA *5) · Abuelo directo destacado: Fabe 348 (Sport Pref).",
-      "bloodlineEn": "Sire: Wolter 513 (AA) · Dam: Tanja fan de Mayhoeve (Kroon Pref AA *5) · Featured maternal grandsire: Fabe 348 (Sport Pref).",
+      "bloodlineEs": "Padre: Wolter 513 (AA) · Madre: Tanja fan de Mayhoeve (Kroon Pref AA *5) · Abuelo materno: Tsjalke 397.",
+      "bloodlineEn": "Sire: Wolter 513 (AA) · Dam: Tanja fan de Mayhoeve (Kroon Pref AA *5) · Maternal grandsire: Tsjalke 397.",
       "descriptionEs": "Semental de la cuadra (Frisón europeo, macho entero) con registro KFPS 202300717 y Full Paper (Sí). Nacido el 2023-03-26. Microchip: •••• 5141.",
       "descriptionEn": "Stable stallion (European Friesian) with KFPS registration 202300717 and Full Paper (Yes). Born 2023-03-26. Microchip: •••• 5141.",
       "vetSummaryEs": "",
@@ -1092,7 +1654,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 14,
-      "updatedAt": "2026-11-13T18:00:00Z"
+      "updatedAt": "2026-11-13T18:00:00Z",
+      "pedigree": {
+        "gen1": [
+          "Wolter 513 (AA)",
+          "Tanja fan de Mayhoeve (Kroon Pref AA *5)"
+        ],
+        "gen2": [
+          "Fabe 348 (Sport Pref)",
+          "Zandra fân Bartlehiem (Ster Pref *6)",
+          "Tsjalke 397",
+          "Welmoed van 't Oostende (Ster Sport AA)"
+        ],
+        "gen3": [
+          "Melle 311 (Sport)",
+          "Kee (Ster)",
+          "Karst 362",
+          "Idske fan 'e Efterwei (Ster Pref *7)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Jakob 302 (Sport)",
+          "Eelkje van Oostende (Ster)"
+        ],
+        "gen4": [
+          "Frans 289",
+          "Woltje (Ster Pref *4)",
+          "Romke 234",
+          "Hilja (Ster)",
+          "Doeke 287",
+          "Romkje (Ster Pref *6)",
+          "Naen 264 (Pref)",
+          "Tjallie (Ster)",
+          "Tamme 276",
+          "Bontsje (Ster Pref *5)",
+          "Doeke 287",
+          "Ellie (Ster Pref *7)",
+          "Naen 264 (Pref)",
+          "Tunke (Ster)",
+          "Oege 267 (Pref)",
+          "Pearel fan 't Sud (Ster Pref Prest *6)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-ysbrandt",
@@ -1113,8 +1721,8 @@
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo directo destacado: Stendert 447 (Sport AAA).",
-      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Featured maternal grandsire: Stendert 447 (Sport AAA).",
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo materno: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Maternal grandsire: Stendert 447 (Sport AAA).",
       "descriptionEs": "Frisón europeo macho entero (Estado: Vendido) con registro KFPS 202300089 y Full Paper (Sí). Nacido el 2023-02-12. Microchip: •••• 3363.",
       "descriptionEn": "European Friesian stallion (Status: Sold) with KFPS registration 202300089 and Full Paper (Yes). Born 2023-02-12. Microchip: •••• 3363.",
       "vetSummaryEs": "",
@@ -1152,7 +1760,54 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 15,
-      "updatedAt": "2026-12-04T22:14:00Z"
+      "updatedAt": "2026-12-04T22:14:00Z",
+      "pedigree": {
+        "gen1": [
+          "Teun 505 (Sport AAA)",
+          "Nanine Ven (Kroon Sport AA)"
+        ],
+        "gen2": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *7)",
+          "Stendert 447 (Sport AAA)",
+          "Daisy W. (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster AA)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Andries 415 (Sport)",
+          "Aukje Boszorg (Model Pref Prest *11)",
+          "Lolke 371 (Sport)",
+          "Sanne v.d. Molenwijk"
+        ],
+        "gen4": [
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Zilver Boszorg (Ster Pref Prest *6)",
+          "Brandus 345 (Sport Pref)",
+          "Elske (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Piter 312",
+          "Hanneke Boszorg (Model Pref *5)",
+          "Oege 267 (Pref)",
+          "Zwaantje F. (Ster)",
+          "Fabe 348 (Sport Pref)",
+          "Jesse v.d. Molenwijk (Ster)"
+        ]
+      },
+      "soldAt": "2026-12-04",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-baron",
@@ -1173,8 +1828,8 @@
       "showDam": true,
       "awards": [],
       "level": null,
-      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo directo destacado: Stendert 447 (Sport AAA).",
-      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Featured maternal grandsire: Stendert 447 (Sport AAA).",
+      "bloodlineEs": "Padre: Teun 505 (Sport AAA) · Madre: Nanine Ven (Kroon Sport AA) · Abuelo materno: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Teun 505 (Sport AAA) · Dam: Nanine Ven (Kroon Sport AA) · Maternal grandsire: Stendert 447 (Sport AAA).",
       "descriptionEs": "Frisón europeo macho entero disponible en CEDIS Zapotlanejo, con registro KFPS 202402250. Nacido el 2024-05-17. Microchip: •••• 982.",
       "descriptionEn": "European Friesian stallion available at CEDIS Zapotlanejo, with KFPS registration 202402250. Born 2024-05-17. Microchip: •••• 982.",
       "vetSummaryEs": "",
@@ -1232,7 +1887,53 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 16,
-      "updatedAt": "2026-12-04T22:14:00Z"
+      "updatedAt": "2026-12-04T22:14:00Z",
+      "pedigree": {
+        "gen1": [
+          "Teun 505 (Sport AAA)",
+          "Nanine Ven (Kroon Sport AA)"
+        ],
+        "gen2": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *8)",
+          "Stendert 447 (Sport AAA)",
+          "Daisy W. (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster AA)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Andries 415 (Sport)",
+          "Aukje Boszorg (Model Pref Prest *11)",
+          "Lolke 371 (Sport)",
+          "Sanne v.d. Molenwijk"
+        ],
+        "gen4": [
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Zilver Boszorg (Ster Pref Prest *6)",
+          "Brandus 345 (Sport Pref)",
+          "Elske (Ster Pref *5)",
+          "Fabe 348 (Sport Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Piter 312",
+          "Hanneke Boszorg (Model Pref *5)",
+          "Oege 267 (Pref)",
+          "Zwaantje F. (Ster)",
+          "Fabe 348 (Sport Pref)",
+          "Jesse v.d. Molenwijk (Ster)"
+        ]
+      },
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     },
     {
       "id": "horse-hermano-sultan",
@@ -1303,7 +2004,3061 @@
       "estimatedArrivalDate": null,
       "published": true,
       "sortOrder": 17,
-      "updatedAt": "2026-12-04T22:24:00Z"
+      "updatedAt": "2026-12-04T22:24:00Z",
+      "pedigree": null,
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-gaaf-fan-friesburg",
+      "name": "Gaaf fan Friesburg",
+      "slug": "gaaf-fan-friesburg",
+      "code": "GAA",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-15",
+      "heightM": null,
+      "registrationNumber": "202603323",
+      "microchip": "8241",
+      "fullPaper": true,
+      "sire": "Siebren 547 (AAA)",
+      "damsire": "Hette 481 (Sport AAA)",
+      "dam": "Louise Birthe fan Friesburg (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Siebren 547 (AAA)",
+          "Louise Birthe fan Friesburg (Ster)"
+        ],
+        "gen2": [
+          "Jurre 495 (Sport-Elite AAA)",
+          "Bente PW (Ster)",
+          "Hette 481 (Sport AAA)",
+          "Lise Birthe M. (Kroon Sport AA)"
+        ],
+        "gen3": [
+          "Maurits 437 (Sport)",
+          "Teatske L. (Ster Pref Prest *5)",
+          "Alke 468 (Sport AA)",
+          "Annette fan 'e Hamsterheide (Model Sport AA)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Tsjikke Z.",
+          "Tjalbert 460 (AA)",
+          "Birthe M. (Model Pref Prest AA *5)"
+        ],
+        "gen4": [
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Grietsje (Ster)",
+          "Fabe 348 (Sport Pref)",
+          "Wiske van 't Oost (Ster Pref *8)",
+          "Doaitsen 420 (Sport)",
+          "Dette (Ster Pref Prest AA *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Rindert 406 (Sport)",
+          "Winneke J. (Ster)",
+          "Beart 411 (Sport Pref)",
+          "Grevinne fan Lutke Peinjum (Ster Pref Prest *10)",
+          "Jurjen 303",
+          "Wendela van de Dwarsakkers (Ster Pref Prest *6)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Siebren 547 (AAA) · Madre: Louise Birthe fan Friesburg (Ster) · Abuelo materno: Hette 481 (Sport AAA).",
+      "bloodlineEn": "Sire: Siebren 547 (AAA) · Dam: Louise Birthe fan Friesburg (Ster) · Maternal grandsire: Hette 481 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202603323, Full Paper. Nacido el 2026-03-15. Microchip: •••• 8241.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202603323, Full Paper. Born 2026-03-15. Microchip: •••• 8241.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Gaaf/Gaaf_1.jpeg",
+      "hoverPhoto": "/images/horses/Gaaf/Gaaf_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Gaaf/Gaaf_1.jpeg",
+          "altEs": "Gaaf fan Friesburg, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Gaaf fan Friesburg, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Gaaf/Gaaf_2.jpeg",
+          "altEs": "Gaaf fan Friesburg, postura y movimiento en pista",
+          "altEn": "Gaaf fan Friesburg, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Gaaf/Gaaf_3.jpeg",
+          "altEs": "Gaaf fan Friesburg, conformación y expresión racial",
+          "altEn": "Gaaf fan Friesburg, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Gaaf/Gaaf_Trote.mp4",
+      "videoPoster": "/images/horses/Gaaf/Gaaf_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-gaa-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202603323)",
+          "labelEn": "KFPS Registration (#202603323)",
+          "filename": "gaaf-fan-friesburg_KFPS_202603323.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-gaa-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "gaaf-fan-friesburg_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "reserved",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 18,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-gatze-fan-oedtsmastate",
+      "name": "Gatze fan Oedtsmastate",
+      "slug": "gatze-fan-oedtsmastate",
+      "code": "GAT",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-04-03",
+      "heightM": null,
+      "registrationNumber": "202601089",
+      "microchip": "8294",
+      "fullPaper": false,
+      "sire": "Kanne 534 (Sport AAA)",
+      "damsire": "Jurre 495 (Sport-Elite AAA)",
+      "dam": "Hinde van de Benthemhoeve (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Kanne 534 (Sport AAA)",
+          "Hinde van de Benthemhoeve (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Sterre T. fan 'e Boppelannen (Ster Sport Pref Prest AA *4)",
+          "Jurre 495 (Sport-Elite AAA)",
+          "Meike van de Benthemhoeve (Ster)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Sinne T. fan 'e Boppelannen (Kroon Sport Pref Prest AAA *4)",
+          "Maurits 437 (Sport)",
+          "Teatske L. (Ster Pref Prest *5)",
+          "Felle 422 (Sport)",
+          "Trienke van de Benthemhoeve"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Doaitsen 420 (Sport)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Grietsje (Ster)",
+          "Lolke 371 (Sport)",
+          "Zorinda D. (Ster Pref *5)",
+          "Beart 411 (Sport Pref)",
+          "Ferdau R.S. (Ster)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Kanne 534 (Sport AAA) · Madre: Hinde van de Benthemhoeve (Ster) · Abuelo materno: Jurre 495 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Kanne 534 (Sport AAA) · Dam: Hinde van de Benthemhoeve (Ster) · Maternal grandsire: Jurre 495 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202601089. Nacido el 2026-04-03. Microchip: •••• 8294.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202601089. Born 2026-04-03. Microchip: •••• 8294.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Gatze/Gatze_1.jpeg",
+      "hoverPhoto": "/images/horses/Gatze/Gatze_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Gatze/Gatze_1.jpeg",
+          "altEs": "Gatze fan Oedtsmastate, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Gatze fan Oedtsmastate, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Gatze/Gatze_2.jpeg",
+          "altEs": "Gatze fan Oedtsmastate, postura y movimiento en pista",
+          "altEn": "Gatze fan Oedtsmastate, stance and movement in the arena"
+        }
+      ],
+      "mainVideo": "/images/horses/Gatze/Gatze_Trote.mp4",
+      "videoPoster": "/images/horses/Gatze/Gatze_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-gat-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601089)",
+          "labelEn": "KFPS Registration (#202601089)",
+          "filename": "gatze-fan-oedtsmastate_KFPS_202601089.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-gat-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "gatze-fan-oedtsmastate_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 19,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-geartsje-w",
+      "name": "Geartsje W.",
+      "slug": "geartsje-w",
+      "code": "GEA",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-04-27",
+      "heightM": null,
+      "registrationNumber": "202601784",
+      "microchip": "9036",
+      "fullPaper": true,
+      "sire": "Jimte 533 (Sport AAA)",
+      "damsire": "Thorben 466 (Sport-Elite AAA)",
+      "dam": "Famke R.S. fan Top en Twel (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Jimte 533 (Sport AAA)",
+          "Famke R.S. fan Top en Twel (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Tekla v.d. Arebo Hoeve (Ster Pref *4)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Wille R.S. fan Top en Twel (Ster Pref *5)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Epke 474 (Sport-Elite AAA)",
+          "Kune Maaike v.d. Arebo Hoeve (Ster)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Beart 411 (Sport Pref)",
+          "Rikst R.S. (Kroon Sport Pref AAA *7)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Beart 411 (Sport Pref)",
+          "Klaske Evaa D. (Ster)",
+          "Nykle 309",
+          "Anne Maaike v.d. Vospoort (Ster)",
+          "Nykle 309",
+          "Imkje (Ster Pref Prest *9)",
+          "Sape 381 (Sport)",
+          "Trixt fan Fjildsicht (Ster Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Brandus 345 (Sport Pref)",
+          "Irma B. (Ster Pref *8)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Jimte 533 (Sport AAA) · Madre: Famke R.S. fan Top en Twel (Ster) · Abuelo materno: Thorben 466 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Jimte 533 (Sport AAA) · Dam: Famke R.S. fan Top en Twel (Ster) · Maternal grandsire: Thorben 466 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202601784, Full Paper. Nacido el 2026-04-27. Microchip: •••• 9036.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202601784, Full Paper. Born 2026-04-27. Microchip: •••• 9036.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Geartsje/Geartsje_1.jpeg",
+      "hoverPhoto": "/images/horses/Geartsje/Geartsje_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Geartsje/Geartsje_1.jpeg",
+          "altEs": "Geartsje W., ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Geartsje W., KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Geartsje/Geartsje_2.jpeg",
+          "altEs": "Geartsje W., postura y movimiento en pista",
+          "altEn": "Geartsje W., stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Geartsje/Geartsje_3.jpeg",
+          "altEs": "Geartsje W., conformación y expresión racial",
+          "altEn": "Geartsje W., conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Geartsje/Geartsje_Trote.mp4",
+      "videoPoster": "/images/horses/Geartsje/Geartsje_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-gea-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601784)",
+          "labelEn": "KFPS Registration (#202601784)",
+          "filename": "geartsje-w_KFPS_202601784.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-gea-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "geartsje-w_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 20,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-gerben-fan-de-pusterwei",
+      "name": "Gerben fan de Pûsterwei",
+      "slug": "gerben-fan-de-pusterwei",
+      "code": "GER",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-05-08",
+      "heightM": null,
+      "registrationNumber": "202602135",
+      "microchip": "1412",
+      "fullPaper": true,
+      "sire": "Mans 543 (Sport AA)",
+      "damsire": "Reinder 452 (Sport AA)",
+      "dam": "Lieke Francien K. (Ster AAA)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Mans 543 (Sport AA)",
+          "Lieke Francien K. (Ster AAA)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Femcke van de Gonda (Ster Pref *6)",
+          "Reinder 452 (Sport AA)",
+          "Francien K. (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Nienke van de Gonda (Ster Pref *6)",
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Feitse 293 (Pref)",
+          "Lobke S. (Ster)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Beart 411 (Sport Pref)",
+          "Sanne K. (Ster Pref *10)",
+          "Abe 346",
+          "Dieke V. (Ster)",
+          "Sierk 326",
+          "Welmoed d.B. (Ster)",
+          "Jochem 259 (Sport Pref)",
+          "Lysebet (Ster Pref *8)",
+          "Nammen 308",
+          "Pronkje (Ster Pref *9)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Mans 543 (Sport AA) · Madre: Lieke Francien K. (Ster AAA) · Abuelo materno: Reinder 452 (Sport AA).",
+      "bloodlineEn": "Sire: Mans 543 (Sport AA) · Dam: Lieke Francien K. (Ster AAA) · Maternal grandsire: Reinder 452 (Sport AA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202602135, Full Paper. Nacido el 2026-05-08. Microchip: •••• 1412.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202602135, Full Paper. Born 2026-05-08. Microchip: •••• 1412.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Gerben/Gerben_1.jpeg",
+      "hoverPhoto": "/images/horses/Gerben/Gerben_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Gerben/Gerben_1.jpeg",
+          "altEs": "Gerben fan de Pûsterwei, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Gerben fan de Pûsterwei, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Gerben/Gerben_2.jpeg",
+          "altEs": "Gerben fan de Pûsterwei, postura y movimiento en pista",
+          "altEn": "Gerben fan de Pûsterwei, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Gerben/Gerben_3.jpeg",
+          "altEs": "Gerben fan de Pûsterwei, conformación y expresión racial",
+          "altEn": "Gerben fan de Pûsterwei, conformation and breed expression"
+        },
+        {
+          "url": "/images/horses/Gerben/Gerben_4.jpeg",
+          "altEs": "Gerben fan de Pûsterwei, vista lateral completa",
+          "altEn": "Gerben fan de Pûsterwei, full side view"
+        }
+      ],
+      "mainVideo": "/images/horses/Gerben/Gerben_Trote.mp4",
+      "videoPoster": "/images/horses/Gerben/Gerben_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ger-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202602135)",
+          "labelEn": "KFPS Registration (#202602135)",
+          "filename": "gerben-fan-de-pusterwei_KFPS_202602135.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ger-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "gerben-fan-de-pusterwei_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 21,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-gerbrich-w",
+      "name": "Gerbrich W.",
+      "slug": "gerbrich-w",
+      "code": "GEW",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-19",
+      "heightM": null,
+      "registrationNumber": "202600782",
+      "microchip": "8563",
+      "fullPaper": true,
+      "sire": "Mans 543 (Sport AA)",
+      "damsire": "Rommert 498 (Sport-Elite AA)",
+      "dam": "Grytsje fan 'e Oasterein (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Mans 543 (Sport AA)",
+          "Grytsje fan 'e Oasterein (Ster)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Femcke van de Gonda (Ster Pref *6)",
+          "Rommert 498 (Sport-Elite AA)",
+          "Welmoed fan 'e Oasterein (Ster)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Nienke van de Gonda (Ster Pref *6)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Lieske fan 'e Welle (Ster Pref Prest *4)",
+          "Gjalt 426 (Sport)",
+          "Elza (Ster Pref *7)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Beart 411 (Sport Pref)",
+          "Sanne K. (Ster Pref *10)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Mieneke (Ster)",
+          "Pyt 325",
+          "Margriet C. (Model AA)",
+          "Oege 267 (Pref)",
+          "Katterine (Ster Pref *5)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Mans 543 (Sport AA) · Madre: Grytsje fan 'e Oasterein (Ster) · Abuelo materno: Rommert 498 (Sport-Elite AA).",
+      "bloodlineEn": "Sire: Mans 543 (Sport AA) · Dam: Grytsje fan 'e Oasterein (Ster) · Maternal grandsire: Rommert 498 (Sport-Elite AA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202600782, Full Paper. Nacido el 2026-03-19. Microchip: •••• 8563.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202600782, Full Paper. Born 2026-03-19. Microchip: •••• 8563.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Gerbrich/Gerbrich_1.jpeg",
+      "hoverPhoto": "/images/horses/Gerbrich/Gerbrich_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Gerbrich/Gerbrich_1.jpeg",
+          "altEs": "Gerbrich W., ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Gerbrich W., KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Gerbrich/Gerbrich_2.jpeg",
+          "altEs": "Gerbrich W., postura y movimiento en pista",
+          "altEn": "Gerbrich W., stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Gerbrich/Gerbrich_3.jpeg",
+          "altEs": "Gerbrich W., conformación y expresión racial",
+          "altEn": "Gerbrich W., conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Gerbrich/Gerbrich_Trote.mp4",
+      "videoPoster": "/images/horses/Gerbrich/Gerbrich_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-gew-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600782)",
+          "labelEn": "KFPS Registration (#202600782)",
+          "filename": "gerbrich-w_KFPS_202600782.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-gew-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "gerbrich-w_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 22,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hadewich-vrouwe-vdw",
+      "name": "Hadewich Vrouwe VDW",
+      "slug": "hadewich-vrouwe-vdw",
+      "code": "HAD",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-24",
+      "heightM": null,
+      "registrationNumber": "202600954",
+      "microchip": "9155",
+      "fullPaper": true,
+      "sire": "Kanne 534 (Sport AAA)",
+      "damsire": "Waander 512 (AAA)",
+      "dam": "Sjieke Vrouwe VDW (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Kanne 534 (Sport AAA)",
+          "Sjieke Vrouwe VDW (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Sterre T. fan 'e Boppelannen (Ster Sport Pref Prest AA *4)",
+          "Waander 512 (AAA)",
+          "Olkje (Kroon AAA)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Sinne T. fan 'e Boppelannen (Kroon Sport Pref Prest AAA *4)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Sigrid (Ster)",
+          "Piter 312",
+          "Teakje (Ster)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Doaitsen 420 (Sport)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Beart 411 (Sport Pref)",
+          "Ylse S. (Ster)",
+          "Ygram 240",
+          "Redia (Ster)",
+          "Hearke 254 (Sport Pref)",
+          "Jehanna (Ster)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Kanne 534 (Sport AAA) · Madre: Sjieke Vrouwe VDW (Ster) · Abuelo materno: Waander 512 (AAA).",
+      "bloodlineEn": "Sire: Kanne 534 (Sport AAA) · Dam: Sjieke Vrouwe VDW (Ster) · Maternal grandsire: Waander 512 (AAA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202600954, Full Paper. Nacido el 2026-03-24. Microchip: •••• 9155.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202600954, Full Paper. Born 2026-03-24. Microchip: •••• 9155.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hadewich/Hadewich_1.jpeg",
+      "hoverPhoto": "/images/horses/Hadewich/Hadewich_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hadewich/Hadewich_1.jpeg",
+          "altEs": "Hadewich Vrouwe VDW, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hadewich Vrouwe VDW, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hadewich/Hadewich_2.jpeg",
+          "altEs": "Hadewich Vrouwe VDW, postura y movimiento en pista",
+          "altEn": "Hadewich Vrouwe VDW, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hadewich/Hadewich_3.jpeg",
+          "altEs": "Hadewich Vrouwe VDW, conformación y expresión racial",
+          "altEn": "Hadewich Vrouwe VDW, conformation and breed expression"
+        },
+        {
+          "url": "/images/horses/Hadewich/Hadewich_4.jpeg",
+          "altEs": "Hadewich Vrouwe VDW, vista lateral completa",
+          "altEn": "Hadewich Vrouwe VDW, full side view"
+        }
+      ],
+      "mainVideo": "/images/horses/Hadewich/Hadewich_Trote.mp4",
+      "videoPoster": "/images/horses/Hadewich/Hadewich_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-had-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600954)",
+          "labelEn": "KFPS Registration (#202600954)",
+          "filename": "hadewich-vrouwe-vdw_KFPS_202600954.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-had-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hadewich-vrouwe-vdw_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 23,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-haye-ck",
+      "name": "Haye CK",
+      "slug": "haye-ck",
+      "code": "HAY",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-05-13",
+      "heightM": null,
+      "registrationNumber": "202601999",
+      "microchip": "1523",
+      "fullPaper": true,
+      "sire": "Martzen 521 (Sport-Elite AA)",
+      "damsire": "Onne 376 (Sport)",
+      "dam": "Bernadien K. (Kroon AA)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Martzen 521 (Sport-Elite AA)",
+          "Bernadien K. (Kroon AA)"
+        ],
+        "gen2": [
+          "Dries 421 (Sport)",
+          "Rebecca Marja H. (Ster)",
+          "Onne 376 (Sport)",
+          "Jody K. (Ster)"
+        ],
+        "gen3": [
+          "Jasper 366 (Sport Elite Pref)",
+          "Hiltsje fan Nes (Model Pref Prest *5)",
+          "Abe 346",
+          "Erica Marja H. (Ster)",
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Wilinda K. (Ster Pref *7)"
+        ],
+        "gen4": [
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Hearke 254 (Sport Pref)",
+          "Piterkje (Ster Pref *4)",
+          "Jillis 301",
+          "Wina-Vrouck (Ster Pref *4)",
+          "Nykle 309",
+          "Hetty (Ster Pref *5)",
+          "Tamme 276",
+          "Bontsje (Ster Pref *5)",
+          "Hearke 254 (Sport Pref)",
+          "Korrie (Ster Pref *6)",
+          "Feitse 293 (Pref)",
+          "Wijkje (Model Pref Prest *11)",
+          "Oege 267 (Pref)",
+          "Rix (Model Pref *9)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Martzen 521 (Sport-Elite AA) · Madre: Bernadien K. (Kroon AA) · Abuelo materno: Onne 376 (Sport).",
+      "bloodlineEn": "Sire: Martzen 521 (Sport-Elite AA) · Dam: Bernadien K. (Kroon AA) · Maternal grandsire: Onne 376 (Sport).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202601999, Full Paper. Nacido el 2026-05-13. Microchip: •••• 1523.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202601999, Full Paper. Born 2026-05-13. Microchip: •••• 1523.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Haye/Haye_1.jpeg",
+      "hoverPhoto": "/images/horses/Haye/Haye_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Haye/Haye_1.jpeg",
+          "altEs": "Haye CK, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Haye CK, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Haye/Haye_2.jpeg",
+          "altEs": "Haye CK, postura y movimiento en pista",
+          "altEn": "Haye CK, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Haye/Haye_3.jpeg",
+          "altEs": "Haye CK, conformación y expresión racial",
+          "altEn": "Haye CK, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Haye/Haye_Trote.mp4",
+      "videoPoster": "/images/horses/Haye/Haye_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-hay-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601999)",
+          "labelEn": "KFPS Registration (#202601999)",
+          "filename": "haye-ck_KFPS_202601999.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hay-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "haye-ck_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 24,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-herbie-v",
+      "name": "Herbie V.",
+      "slug": "herbie-v",
+      "code": "HER",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-05-22",
+      "heightM": null,
+      "registrationNumber": "202602565",
+      "microchip": "5031",
+      "fullPaper": true,
+      "sire": "Herre 524 (AAA)",
+      "damsire": "Beart 411 (Sport Pref)",
+      "dam": "Zonnekind (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Herre 524 (AAA)",
+          "Zonnekind (Ster)"
+        ],
+        "gen2": [
+          "Nane 492 (Sport-Elite AAA)",
+          "Minke fan Hylpen",
+          "Beart 411 (Sport Pref)",
+          "Sliender (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Wimer 461 (Sport AAA)",
+          "Joselien T.J. (Ster)",
+          "Reinder 452 (Sport AA)",
+          "Wietske fan Hylpen (Model Sport Pref Prest *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Oege 267 (Pref)",
+          "Wêja (Ster)"
+        ],
+        "gen4": [
+          "Hinne 427 (Sport)",
+          "Adellyke (Ster Prest)",
+          "Brandus 345 (Sport Pref)",
+          "Marijke fan 'e Skâns (Ster)",
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Onne 376 (Sport)",
+          "Lieke fan Hylpen (Ster Pref Prest *5)",
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Feitse 293 (Pref)",
+          "Kingke (Model Pref *4)",
+          "Wessel 237 (Pref)",
+          "Wieske (Ster Pref)",
+          "Reitse 272 (Sport Pref)",
+          "Jannie"
+        ]
+      },
+      "awards": [
+        "2e premie"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Herre 524 (AAA) · Madre: Zonnekind (Ster) · Abuelo materno: Beart 411 (Sport Pref).",
+      "bloodlineEn": "Sire: Herre 524 (AAA) · Dam: Zonnekind (Ster) · Maternal grandsire: Beart 411 (Sport Pref).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202602565, Full Paper, 2e premie. Nacido el 2026-05-22. Microchip: •••• 5031.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202602565, Full Paper, 2e premie. Born 2026-05-22. Microchip: •••• 5031.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Herbie/Herbie_1.jpeg",
+      "hoverPhoto": "/images/horses/Herbie/Herbie_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Herbie/Herbie_1.jpeg",
+          "altEs": "Herbie V., ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Herbie V., KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Herbie/Herbie_2.jpeg",
+          "altEs": "Herbie V., postura y movimiento en pista",
+          "altEn": "Herbie V., stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Herbie/Herbie_3.jpeg",
+          "altEs": "Herbie V., conformación y expresión racial",
+          "altEn": "Herbie V., conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Herbie/Herbie_Trote.mp4",
+      "videoPoster": "/images/horses/Herbie/Herbie_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-her-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202602565)",
+          "labelEn": "KFPS Registration (#202602565)",
+          "filename": "herbie-v_KFPS_202602565.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-her-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "herbie-v_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 25,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hessel-d",
+      "name": "Hessel D",
+      "slug": "hessel-d",
+      "code": "HES",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-29",
+      "heightM": null,
+      "registrationNumber": "202602271",
+      "microchip": "5985",
+      "fullPaper": true,
+      "sire": "Jehannes 484 (Sport Elite Pref AAA)",
+      "damsire": "Gerben 479 (Sport AAA)",
+      "dam": "Ysilde L.J. (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Jehannes 484 (Sport Elite Pref AAA)",
+          "Ysilde L.J. (Ster)"
+        ],
+        "gen2": [
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Femke van Dedgum (Ster Pref Prest *8)",
+          "Gerben 479 (Sport AAA)",
+          "Glandig Grutsk L.J. (Ster Pref *4)"
+        ],
+        "gen3": [
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref *4)",
+          "Oepke 266",
+          "Tsjollie (Ster Pref *4)",
+          "Doaitsen 420 (Sport)",
+          "Seija van de Olde Mette Moate (Ster Pref A *9)",
+          "Haitse 425 (Sport-Elite)",
+          "Esther ut è Reiden (Ster AA)"
+        ],
+        "gen4": [
+          "Leffert 306 (Sport Pref)",
+          "Jieldou (Ster Pref Prest *7)",
+          "Brandus 345 (Sport Pref)",
+          "Hadewich fan Fjildsicht (Ster Pref Prest *9)",
+          "Wessel 237 (Pref)",
+          "Trienke (Ster Pref *5)",
+          "Fokke 217",
+          "Eelsiena",
+          "Wander 352",
+          "Wieke van Schuilenburg (Model Pref Prest *6)",
+          "Sape 381 (Sport)",
+          "Wobcke van 't Geerland (Ster Pref Prest *8)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Riemer 379",
+          "Iemkje ut 'e Reiden (Ster Pref Prest *5)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Jehannes 484 (Sport Elite Pref AAA) · Madre: Ysilde L.J. (Ster) · Abuelo materno: Gerben 479 (Sport AAA).",
+      "bloodlineEn": "Sire: Jehannes 484 (Sport Elite Pref AAA) · Dam: Ysilde L.J. (Ster) · Maternal grandsire: Gerben 479 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202602271, Full Paper. Nacido el 2026-03-29. Microchip: •••• 5985.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202602271, Full Paper. Born 2026-03-29. Microchip: •••• 5985.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hessel/Hessel_1.jpeg",
+      "hoverPhoto": "/images/horses/Hessel/Hessel_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hessel/Hessel_1.jpeg",
+          "altEs": "Hessel D, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hessel D, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hessel/Hessel_2.jpeg",
+          "altEs": "Hessel D, postura y movimiento en pista",
+          "altEn": "Hessel D, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hessel/Hessel_3.jpeg",
+          "altEs": "Hessel D, conformación y expresión racial",
+          "altEn": "Hessel D, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Hessel/Hessel_Trote.mp4",
+      "videoPoster": "/images/horses/Hessel/Hessel_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-hes-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202602271)",
+          "labelEn": "KFPS Registration (#202602271)",
+          "filename": "hessel-d_KFPS_202602271.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hes-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hessel-d_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "reserved",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 26,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hette-fan-e-klaai",
+      "name": "Hette fan 'e Klaai",
+      "slug": "hette-fan-e-klaai",
+      "code": "HET",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-01",
+      "heightM": null,
+      "registrationNumber": "202600244",
+      "microchip": "0698",
+      "fullPaper": true,
+      "sire": "Murk 540 (AAA)",
+      "damsire": "Nane 492 (Sport-Elite AAA)",
+      "dam": "Else fan 'e Klaai (Ster AA)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Murk 540 (AAA)",
+          "Else fan 'e Klaai (Ster AA)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Meisje P.A. van de Sprong (Kroon AA)",
+          "Nane 492 (Sport-Elite AAA)",
+          "Tialda fan Marksate (Ster Pref *5)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Parel Anke March van de Sprong (Ster Pref Prest *6)",
+          "Wimer 461 (Sport AAA)",
+          "Joselien T.J. (Ster)",
+          "Tsjalke 397",
+          "Wietske K. (Ster Pref *4)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Anke March fan 'e Wigéri",
+          "Hinne 427 (Sport)",
+          "Adellyke (Ster Prest)",
+          "Brandus 345 (Sport Pref)",
+          "Marijke fan 'e Skâns (Ster)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Jakob 302 (Sport)",
+          "Klyster (Model Pref *5)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Murk 540 (AAA) · Madre: Else fan 'e Klaai (Ster AA) · Abuelo materno: Nane 492 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Murk 540 (AAA) · Dam: Else fan 'e Klaai (Ster AA) · Maternal grandsire: Nane 492 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600244, Full Paper. Nacido el 2026-03-01. Microchip: •••• 0698.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600244, Full Paper. Born 2026-03-01. Microchip: •••• 0698.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hette/Hette_1.jpeg",
+      "hoverPhoto": "/images/horses/Hette/Hette_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hette/Hette_1.jpeg",
+          "altEs": "Hette fan 'e Klaai, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hette fan 'e Klaai, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hette/Hette_2.jpeg",
+          "altEs": "Hette fan 'e Klaai, postura y movimiento en pista",
+          "altEn": "Hette fan 'e Klaai, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hette/Hette_3.jpeg",
+          "altEs": "Hette fan 'e Klaai, conformación y expresión racial",
+          "altEn": "Hette fan 'e Klaai, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Hette/Hette_Trote.mp4",
+      "videoPoster": "/images/horses/Hette/Hette_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-het-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600244)",
+          "labelEn": "KFPS Registration (#202600244)",
+          "filename": "hette-fan-e-klaai_KFPS_202600244.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-het-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hette-fan-e-klaai_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "reserved",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 27,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hidde-van-t-tolhekke",
+      "name": "Hidde van 't Tolhekke",
+      "slug": "hidde-van-t-tolhekke",
+      "code": "HIV",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-05-18",
+      "heightM": null,
+      "registrationNumber": "202602095",
+      "microchip": "7705",
+      "fullPaper": true,
+      "sire": "Murk 540 (AAA)",
+      "damsire": "Uldrik 457 (AAA)",
+      "dam": "Nyke van Raepshille (Ster Sport)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Murk 540 (AAA)",
+          "Nyke van Raepshille (Ster Sport)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Meisje P.A. van de Sprong (Kroon AA)",
+          "Uldrik 457 (AAA)",
+          "Afke fan it Noarderein (Ster Pref Prest *6)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Parel Anke March van de Sprong (Ster Pref Prest *5)",
+          "Dries 421 (Sport)",
+          "Eeke fan 'e Vesta Hoeve (Ster Pref *4)",
+          "Heinse 354 (Sport Pref)",
+          "Joukje fan it Noarderein (Ster)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Anke March fan 'e Wigéri",
+          "Jasper 366 (Sport Elite Pref)",
+          "Hiltsje fan Nes (Model Pref Prest *5)",
+          "Tsjerk 328 (Sport Pref)",
+          "Ynschje (Pref *4)",
+          "Leffert 306 (Sport Pref)",
+          "Ljutske (Ster Prest)",
+          "Sierk 326",
+          "Piterkje (Ster Pref Prest *9)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Murk 540 (AAA) · Madre: Nyke van Raepshille (Ster Sport) · Abuelo materno: Uldrik 457 (AAA).",
+      "bloodlineEn": "Sire: Murk 540 (AAA) · Dam: Nyke van Raepshille (Ster Sport) · Maternal grandsire: Uldrik 457 (AAA).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202602095, Full Paper. Nacido el 2026-05-18. Microchip: •••• 7705.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202602095, Full Paper. Born 2026-05-18. Microchip: •••• 7705.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hidde/Hidde_1.jpeg",
+      "hoverPhoto": "/images/horses/Hidde/Hidde_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hidde/Hidde_1.jpeg",
+          "altEs": "Hidde van 't Tolhekke, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hidde van 't Tolhekke, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hidde/Hidde_2.jpeg",
+          "altEs": "Hidde van 't Tolhekke, postura y movimiento en pista",
+          "altEn": "Hidde van 't Tolhekke, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hidde/Hidde_3.jpeg",
+          "altEs": "Hidde van 't Tolhekke, conformación y expresión racial",
+          "altEn": "Hidde van 't Tolhekke, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Hidde/Hidde_Trote.mp4",
+      "videoPoster": "/images/horses/Hidde/Hidde_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-hiv-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202602095)",
+          "labelEn": "KFPS Registration (#202602095)",
+          "filename": "hidde-van-t-tolhekke_KFPS_202602095.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hiv-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hidde-van-t-tolhekke_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 28,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hielke-fan-it-roaske",
+      "name": "Hielke fan it Roaske",
+      "slug": "hielke-fan-it-roaske",
+      "code": "HIE",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-26",
+      "heightM": null,
+      "registrationNumber": "202600841",
+      "microchip": "7456",
+      "fullPaper": true,
+      "sire": "Nisse 544 (AAA)",
+      "damsire": "Jehannes 484 (Sport Elite Pref AAA)",
+      "dam": "Jill Demi Z. (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Nisse 544 (AAA)",
+          "Jill Demi Z. (Ster)"
+        ],
+        "gen2": [
+          "Omer 493 (Sport AA)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Jehannes 484 (Sport Elite Pref AAA)",
+          "Demi Wilma Z. (Ster)"
+        ],
+        "gen3": [
+          "Gjalt 426 (Sport)",
+          "Zandra fân Bartlehiem (Ster Pref *6)",
+          "Fabe 348 (Sport Pref)",
+          "Olcha (Model Pref Prest *6)",
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Femke van Dedgum (Ster Pref Prest *8)",
+          "Maeije 440 (Sport)",
+          "Wilma Z. (Ster Pref *4)"
+        ],
+        "gen4": [
+          "Pyt 325",
+          "Margriet C. (Model AA)",
+          "Karst 362",
+          "Idske fan 'e Efterwei (Ster Pref *7)",
+          "Melle 311 (Sport)",
+          "Kee (Ster)",
+          "Feitse 293 (Pref)",
+          "Daphne (Ster Pref Prest *8)",
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref Prest *4)",
+          "Oepke 266",
+          "Tsjollie (Ster Pref *4)",
+          "Beart 411 (Sport Pref)",
+          "Annegjen (Ster Pref Prest *8)",
+          "Leffert 306 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)"
+        ]
+      },
+      "awards": [
+        "2e premie"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Nisse 544 (AAA) · Madre: Jill Demi Z. (Ster) · Abuelo materno: Jehannes 484 (Sport Elite Pref AAA).",
+      "bloodlineEn": "Sire: Nisse 544 (AAA) · Dam: Jill Demi Z. (Ster) · Maternal grandsire: Jehannes 484 (Sport Elite Pref AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600841, Full Paper, 2e premie. Nacido el 2026-03-26. Microchip: •••• 7456.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600841, Full Paper, 2e premie. Born 2026-03-26. Microchip: •••• 7456.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hielke/Hielke_1.jpeg",
+      "hoverPhoto": "/images/horses/Hielke/Hielke_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hielke/Hielke_1.jpeg",
+          "altEs": "Hielke fan it Roaske, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hielke fan it Roaske, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hielke/Hielke_2.jpeg",
+          "altEs": "Hielke fan it Roaske, postura y movimiento en pista",
+          "altEn": "Hielke fan it Roaske, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hielke/Hielke_3.jpeg",
+          "altEs": "Hielke fan it Roaske, conformación y expresión racial",
+          "altEn": "Hielke fan it Roaske, conformation and breed expression"
+        },
+        {
+          "url": "/images/horses/Hielke/Hielke_4.jpeg",
+          "altEs": "Hielke fan it Roaske, vista lateral completa",
+          "altEn": "Hielke fan it Roaske, full side view"
+        }
+      ],
+      "mainVideo": "/images/horses/Hielke/Hielke_Trote.mp4",
+      "videoPoster": "/images/horses/Hielke/Hielke_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-hie-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600841)",
+          "labelEn": "KFPS Registration (#202600841)",
+          "filename": "hielke-fan-it-roaske_KFPS_202600841.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hie-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hielke-fan-it-roaske_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "reserved",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 29,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hylke-k",
+      "name": "Hylke K.",
+      "slug": "hylke-k",
+      "code": "HYL",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-30",
+      "heightM": null,
+      "registrationNumber": "202600919",
+      "microchip": "1211",
+      "fullPaper": true,
+      "sire": "Mans 543 (Sport AA)",
+      "damsire": "Sipke 450 (Sport AA)",
+      "dam": "Mila Rosanna K. (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Mans 543 (Sport AA)",
+          "Mila Rosanna K. (Ster)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Femcke van de Gonda (Ster Pref *6)",
+          "Sipke 450 (Sport AA)",
+          "Rosanna Wilinda K. (Ster)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Norbert 444 (Sport Pref AAA)",
+          "Nienke van de Gonda (Ster Pref *6)",
+          "Teade 392 (Sport)",
+          "Bauwina W. (Ster)",
+          "Tymon 456 (Sport-Elite AAA)",
+          "Wilinda K. (Ster Pref *7)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Amalia-Annie (Model Pref *4)",
+          "Beart 411 (Sport Pref)",
+          "Sanne K. (Ster Pref *10)",
+          "Anton 343 (Sport Pref)",
+          "Irma van 't Zuid (Ster)",
+          "Ulke 338 (Sport)",
+          "Douwina W. (Ster Pref *4)",
+          "Andries 415 (Sport)",
+          "Helena L. (Ster Pref Prest *9)",
+          "Oege 267 (Pref)",
+          "Rix (Model Pref *9)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Mans 543 (Sport AA) · Madre: Mila Rosanna K. (Ster) · Abuelo materno: Sipke 450 (Sport AA).",
+      "bloodlineEn": "Sire: Mans 543 (Sport AA) · Dam: Mila Rosanna K. (Ster) · Maternal grandsire: Sipke 450 (Sport AA).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202600919, Full Paper. Nacido el 2026-03-30. Microchip: •••• 1211.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202600919, Full Paper. Born 2026-03-30. Microchip: •••• 1211.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Hylke/Hylke_1.jpeg",
+      "hoverPhoto": "/images/horses/Hylke/Hylke_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Hylke/Hylke_1.jpeg",
+          "altEs": "Hylke K., ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Hylke K., KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Hylke/Hylke_2.jpeg",
+          "altEs": "Hylke K., postura y movimiento en pista",
+          "altEn": "Hylke K., stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Hylke/Hylke_3.jpeg",
+          "altEs": "Hylke K., conformación y expresión racial",
+          "altEn": "Hylke K., conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Hylke/Hylke_Trote.mp4",
+      "videoPoster": "/images/horses/Hylke/Hylke_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-hyl-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600919)",
+          "labelEn": "KFPS Registration (#202600919)",
+          "filename": "hylke-k_KFPS_202600919.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hyl-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hylke-k_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 30,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-ida-fan-e-meulenfjild",
+      "name": "Ida fan e Meulenfjild",
+      "slug": "ida-fan-e-meulenfjild",
+      "code": "IDA",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-02-13",
+      "heightM": null,
+      "registrationNumber": "202600113",
+      "microchip": "5751",
+      "fullPaper": true,
+      "sire": "Manno 541 (AA)",
+      "damsire": "Omer 493 (Sport AA)",
+      "dam": "Maebel van Lieverlee (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Manno 541 (AA)",
+          "Maebel van Lieverlee (Ster)"
+        ],
+        "gen2": [
+          "Fonger 478 (Sport AAA)",
+          "Noor F. (Ster Pref *4)",
+          "Omer 493 (Sport AA)",
+          "Maja (Ster A)"
+        ],
+        "gen3": [
+          "Olgert 445 (Sport-Elite AAA)",
+          "Liese (Ster)",
+          "Andries 415 (Sport)",
+          "Manna (Ster)",
+          "Gjalt 426 (Sport)",
+          "Zandra fân Bartlehiem (Ster Pref *6)",
+          "Wikke 404 (Sport)",
+          "Bonita S. (Ster)"
+        ],
+        "gen4": [
+          "Ulke 338 (Sport)",
+          "Sjoukje E. (Ster)",
+          "Doeke 287",
+          "Renske (Model)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Brandus 345 (Sport Pref)",
+          "Aukje L. (Ster Pref *8)",
+          "Pyt 325",
+          "Margriet C. (Model AA)",
+          "Karst 362",
+          "Idske fan 'e Efterwei (Ster Pref *7)",
+          "Ritse 322",
+          "Annerichje T. (Ster Pref *4)",
+          "Anton 343 (Sport Pref)",
+          "Itske B. (Ster)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Manno 541 (AA) · Madre: Maebel van Lieverlee (Ster) · Abuelo materno: Omer 493 (Sport AA).",
+      "bloodlineEn": "Sire: Manno 541 (AA) · Dam: Maebel van Lieverlee (Ster) · Maternal grandsire: Omer 493 (Sport AA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202600113, Full Paper. Nacido el 2026-02-13. Microchip: •••• 5751.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202600113, Full Paper. Born 2026-02-13. Microchip: •••• 5751.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Ida/Ida_1.jpeg",
+      "hoverPhoto": "/images/horses/Ida/Ida_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Ida/Ida_1.jpeg",
+          "altEs": "Ida fan e Meulenfjild, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Ida fan e Meulenfjild, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Ida/Ida_2.jpeg",
+          "altEs": "Ida fan e Meulenfjild, postura y movimiento en pista",
+          "altEn": "Ida fan e Meulenfjild, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Ida/Ida_3.jpeg",
+          "altEs": "Ida fan e Meulenfjild, conformación y expresión racial",
+          "altEn": "Ida fan e Meulenfjild, conformation and breed expression"
+        },
+        {
+          "url": "/images/horses/Ida/Ida_4.jpeg",
+          "altEs": "Ida fan e Meulenfjild, vista lateral completa",
+          "altEn": "Ida fan e Meulenfjild, full side view"
+        }
+      ],
+      "mainVideo": "/images/horses/Ida/Ida_Trote.mp4",
+      "videoPoster": "/images/horses/Ida/Ida_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ida-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600113)",
+          "labelEn": "KFPS Registration (#202600113)",
+          "filename": "ida-fan-e-meulenfjild_KFPS_202600113.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ida-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "ida-fan-e-meulenfjild_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 31,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-iefke-ina-w",
+      "name": "Iefke Ina W.",
+      "slug": "iefke-ina-w",
+      "code": "IEF",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-04-16",
+      "heightM": null,
+      "registrationNumber": "202601443",
+      "microchip": "8914",
+      "fullPaper": true,
+      "sire": "Kanne 534 (Sport AAA)",
+      "damsire": "Epke 474 (Sport-Elite AAA)",
+      "dam": "Ina T. van Sessing (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Kanne 534 (Sport AAA)",
+          "Ina T. van Sessing (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Sterre T. fan 'e Boppelannen (Ster Sport Pref Prest AA *4)",
+          "Epke 474 (Sport-Elite AAA)",
+          "Valentina M. (Ster)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Sinne T. fan 'e Boppelannen (Kroon Sport Pref Prest AAA *4)",
+          "Beart 411 (Sport Pref)",
+          "Klaske Evaa D. (Ster)",
+          "Reinder 452 (Sport AA)",
+          "Hawar W. (Ster Sport)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Doaitsen 420 (Sport)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Setske F. (Ster Pref Prest *13)",
+          "Anton 343 (Sport Pref)",
+          "Evaa (Ster)",
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Haitse 425 (Sport-Elite)",
+          "Jawis fan Lutke Peinjum (Ster Pref *4)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Kanne 534 (Sport AAA) · Madre: Ina T. van Sessing (Ster) · Abuelo materno: Epke 474 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Kanne 534 (Sport AAA) · Dam: Ina T. van Sessing (Ster) · Maternal grandsire: Epke 474 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202601443, Full Paper. Nacido el 2026-04-16. Microchip: •••• 8914.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202601443, Full Paper. Born 2026-04-16. Microchip: •••• 8914.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Iefke Ina/Iefke Ina_1.jpeg",
+      "hoverPhoto": "/images/horses/Iefke Ina/Iefke Ina_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Iefke Ina/Iefke Ina_1.jpeg",
+          "altEs": "Iefke Ina W., ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Iefke Ina W., KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Iefke Ina/Iefke Ina_2.jpeg",
+          "altEs": "Iefke Ina W., postura y movimiento en pista",
+          "altEn": "Iefke Ina W., stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Iefke Ina/Iefke Ina_3.jpeg",
+          "altEs": "Iefke Ina W., conformación y expresión racial",
+          "altEn": "Iefke Ina W., conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Iefke Ina/Iefke Ina_Trote.mp4",
+      "videoPoster": "/images/horses/Iefke Ina/Iefke Ina_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ief-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601443)",
+          "labelEn": "KFPS Registration (#202601443)",
+          "filename": "iefke-ina-w_KFPS_202601443.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ief-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "iefke-ina-w_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 32,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-iefke-van-pelinckstuin",
+      "name": "Iefke van Pelinckstuin",
+      "slug": "iefke-van-pelinckstuin",
+      "code": "IEV",
+      "sex": "yegua",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-04-18",
+      "heightM": null,
+      "registrationNumber": "202601464",
+      "microchip": "7910",
+      "fullPaper": true,
+      "sire": "Markus 491 (AAA)",
+      "damsire": "Tymen 503 (Sport-Elite AAA)",
+      "dam": "Pleun van Pelinckstuin (Kroon AAA)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Markus 491 (AAA)",
+          "Pleun van Pelinckstuin (Kroon AAA)"
+        ],
+        "gen2": [
+          "Maurits 437 (Sport)",
+          "Jildau fan Teakesyl (Ster Pref Prest *8)",
+          "Tymen 503 (Sport-Elite AAA)",
+          "Jieldou v.d. Peester Hoeve (Ster)"
+        ],
+        "gen3": [
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Onne 376 (Sport)",
+          "Welmoed fan Teakesyl (Ster Pref *6)",
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Esoca fan Fjildsicht (Kroon Sport A)",
+          "Dries 421 (Sport)",
+          "Yne (Ster)"
+        ],
+        "gen4": [
+          "Sierk 326",
+          "Famke D. (Ster Pref *4)",
+          "Ulke 338 (Sport)",
+          "Inge H. (Ster)",
+          "Leffert 306 (Sport Pref)",
+          "Ytsje (Ster Pref *6)",
+          "Krist 358",
+          "Igina (Ster Pref *5)",
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref Prest *4)",
+          "Harmen 424 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Hiltsje fan Nes (Model Pref Prest *5)",
+          "Djurre 284",
+          "Noes (Ster)"
+        ]
+      },
+      "awards": [
+        "3e premie"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Markus 491 (AAA) · Madre: Pleun van Pelinckstuin (Kroon AAA) · Abuelo materno: Tymen 503 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Markus 491 (AAA) · Dam: Pleun van Pelinckstuin (Kroon AAA) · Maternal grandsire: Tymen 503 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo hembra ubicado en La Barca, Jalisco, con registro KFPS 202601464, Full Paper, 3e premie. Nacido el 2026-04-18. Microchip: •••• 7910.",
+      "descriptionEn": "European Friesian filly / mare located in La Barca, Jalisco, KFPS registration 202601464, Full Paper, 3e premie. Born 2026-04-18. Microchip: •••• 7910.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Iefke van/Iefke van_1.jpeg",
+      "hoverPhoto": "/images/horses/Iefke van/Iefke van_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Iefke van/Iefke van_1.jpeg",
+          "altEs": "Iefke van Pelinckstuin, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Iefke van Pelinckstuin, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Iefke van/Iefke van_2.jpeg",
+          "altEs": "Iefke van Pelinckstuin, postura y movimiento en pista",
+          "altEn": "Iefke van Pelinckstuin, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Iefke van/Iefke van_3.jpeg",
+          "altEs": "Iefke van Pelinckstuin, conformación y expresión racial",
+          "altEn": "Iefke van Pelinckstuin, conformation and breed expression"
+        },
+        {
+          "url": "/images/horses/Iefke van/Iefke van_4.jpeg",
+          "altEs": "Iefke van Pelinckstuin, vista lateral completa",
+          "altEn": "Iefke van Pelinckstuin, full side view"
+        }
+      ],
+      "mainVideo": "/images/horses/Iefke van/Iefke van_Trote.mp4",
+      "videoPoster": "/images/horses/Iefke van/Iefke van_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-iev-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601464)",
+          "labelEn": "KFPS Registration (#202601464)",
+          "filename": "iefke-van-pelinckstuin_KFPS_202601464.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-iev-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "iefke-van-pelinckstuin_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 33,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-ivo-fan-stal-sharmay",
+      "name": "Ivo fan Stâl SharMay",
+      "slug": "ivo-fan-stal-sharmay",
+      "code": "IVO",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-02-17",
+      "heightM": null,
+      "registrationNumber": "202600169",
+      "microchip": "4419",
+      "fullPaper": true,
+      "sire": "Kanne 534 (Sport AAA)",
+      "damsire": "Arjen 417 (Sport)",
+      "dam": "Famke van de Marne (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Kanne 534 (Sport AAA)",
+          "Famke van de Marne (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Sterre T. fan 'e Boppelannen (Ster Sport Pref Prest AA *4)",
+          "Arjen 417 (Sport)",
+          "Merel van de Marne (Ster Pref *5)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Sinne T. fan 'e Boppelannen (Kroon Sport Pref Prest AAA *4)",
+          "Erik 351 (Sport)",
+          "Femke v. Hiddum (Ster)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Wendy S.L. (Ster Pref *4)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Doaitsen 420 (Sport)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Jelmer 297",
+          "Stina (Ster)",
+          "Nikolaas 310",
+          "Jenneke T. (Ster Pref *5)",
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Feitse 293 (Pref)",
+          "Carla (Ster Pref *4)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Kanne 534 (Sport AAA) · Madre: Famke van de Marne (Ster) · Abuelo materno: Arjen 417 (Sport).",
+      "bloodlineEn": "Sire: Kanne 534 (Sport AAA) · Dam: Famke van de Marne (Ster) · Maternal grandsire: Arjen 417 (Sport).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600169, Full Paper. Nacido el 2026-02-17. Microchip: •••• 4419.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600169, Full Paper. Born 2026-02-17. Microchip: •••• 4419.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Ivo SharMay/Ivo SharMay_1.jpeg",
+      "hoverPhoto": "/images/horses/Ivo SharMay/Ivo SharMay_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Ivo SharMay/Ivo SharMay_1.jpeg",
+          "altEs": "Ivo fan Stâl SharMay, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Ivo fan Stâl SharMay, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Ivo SharMay/Ivo SharMay_2.jpeg",
+          "altEs": "Ivo fan Stâl SharMay, postura y movimiento en pista",
+          "altEn": "Ivo fan Stâl SharMay, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Ivo SharMay/Ivo SharMay_3.jpeg",
+          "altEs": "Ivo fan Stâl SharMay, conformación y expresión racial",
+          "altEn": "Ivo fan Stâl SharMay, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Ivo SharMay/Ivo SharMay_Trote.mp4",
+      "videoPoster": "/images/horses/Ivo SharMay/Ivo SharMay_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ivo-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600169)",
+          "labelEn": "KFPS Registration (#202600169)",
+          "filename": "ivo-fan-stal-sharmay_KFPS_202600169.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ivo-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "ivo-fan-stal-sharmay_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "reserved",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 34,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-ivo-van-de-hagenstee",
+      "name": "Ivo van de Hagenstee",
+      "slug": "ivo-van-de-hagenstee",
+      "code": "IVV",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-02-12",
+      "heightM": null,
+      "registrationNumber": "202600115",
+      "microchip": "4336",
+      "fullPaper": true,
+      "sire": "Murk 540 (AAA)",
+      "damsire": "Thorben 466 (Sport-Elite AAA)",
+      "dam": "Thialda fan Fjildsicht (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Murk 540 (AAA)",
+          "Thialda fan Fjildsicht (Ster)"
+        ],
+        "gen2": [
+          "Teun 505 (Sport AAA)",
+          "Meisje P.A. van de Sprong (Kroon AA)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Maaike fan Fjildsicht (Ster)"
+        ],
+        "gen3": [
+          "Bartele 472 (Sport AAA)",
+          "Richt fan Lutke Peinjum (Ster Pref *10)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Parel Anke March van de Sprong (Ster Pref Prest *5)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Ulbert 390 (Sport)",
+          "Ankje fan Fjildsicht (Model Pref *8)"
+        ],
+        "gen4": [
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Rindert 406 (Sport)",
+          "Tjalda fan Lutke Peinjum (Model Sport Pref Prest *8)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Anke March fan 'e Wigéri",
+          "Nykle 309",
+          "Imkje (Ster Pref Prest *9)",
+          "Sape 381 (Sport)",
+          "Trixt fan Fjildsicht (Ster Pref *4)",
+          "Sierk 326",
+          "Famke D. (Ster Pref *4)",
+          "Jurjen 303",
+          "Liskje fan Fjildsicht (Ster Pref *4)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Murk 540 (AAA) · Madre: Thialda fan Fjildsicht (Ster) · Abuelo materno: Thorben 466 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Murk 540 (AAA) · Dam: Thialda fan Fjildsicht (Ster) · Maternal grandsire: Thorben 466 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo macho entero ubicado en La Barca, Jalisco, con registro KFPS 202600115, Full Paper. Nacido el 2026-02-12. Microchip: •••• 4336.",
+      "descriptionEn": "European Friesian stallion / colt located in La Barca, Jalisco, KFPS registration 202600115, Full Paper. Born 2026-02-12. Microchip: •••• 4336.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_1.jpeg",
+      "hoverPhoto": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_2.jpeg",
+      "gallery": [
+        {
+          "url": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_1.jpeg",
+          "altEs": "Ivo van de Hagenstee, ejemplar frisón KFPS en Cuadra Imperial Loy",
+          "altEn": "Ivo van de Hagenstee, KFPS Friesian horse at Cuadra Imperial Loy"
+        },
+        {
+          "url": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_2.jpeg",
+          "altEs": "Ivo van de Hagenstee, postura y movimiento en pista",
+          "altEn": "Ivo van de Hagenstee, stance and movement in the arena"
+        },
+        {
+          "url": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_3.jpeg",
+          "altEs": "Ivo van de Hagenstee, conformación y expresión racial",
+          "altEn": "Ivo van de Hagenstee, conformation and breed expression"
+        }
+      ],
+      "mainVideo": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_Trote.mp4",
+      "videoPoster": "/images/horses/Ivo Hagenstee/Ivo Hagenstee_1.jpeg",
+      "privateDocuments": [
+        {
+          "id": "doc-ivv-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600115)",
+          "labelEn": "KFPS Registration (#202600115)",
+          "filename": "ivo-van-de-hagenstee_KFPS_202600115.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ivv-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "ivo-van-de-hagenstee_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "available",
+      "estimatedArrivalDate": null,
+      "published": true,
+      "sortOrder": 35,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-berend",
+      "name": "Berend",
+      "slug": "berend",
+      "code": "BER",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2024-03-17",
+      "heightM": null,
+      "registrationNumber": "202400474",
+      "microchip": "1957",
+      "fullPaper": false,
+      "sire": "Maurus 441 (Sport)",
+      "damsire": "Stendert 447 (Sport AAA)",
+      "dam": "Thalysa R.",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Maurus 441 (Sport)",
+          "Thalysa R."
+        ],
+        "gen2": [
+          "Tsjalke 397",
+          "Wytske van de Leidijk (Ster A)",
+          "Stendert 447 (Sport AAA)",
+          "Juliana R. (Ster)"
+        ],
+        "gen3": [
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Krist 358",
+          "Siuwke (Ster Pref *6)",
+          "Andries 415 (Sport)",
+          "Aukje Boszorg (Model Pref Prest *11)",
+          "Feitse 293 (Pref)",
+          "Payke (Ster Pref *6)"
+        ],
+        "gen4": [
+          "Tamme 276",
+          "Bontsje (Ster Pref *5)",
+          "Doeke 287",
+          "Ellie (Ster Pref *7)",
+          "Nammen 308",
+          "Thea W. (Ster)",
+          "Jelmer 297",
+          "Itscke (Pref *6)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Piter 312",
+          "Hanneke Boszorg (Model Pref *5)",
+          "Jochem 259 (Sport Pref)",
+          "Lysebet (Ster Pref *8)",
+          "Oepke 266",
+          "Duodtsje (Ster Pref *9)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Maurus 441 (Sport) · Madre: Thalysa R. · Abuelo materno: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Maurus 441 (Sport) · Dam: Thalysa R. · Maternal grandsire: Stendert 447 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202400474. Nacido el 2024-03-17. Microchip: •••• 1957.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202400474. Born 2024-03-17. Microchip: •••• 1957.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-ber-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202400474)",
+          "labelEn": "KFPS Registration (#202400474)",
+          "filename": "berend_KFPS_202400474.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ber-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "berend_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 36,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-empresario",
+      "name": "Empresario",
+      "slug": "empresario",
+      "code": "EMP",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Nacional",
+      "birthDate": null,
+      "heightM": null,
+      "registrationNumber": null,
+      "microchip": null,
+      "fullPaper": null,
+      "sire": null,
+      "damsire": null,
+      "dam": null,
+      "showDam": false,
+      "pedigree": null,
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Ejemplar Warlander ubicado en La Barca.",
+      "bloodlineEn": "Mexican-born Warlander located at La Barca.",
+      "descriptionEs": "Ejemplar Warlander nacional macho entero ubicado en La Barca, Jalisco.",
+      "descriptionEn": "Mexican-born Warlander stallion / colt located in La Barca, Jalisco.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 37,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-gabe-fan-e-langewyk",
+      "name": "Gabe fan 'e Langewyk",
+      "slug": "gabe-fan-e-langewyk",
+      "code": "GAB",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-18",
+      "heightM": 1.35,
+      "registrationNumber": "202600481",
+      "microchip": "7758",
+      "fullPaper": true,
+      "sire": "Jimte 533 (Sport AAA)",
+      "damsire": "Jurre 495 (Sport-Elite AAA)",
+      "dam": "Hiske fan BW (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Jimte 533 (Sport AAA)",
+          "Hiske fan BW (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Tekla v.d. Arebo Hoeve (Ster Pref *4)",
+          "Jurre 495 (Sport-Elite AAA)",
+          "Deanne van de Egberdina Hoeve (Ster Sport AA)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Epke 474 (Sport-Elite AAA)",
+          "Kune Maaike v.d. Arebo Hoeve (Ster)",
+          "Maurits 437 (Sport)",
+          "Teatske L. (Ster Pref Prest *5)",
+          "Meinse 439",
+          "Thea v.d. Egberdina Hoeve (Ster Pref Prest *7)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Beart 411 (Sport Pref)",
+          "Klaske Evaa D. (Ster)",
+          "Nykle 309",
+          "Anne Maaike v.d. Vospoort (Ster)",
+          "Ulbert 390 (Sport)",
+          "Wendy fân it Pompeblêd (Ster Pref *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Grietsje (Ster)",
+          "Heinse 354 (Sport Pref)",
+          "Femke fan Nes (Ster)",
+          "Feitse 293 (Pref)",
+          "Anoeska (Ster Pref *4)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Jimte 533 (Sport AAA) · Madre: Hiske fan BW (Ster) · Abuelo materno: Jurre 495 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Jimte 533 (Sport AAA) · Dam: Hiske fan BW (Ster) · Maternal grandsire: Jurre 495 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600481, Full Paper y 1.35 m de alzada. Nacido el 2026-03-18. Microchip: •••• 7758.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600481, Full Paper and 1.35 m height. Born 2026-03-18. Microchip: •••• 7758.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-gab-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600481)",
+          "labelEn": "KFPS Registration (#202600481)",
+          "filename": "gabe-fan-e-langewyk_KFPS_202600481.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-gab-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "gabe-fan-e-langewyk_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 38,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hendrik-okke-van-de-raamshoeve",
+      "name": "Hendrik Okke van de Raamshoeve",
+      "slug": "hendrik-okke-van-de-raamshoeve",
+      "code": "HEN",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-04-15",
+      "heightM": null,
+      "registrationNumber": "202601125",
+      "microchip": "6830",
+      "fullPaper": true,
+      "sire": "Kanne 534 (Sport AAA)",
+      "damsire": "Tymen 503 (Sport-Elite AAA)",
+      "dam": "Rania Zelma T. (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Kanne 534 (Sport AAA)",
+          "Rania Zelma T. (Ster)"
+        ],
+        "gen2": [
+          "Ulbrân 502 (Sport AAA)",
+          "Sterre T. fan 'e Boppelannen (Ster Sport Pref Prest AA *4)",
+          "Tymen 503 (Sport-Elite AAA)",
+          "Zelma Renske T. (Ster)"
+        ],
+        "gen3": [
+          "Reinder 452 (Sport AA)",
+          "Wytske fan 'e Wigéri (Ster)",
+          "Thorben 466 (Sport-Elite AAA)",
+          "Sinne T. fan 'e Boppelannen (Kroon Sport Pref Prest AAA *4)",
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Esoca fan Fjildsicht (Kroon Sport A)",
+          "Tsjalke 397",
+          "Renske v.d. Kievitshof (Ster)"
+        ],
+        "gen4": [
+          "Aan 416",
+          "Trynke B. (Ster)",
+          "Jakob 302 (Sport)",
+          "Jeldau fan 'e Wigéri (Model Pref Prest AAA *7)",
+          "Ielke 382 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Doaitsen 420 (Sport)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref Prest *4)",
+          "Harmen 424 (Sport)",
+          "Hester fan Fjildsicht (Ster Pref Prest *6)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Teunis 332 (Sport Pref)",
+          "Debora (Ster Pref *6)"
+        ]
+      },
+      "awards": [
+        "2e premie"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Kanne 534 (Sport AAA) · Madre: Rania Zelma T. (Ster) · Abuelo materno: Tymen 503 (Sport-Elite AAA).",
+      "bloodlineEn": "Sire: Kanne 534 (Sport AAA) · Dam: Rania Zelma T. (Ster) · Maternal grandsire: Tymen 503 (Sport-Elite AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202601125, Full Paper, 2e premie. Nacido el 2026-04-15. Microchip: •••• 6830.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202601125, Full Paper, 2e premie. Born 2026-04-15. Microchip: •••• 6830.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-hen-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202601125)",
+          "labelEn": "KFPS Registration (#202601125)",
+          "filename": "hendrik-okke-van-de-raamshoeve_KFPS_202601125.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hen-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hendrik-okke-van-de-raamshoeve_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 39,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hidde-fan-d-oever",
+      "name": "Hidde fan D' oever",
+      "slug": "hidde-fan-d-oever",
+      "code": "HID",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-01-22",
+      "heightM": null,
+      "registrationNumber": "202600052",
+      "microchip": "6888",
+      "fullPaper": true,
+      "sire": "Nyk 538 (AAA)",
+      "damsire": "Arent 515 (Sport AAA)",
+      "dam": "Sytske fan D' oever (Ster AA)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Nyk 538 (AAA)",
+          "Sytske fan D' oever (Ster AA)"
+        ],
+        "gen2": [
+          "Tiede 501 (Sport AAA)",
+          "Vrouwkje T. van Sessing (Model Sport AA)",
+          "Arent 515 (Sport AAA)",
+          "Minke van het End (Kroon AA)"
+        ],
+        "gen3": [
+          "Alwin 469 (Sport Pref AAA)",
+          "Corrine Z. (Ster Pref Prest *5)",
+          "Bartele 472 (Sport AAA)",
+          "Vreule van Visser (Ster)",
+          "Jouwe 485 (Sport-Elite AAA)",
+          "Marije van Dijkstra State (Ster Pref Prest AA *6)",
+          "Wikke 404 (Sport)",
+          "Kitty van de Hoeve (Pref *4)"
+        ],
+        "gen4": [
+          "Felle 422 (Sport)",
+          "Waldiena B.L. (Ster)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Floor Brechtsje (Ster Pref *4)",
+          "Onne 376 (Sport)",
+          "Liefke fan 't Brillehof (Ster Pref AA *4)",
+          "Folkert 353 (Sport Pref)",
+          "Elisabeth P. (Ster Pref *4)",
+          "Pier 448 (Sport AA)",
+          "Ryanne V. (Kroon Sport Pref *4)",
+          "Haitse 425 (Sport-Elite)",
+          "Wietske van de Dompstede (Ster)",
+          "Ritse 322",
+          "Annerichje T. (Ster Pref *4)",
+          "Melle 311 (Sport)",
+          "Heiltje (título cortado en la foto)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Nyk 538 (AAA) · Madre: Sytske fan D' oever (Ster AA) · Abuelo materno: Arent 515 (Sport AAA).",
+      "bloodlineEn": "Sire: Nyk 538 (AAA) · Dam: Sytske fan D' oever (Ster AA) · Maternal grandsire: Arent 515 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600052, Full Paper. Nacido el 2026-01-22. Microchip: •••• 6888.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600052, Full Paper. Born 2026-01-22. Microchip: •••• 6888.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-hid-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600052)",
+          "labelEn": "KFPS Registration (#202600052)",
+          "filename": "hidde-fan-d-oever_KFPS_202600052.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hid-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hidde-fan-d-oever_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 40,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hildert-fan-d-oever",
+      "name": "Hildert fan D' oever",
+      "slug": "hildert-fan-d-oever",
+      "code": "HIL",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-03-09",
+      "heightM": null,
+      "registrationNumber": "202600388",
+      "microchip": "0481",
+      "fullPaper": true,
+      "sire": "Auwert 514 (Sport AAA)",
+      "damsire": "Jasper 366 (Sport Elite Pref)",
+      "dam": "Frouke van de Winette Hoeve (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Auwert 514 (Sport AAA)",
+          "Frouke van de Winette Hoeve (Ster)"
+        ],
+        "gen2": [
+          "Jehannes 484 (Sport Elite Pref AAA)",
+          "Gerlinde D. (Model Pref Prest AA *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Hinke v.d. Winette Hoeve (Ster Pref *5)"
+        ],
+        "gen3": [
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Femke van Dedgum (Ster Pref Prest *8)",
+          "Andries 415 (Sport)",
+          "Wynanda D. (Ster Pref Prest AAA *5)",
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Heinse 354 (Sport Pref)",
+          "Lagonda (Ster)"
+        ],
+        "gen4": [
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref Prest *4)",
+          "Oepke 266",
+          "Tsjollie (Ster Pref *4)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Folkert 353 (Sport Pref)",
+          "Berlinda H. (Ster Pref *4)",
+          "Reitse 272 (Sport Pref)",
+          "Wieneke (Ster Prest)",
+          "Franke 251",
+          "Elskje (Ster Pref *9)",
+          "Leffert 306 (Sport Pref)",
+          "Ljutske (Ster Prest)",
+          "Hearke 254 (Sport Pref)",
+          "Lutscke (Ster)"
+        ]
+      },
+      "awards": [
+        "2e premie"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Auwert 514 (Sport AAA) · Madre: Frouke van de Winette Hoeve (Ster) · Abuelo materno: Jasper 366 (Sport Elite Pref).",
+      "bloodlineEn": "Sire: Auwert 514 (Sport AAA) · Dam: Frouke van de Winette Hoeve (Ster) · Maternal grandsire: Jasper 366 (Sport Elite Pref).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600388, Full Paper, 2e premie. Nacido el 2026-03-09. Microchip: •••• 0481.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600388, Full Paper, 2e premie. Born 2026-03-09. Microchip: •••• 0481.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-hil-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600388)",
+          "labelEn": "KFPS Registration (#202600388)",
+          "filename": "hildert-fan-d-oever_KFPS_202600388.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hil-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hildert-fan-d-oever_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 41,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-hindrik-fant-surcher-oord",
+      "name": "Hindrik fan't Surcher-Oord",
+      "slug": "hindrik-fant-surcher-oord",
+      "code": "HIN",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2026-01-02",
+      "heightM": 1.41,
+      "registrationNumber": "202600083",
+      "microchip": "0499",
+      "fullPaper": true,
+      "sire": "Nisse 544 (AAA)",
+      "damsire": "Tsjalle 454 (Sport Elite Pref AAA)",
+      "dam": "Glory fan 't Surcher-Oord (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Nisse 544 (AAA)",
+          "Glory fan 't Surcher-Oord (Ster)"
+        ],
+        "gen2": [
+          "Omer 493 (Sport AA)",
+          "Els F.T. (Kroon Sport Pref Prest A *11)",
+          "Tsjalle 454 (Sport Elite Pref AAA)",
+          "Rixt F.V. (Ster)"
+        ],
+        "gen3": [
+          "Gjalt 426 (Sport)",
+          "Zandra fân Bartlehiem (Ster Pref *6)",
+          "Fabe 348 (Sport Pref)",
+          "Olcha (Model Pref Prest *6)",
+          "Mintse 384 (Sport)",
+          "Welmoed fan Fjildsicht (Ster Pref Prest *4)",
+          "Jasper 366 (Sport Elite Pref)",
+          "Aline fan de 'Kromme Jelte' (Kroon AA)"
+        ],
+        "gen4": [
+          "Pyt 325",
+          "Margriet C. (Model AA)",
+          "Karst 362",
+          "Idske fan 'e Efterwei (Ster Pref *7)",
+          "Melle 311 (Sport)",
+          "Kee (Ster)",
+          "Feitse 293 (Pref)",
+          "Daphne (Ster Pref Prest *8)",
+          "Leffert 306 (Sport Pref)",
+          "Jieldou (Ster Pref Prest *7)",
+          "Brandus 345 (Sport Pref)",
+          "Hadewich fan Fjildsicht (Ster Pref Prest *9)",
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Heinse 354 (Sport Pref)",
+          "Lawine fan de Kromme Jelte (Pref *4)"
+        ]
+      },
+      "awards": [],
+      "level": null,
+      "bloodlineEs": "Padre: Nisse 544 (AAA) · Madre: Glory fan 't Surcher-Oord (Ster) · Abuelo materno: Tsjalle 454 (Sport Elite Pref AAA).",
+      "bloodlineEn": "Sire: Nisse 544 (AAA) · Dam: Glory fan 't Surcher-Oord (Ster) · Maternal grandsire: Tsjalle 454 (Sport Elite Pref AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202600083, Full Paper y 1.41 m de alzada. Nacido el 2026-01-02. Microchip: •••• 0499.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202600083, Full Paper and 1.41 m height. Born 2026-01-02. Microchip: •••• 0499.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-hin-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202600083)",
+          "labelEn": "KFPS Registration (#202600083)",
+          "filename": "hindrik-fant-surcher-oord_KFPS_202600083.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-hin-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "hindrik-fant-surcher-oord_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 42,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-ulrik-van-de-brink",
+      "name": "Ulrik \"van de Brink\"",
+      "slug": "ulrik-van-de-brink",
+      "code": "ULR",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2022-04-17",
+      "heightM": 1.63,
+      "registrationNumber": "202201163",
+      "microchip": "6366",
+      "fullPaper": true,
+      "sire": "Bastiaan 510 (Sport-Elite AA)",
+      "damsire": "Stendert 447 (Sport AAA)",
+      "dam": "Harmke 'van de Brink' (Ster Pref *5)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Bastiaan 510 (Sport-Elite AA)",
+          "Harmke 'van de Brink' (Ster Pref *5)"
+        ],
+        "gen2": [
+          "Jisse 433 (Sport AAA)",
+          "Djura S. (Kroon Sport Pref A *4)",
+          "Stendert 447 (Sport AAA)",
+          "Baike 'van de Brink' (Ster Pref AAA *7)"
+        ],
+        "gen3": [
+          "Jasper 366 (Sport Elite Pref)",
+          "Brecht (Ster)",
+          "Tsjerk 328 (Sport Pref)",
+          "Sanne B. (Ster Pref *7)",
+          "Andries 415 (Sport)",
+          "Aukje Boszorg (Model Pref Prest *11)",
+          "Heinse 354 (Sport Pref)",
+          "Idske 'van de Brink' (Ster)"
+        ],
+        "gen4": [
+          "Olof 315 (Sport Pref)",
+          "Antje ut de Mieden (Ster Prest)",
+          "Dirk 298 (Sport)",
+          "Lotty (Ster Pref *9)",
+          "Feitse 293 (Pref)",
+          "Wijkje (Model Pref Prest *11)",
+          "Gaije 295",
+          "Hillie B. (Model Pref *7)",
+          "Tsjerk 328 (Sport Pref)",
+          "Gitte (Ster)",
+          "Piter 312",
+          "Hanneke Boszorg (Model Pref *5)",
+          "Leffert 306 (Sport Pref)",
+          "Ljutske (Ster Prest)",
+          "Hearke 254 (Sport Pref)",
+          "Renate (Ster Pref *5)"
+        ]
+      },
+      "awards": [
+        "Ster"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Bastiaan 510 (Sport-Elite AA) · Madre: Harmke 'van de Brink' (Ster Pref *5) · Abuelo materno: Stendert 447 (Sport AAA).",
+      "bloodlineEn": "Sire: Bastiaan 510 (Sport-Elite AA) · Dam: Harmke 'van de Brink' (Ster Pref *5) · Maternal grandsire: Stendert 447 (Sport AAA).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202201163, Full Paper, Ster y 1.63 m de alzada. Nacido el 2022-04-17. Microchip: •••• 6366.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202201163, Full Paper, Ster and 1.63 m height. Born 2022-04-17. Microchip: •••• 6366.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-ulr-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202201163)",
+          "labelEn": "KFPS Registration (#202201163)",
+          "filename": "ulrik-van-de-brink_KFPS_202201163.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-ulr-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "ulrik-van-de-brink_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 43,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
+    },
+    {
+      "id": "horse-yse-van-het-d-olde-lantschap",
+      "name": "Yse van het d' Olde Lantschap",
+      "slug": "yse-van-het-d-olde-lantschap",
+      "code": "YSE",
+      "sex": "entero",
+      "type": "sale",
+      "origin": "Holanda",
+      "birthDate": "2023-04-24",
+      "heightM": 1.65,
+      "registrationNumber": "202301509",
+      "microchip": "7833",
+      "fullPaper": true,
+      "sire": "Tiede 501 (Sport AAA)",
+      "damsire": "Maurus 441 (Sport)",
+      "dam": "Nell van de Banhoeve (Ster)",
+      "showDam": true,
+      "pedigree": {
+        "gen1": [
+          "Tiede 501 (Sport AAA)",
+          "Nell van de Banhoeve (Ster)"
+        ],
+        "gen2": [
+          "Alwin 469 (Sport Pref AAA)",
+          "Corrine Z. (Ster Pref Prest *5)",
+          "Maurus 441 (Sport)",
+          "Hadewych fan Snakkerstate (Kroon Sport Pref *4)"
+        ],
+        "gen3": [
+          "Felle 422 (Sport)",
+          "Waldiena B.L. (Ster)",
+          "Loadewyk 431 (Sport-Elite AA)",
+          "Floor Brechtsje (Ster Pref *4)",
+          "Tsjalke 397",
+          "Wytske van de Leidijk (Ster A)",
+          "Gradus 356",
+          "Teuntsje fan Snakkerstate (Ster Pref *7)"
+        ],
+        "gen4": [
+          "Lolke 371 (Sport)",
+          "Zorinda D. (Ster Pref *5)",
+          "Tsjerk 328 (Sport Pref)",
+          "Jildou fan Vriesburg (Pref *4)",
+          "Tsjerk 328 (Sport Pref)",
+          "Marianne van de Zuiderwaard (Ster)",
+          "Teunis 332 (Sport Pref)",
+          "Brechtsje (Ster Pref *5)",
+          "Leffert 306 (Sport Pref)",
+          "Selma fan 'e Grupstal (Ster Pref *4)",
+          "Krist 358",
+          "Siuwke (Ster Pref *6)",
+          "Reitse 272 (Sport Pref)",
+          "Gretha (Ster Pref *6)",
+          "Rypke 321",
+          "Wyldsang fan Snakkerstate (Ster)"
+        ]
+      },
+      "awards": [
+        "Ster"
+      ],
+      "level": null,
+      "bloodlineEs": "Padre: Tiede 501 (Sport AAA) · Madre: Nell van de Banhoeve (Ster) · Abuelo materno: Maurus 441 (Sport).",
+      "bloodlineEn": "Sire: Tiede 501 (Sport AAA) · Dam: Nell van de Banhoeve (Ster) · Maternal grandsire: Maurus 441 (Sport).",
+      "descriptionEs": "Frisón europeo macho entero de selección europea KFPS, con registro KFPS 202301509, Full Paper, Ster y 1.65 m de alzada. Nacido el 2023-04-24. Microchip: •••• 7833.",
+      "descriptionEn": "European Friesian stallion / colt hand-selected European KFPS, KFPS registration 202301509, Full Paper, Ster and 1.65 m height. Born 2023-04-24. Microchip: •••• 7833.",
+      "vetSummaryEs": "",
+      "vetSummaryEn": "",
+      "internalPriceMxn": null,
+      "internalPriceUsd": null,
+      "showFromPriceInCatalog": false,
+      "coverPhoto": "",
+      "hoverPhoto": null,
+      "gallery": [],
+      "mainVideo": null,
+      "videoPoster": null,
+      "privateDocuments": [
+        {
+          "id": "doc-yse-1",
+          "type": "passport",
+          "labelEs": "Registro KFPS (#202301509)",
+          "labelEn": "KFPS Registration (#202301509)",
+          "filename": "yse-van-het-d-olde-lantschap_KFPS_202301509.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        },
+        {
+          "id": "doc-yse-2",
+          "type": "pedigree",
+          "labelEs": "Registro genealógico 4 generaciones KFPS",
+          "labelEn": "KFPS 4-generation genealogical registry",
+          "filename": "yse-van-het-d-olde-lantschap_Genealogia_KFPS.pdf",
+          "uploadedAt": "2026-12-14T00:42:43.486Z"
+        }
+      ],
+      "status": "draft",
+      "estimatedArrivalDate": null,
+      "published": false,
+      "sortOrder": 44,
+      "updatedAt": "2026-12-14T00:42:43.486Z",
+      "buyerName": null,
+      "buyerPhone": null,
+      "buyerCity": null,
+      "buyerEmail": null,
+      "salePriceMxn": null,
+      "saleNotes": null
     }
   ],
   "leads": [

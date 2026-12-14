@@ -9,7 +9,6 @@ import {
   Check,
   ExternalLink,
   Archive,
-  Trash2,
   ArrowUp,
   ArrowDown,
   ShieldAlert,
@@ -33,6 +32,9 @@ import {
 import {
   calculateHorseAge,
   formatHorseStatus,
+  getDaysSinceSold,
+  isSoldHorseHiddenFromPublicSite,
+  SOLD_PUBLIC_VISIBILITY_DAYS,
 } from '@/lib/utils';
 
 const STAGES: Array<{ id: LeadStage; label: string }> = [
@@ -86,9 +88,9 @@ export function AdminDashboard({
   // Horses tab state
   const [horseSearch, setHorseSearch] = useState('');
   const [horseTypeFilter, setHorseTypeFilter] = useState<'all' | HorseType>('all');
+  const [horseStatusFilter, setHorseStatusFilter] = useState<'all' | HorseStatus>('all');
   const [editingHorse, setEditingHorse] = useState<AdminHorse | null>(null);
   const [langTab, setLangTab] = useState<'es' | 'en'>('es');
-  const [deleteConfirmName, setDeleteConfirmName] = useState('');
   const [signedLinkToast, setSignedLinkToast] = useState<string | null>(null);
 
   // Leads tab state
@@ -249,20 +251,41 @@ export function AdminDashboard({
   }, [db.leads]);
 
   const filteredHorses = useMemo(() => {
+    const q = horseSearch.trim().toLowerCase();
     return db.horses
       .filter((h) => {
         if (horseTypeFilter !== 'all' && h.type !== horseTypeFilter) return false;
-        if (
-          horseSearch.trim() &&
-          !h.name.toLowerCase().includes(horseSearch.toLowerCase()) &&
-          !h.code.toLowerCase().includes(horseSearch.toLowerCase())
-        ) {
-          return false;
+        if (horseStatusFilter !== 'all' && h.status !== horseStatusFilter) return false;
+        if (q) {
+          const matchesHorse =
+            h.name.toLowerCase().includes(q) ||
+            h.code.toLowerCase().includes(q);
+          const matchesBuyer =
+            (h.buyerName && h.buyerName.toLowerCase().includes(q)) ||
+            (h.buyerPhone && h.buyerPhone.toLowerCase().includes(q)) ||
+            (h.buyerCity && h.buyerCity.toLowerCase().includes(q));
+          if (!matchesHorse && !matchesBuyer) return false;
         }
         return true;
       })
       .sort((a, b) => a.sortOrder - b.sortOrder);
-  }, [db.horses, horseTypeFilter, horseSearch]);
+  }, [db.horses, horseTypeFilter, horseStatusFilter, horseSearch]);
+
+  const metaCatalogStats = useMemo(() => {
+    const eligible = db.horses.filter(
+      (h) =>
+        Boolean(h.coverPhoto) &&
+        h.status !== 'draft' &&
+        h.status !== 'archived' &&
+        (h.published || h.status === 'sold')
+    );
+    const active = eligible.filter(
+      (h) => h.status === 'available' || h.status === 'en_route'
+    ).length;
+    const sold = eligible.filter((h) => h.status === 'sold').length;
+    const reserved = eligible.filter((h) => h.status === 'reserved').length;
+    return { total: eligible.length, active, sold, reserved };
+  }, [db.horses]);
 
   const filteredLeads = useMemo(() => {
     const q = folioSearch.trim().toLowerCase();
@@ -363,6 +386,13 @@ export function AdminDashboard({
       internalPriceMxn: 860000,
       internalPriceUsd: 43000,
       showFromPriceInCatalog: false,
+      soldAt: null,
+      buyerName: null,
+      buyerPhone: null,
+      buyerCity: null,
+      buyerEmail: null,
+      salePriceMxn: null,
+      saleNotes: null,
       coverPhoto: '/images/horses/Yde/Yde_1.jpg',
       hoverPhoto: '/images/horses/Yde/Yde_2.jpg',
       gallery: [
@@ -734,10 +764,26 @@ export function AdminDashboard({
                     type="text"
                     value={horseSearch}
                     onChange={(e) => setHorseSearch(e.target.value)}
-                    placeholder="Buscar nombre o código..."
+                    placeholder="Buscar caballo, código o cliente..."
                     className="h-10 pl-9 pr-3 bg-niebla border border-linea text-[13px] text-tinta outline-none focus:border-tinta rounded-[2px]"
                   />
                 </div>
+
+                <select
+                  value={horseStatusFilter}
+                  onChange={(e) =>
+                    setHorseStatusFilter(e.target.value as 'all' | HorseStatus)
+                  }
+                  className="h-10 px-3 bg-niebla border border-linea text-[13px] text-tinta rounded-[2px]"
+                >
+                  <option value="all">Todos los estados</option>
+                  <option value="available">Disponible</option>
+                  <option value="en_route">En camino</option>
+                  <option value="reserved">Apartado</option>
+                  <option value="sold">Vendido</option>
+                  <option value="draft">Borrador</option>
+                  <option value="archived">Archivado</option>
+                </select>
 
                 <select
                   value={horseTypeFilter}
@@ -762,32 +808,84 @@ export function AdminDashboard({
               </div>
             </div>
 
+            {/* Meta FB/IG Marketplace Sync Strip */}
+            <div className="mt-5 p-4 bg-arena border border-linea flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-[13px]">
+              <div className="space-y-0.5">
+                <p className="text-[11px] uppercase tracking-[0.18em] text-bronce font-semibold">
+                  CATÁLOGO META (FACEBOOK &amp; INSTAGRAM MARKETPLACE) · POLÍTICAS META &amp; PROFECO
+                </p>
+                <p className="text-tinta-diluida">
+                  <strong className="text-tinta">{metaCatalogStats.total}</strong> sincronizados:{' '}
+                  <strong className="text-tinta">{metaCatalogStats.active}</strong> activos,{' '}
+                  <strong className="text-tinta">{metaCatalogStats.reserved}</strong> apartados y{' '}
+                  <strong className="text-tinta">{metaCatalogStats.sold}</strong> marcados como vendidos (out of stock). Los vendidos se ocultan del sitio tras 30 días y jamás se eliminan del panel.
+                </p>
+              </div>
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => {
+                    const feedUrl = `${window.location.origin}/api/catalog/facebook.xml`;
+                    navigator.clipboard?.writeText(feedUrl);
+                    showNotice('URL del feed Meta FB/IG copiada');
+                  }}
+                  className="inline-flex items-center gap-1.5 h-9 px-3.5 bg-niebla border border-tinta text-[11px] uppercase tracking-[0.14em] text-tinta hover:bg-tinta/5 rounded-[2px]"
+                >
+                  <Copy className="w-3.5 h-3.5" />
+                  <span>Copiar Feed XML FB/IG</span>
+                </button>
+                <a
+                  href="/api/catalog/facebook.xml"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 h-9 px-3.5 bg-polder text-niebla text-[11px] uppercase tracking-[0.14em] rounded-[2px] hover:opacity-90"
+                >
+                  <span>Ver XML</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+
             {/* Horses Table */}
-            <div className="overflow-x-auto mt-6 border border-linea bg-niebla">
+            <div className="overflow-x-auto mt-5 border border-linea bg-niebla">
               <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="bg-arena border-b border-linea text-[11px] uppercase tracking-[0.18em] text-tinta-diluida">
-                    <th className="py-3.5 px-4">Orden</th>
-                    <th className="py-3.5 px-4">Ejemplar</th>
-                    <th className="py-3.5 px-4">Estado</th>
-                    <th className="py-3.5 px-4">Tipo / Origen</th>
-                    <th className="py-3.5 px-4">Edad (Real)</th>
-                    <th className="py-3.5 px-4">Precio Interno</th>
-                    <th className="py-3.5 px-4">Publicado</th>
-                    <th className="py-3.5 px-4">Leads</th>
-                    <th className="py-3.5 px-4 text-right">Acciones</th>
+                  <tr className="bg-arena border-b border-linea text-[11px] uppercase tracking-[0.16em] text-tinta-diluida">
+                    <th className="py-3.5 px-3">Orden</th>
+                    <th className="py-3.5 px-3">Ejemplar</th>
+                    <th className="py-3.5 px-3">Estado</th>
+                    <th className="py-3.5 px-3">Sitio / FB-IG</th>
+                    <th className="py-3.5 px-3">Cliente</th>
+                    <th className="py-3.5 px-3">Contacto Cliente</th>
+                    <th className="py-3.5 px-3">Fecha Venta</th>
+                    <th className="py-3.5 px-3">Edad</th>
+                    <th className="py-3.5 px-3">Precio Int.</th>
+                    <th className="py-3.5 px-3">Publicado</th>
+                    <th className="py-3.5 px-3">Leads</th>
+                    <th className="py-3.5 px-3 text-right">Acciones</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-linea text-[14px]">
+                <tbody className="divide-y divide-linea text-[13.5px]">
                   {filteredHorses.map((horse) => {
                     const age = calculateHorseAge(horse.birthDate, 'es') || '—';
                     const leadsCount = leadCountByHorseCode[horse.code] || 0;
                     const missingEn =
                       !horse.descriptionEn.trim() || !horse.bloodlineEn.trim();
+                    const daysSold = getDaysSinceSold(horse);
+                    const hiddenAfter30d = isSoldHorseHiddenFromPublicSite(horse);
+                    const daysLeft =
+                      daysSold !== null
+                        ? Math.max(0, SOLD_PUBLIC_VISIBILITY_DAYS - daysSold)
+                        : null;
+                    const inMetaCatalog =
+                      Boolean(horse.coverPhoto) &&
+                      horse.status !== 'draft' &&
+                      horse.status !== 'archived' &&
+                      (horse.published || horse.status === 'sold');
 
                     return (
                       <tr key={horse.id} className="hover:bg-arena/40">
-                        <td className="py-3 px-4 tabular-specs">
+                        <td className="py-3 px-3 tabular-specs">
                           <div className="flex items-center gap-1">
                             <span className="w-5 text-tinta-diluida">
                               {horse.sortOrder}
@@ -810,13 +908,19 @@ export function AdminDashboard({
                             </button>
                           </div>
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-3">
                           <div className="flex items-center gap-3">
-                            <img
-                              src={encodeURI(horse.coverPhoto)}
-                              alt={horse.name}
-                              className="w-11 h-14 object-cover bg-arena rounded-[2px] shrink-0"
-                            />
+                            {horse.coverPhoto ? (
+                              <img
+                                src={encodeURI(horse.coverPhoto)}
+                                alt={horse.name}
+                                className="w-11 h-14 object-cover bg-arena rounded-[2px] shrink-0"
+                              />
+                            ) : (
+                              <div className="w-11 h-14 bg-arena border border-linea rounded-[2px] shrink-0 flex items-center justify-center text-[9px] uppercase text-tinta-diluida text-center leading-tight px-1">
+                                Sin foto
+                              </div>
+                            )}
                             <div>
                               <p className="font-medium text-tinta">
                                 {horse.name}{' '}
@@ -824,11 +928,10 @@ export function AdminDashboard({
                                   [{horse.code}]
                                 </span>
                               </p>
-                              {horse.awards.length > 0 && (
-                                <p className="text-[11px] text-tinta-diluida">
-                                  {horse.awards.join(' · ')}
-                                </p>
-                              )}
+                              <p className="text-[11px] text-tinta-diluida">
+                                {horse.type === 'stud' ? 'Maquila' : 'Venta'} · {horse.origin}
+                                {horse.awards.length > 0 ? ` · ${horse.awards.join(' · ')}` : ''}
+                              </p>
                               {missingEn && (
                                 <span className="text-[10px] uppercase tracking-[0.14em] text-tinta-diluida">
                                   Falta traducción EN
@@ -837,17 +940,27 @@ export function AdminDashboard({
                             </div>
                           </div>
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-3">
                           <select
                             value={horse.status}
                             onChange={async (e) => {
                               const nextStatus = e.target.value as HorseStatus;
+                              const nextSoldAt =
+                                nextStatus === 'sold'
+                                  ? horse.soldAt || new Date().toISOString().slice(0, 10)
+                                  : null;
                               await callAdminApi({
                                 action: 'save_horse',
-                                horse: { ...horse, status: nextStatus },
+                                horse: {
+                                  ...horse,
+                                  status: nextStatus,
+                                  soldAt: nextSoldAt,
+                                },
                               });
                               showNotice(
-                                `${horse.name}: ${formatHorseStatus(nextStatus, 'es')}`
+                                nextStatus === 'sold'
+                                  ? `${horse.name}: marcado como Vendido (30 días en sitio + Vendido en FB/IG)`
+                                  : `${horse.name}: ${formatHorseStatus(nextStatus, 'es')}`
                               );
                             }}
                             className="h-8 px-2 bg-niebla border border-linea text-[12px] text-tinta rounded-[2px]"
@@ -860,19 +973,92 @@ export function AdminDashboard({
                             <option value="archived">Archivado</option>
                           </select>
                         </td>
-                        <td className="py-3 px-4 text-[13px] text-tinta-diluida">
-                          {horse.type === 'stud' ? 'Maquila' : 'Venta'} ·{' '}
-                          {horse.origin}
+                        <td className="py-3 px-3 text-[11.5px] leading-snug">
+                          <div className="flex flex-col gap-1">
+                            {horse.status === 'sold' ? (
+                              <span
+                                className={`inline-block px-2 py-0.5 rounded-[2px] text-[10px] uppercase tracking-[0.12em] font-semibold w-fit ${
+                                  hiddenAfter30d
+                                    ? 'bg-arena text-tinta-diluida border border-linea'
+                                    : 'bg-[#181816] text-[#C6B28A]'
+                                }`}
+                              >
+                                {hiddenAfter30d
+                                  ? 'Oculto en sitio (>30d)'
+                                  : `Sitio: ${daysLeft}d restantes`}
+                              </span>
+                            ) : horse.published &&
+                              horse.status !== 'draft' &&
+                              horse.status !== 'archived' ? (
+                              <span className="inline-block px-2 py-0.5 rounded-[2px] text-[10px] uppercase tracking-[0.12em] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200 w-fit">
+                                En sitio
+                              </span>
+                            ) : (
+                              <span className="inline-block px-2 py-0.5 rounded-[2px] text-[10px] uppercase tracking-[0.12em] bg-arena text-tinta-diluida w-fit">
+                                Oculto
+                              </span>
+                            )}
+
+                            <span className="text-[10.5px] text-tinta-diluida">
+                              FB/IG:{' '}
+                              <strong className="text-tinta">
+                                {!inMetaCatalog
+                                  ? 'No publicado'
+                                  : horse.status === 'sold'
+                                    ? 'Vendido (Out of stock)'
+                                    : horse.status === 'reserved'
+                                      ? 'Apartado (Out of stock)'
+                                      : 'Activo'}
+                              </strong>
+                            </span>
+                          </div>
                         </td>
-                        <td className="py-3 px-4 tabular-specs text-[13px]">
-                          {age}
+                        <td className="py-3 px-3 text-[12.5px]">
+                          {horse.buyerName ? (
+                            <div>
+                              <p className="font-medium text-tinta">{horse.buyerName}</p>
+                              {horse.buyerCity && (
+                                <p className="text-[11px] text-tinta-diluida">
+                                  {horse.buyerCity}
+                                </p>
+                              )}
+                            </div>
+                          ) : (
+                            <span className="text-tinta-diluida">—</span>
+                          )}
                         </td>
-                        <td className="py-3 px-4 tabular-specs text-[13px]">
-                          {horse.internalPriceMxn
-                            ? `$${horse.internalPriceMxn.toLocaleString('es-MX')} MXN`
+                        <td className="py-3 px-3 text-[12.5px] tabular-specs">
+                          {horse.buyerPhone || horse.buyerEmail ? (
+                            <div>
+                              {horse.buyerPhone && (
+                                <p className="text-tinta">{horse.buyerPhone}</p>
+                              )}
+                              {horse.buyerEmail && (
+                                <p className="text-[11px] text-tinta-diluida truncate max-w-[160px]">
+                                  {horse.buyerEmail}
+                                </p>
+                              )}
+                            </div>
+                          ) : (
+                            <span className="text-tinta-diluida">—</span>
+                          )}
+                        </td>
+                        <td className="py-3 px-3 tabular-specs text-[12.5px] text-tinta-diluida">
+                          {horse.status === 'sold'
+                            ? horse.soldAt || (horse.updatedAt || '').slice(0, 10) || '—'
                             : '—'}
                         </td>
-                        <td className="py-3 px-4">
+                        <td className="py-3 px-3 tabular-specs text-[12.5px]">
+                          {age}
+                        </td>
+                        <td className="py-3 px-3 tabular-specs text-[12.5px]">
+                          {horse.salePriceMxn
+                            ? `$${horse.salePriceMxn.toLocaleString('es-MX')} MXN`
+                            : horse.internalPriceMxn
+                              ? `$${horse.internalPriceMxn.toLocaleString('es-MX')} MXN`
+                              : '—'}
+                        </td>
+                        <td className="py-3 px-3">
                           <input
                             type="checkbox"
                             checked={horse.published}
@@ -893,15 +1079,14 @@ export function AdminDashboard({
                             className="w-4 h-4 accent-polder"
                           />
                         </td>
-                        <td className="py-3 px-4 tabular-specs font-medium">
+                        <td className="py-3 px-3 tabular-specs font-medium">
                           {leadsCount}
                         </td>
-                        <td className="py-3 px-4 text-right">
+                        <td className="py-3 px-3 text-right">
                           <div className="inline-flex items-center gap-2">
                             <button
                               type="button"
                               onClick={() => {
-                                setDeleteConfirmName('');
                                 setEditingHorse(structuredClone(horse));
                               }}
                               className="px-3 py-1.5 border border-tinta text-[11px] uppercase tracking-[0.14em] text-tinta hover:bg-tinta/5 rounded-[2px]"
@@ -1033,12 +1218,18 @@ export function AdminDashboard({
                       </label>
                       <select
                         value={editingHorse.status}
-                        onChange={(e) =>
+                        onChange={(e) => {
+                          const nextStatus = e.target.value as HorseStatus;
                           setEditingHorse({
                             ...editingHorse,
-                            status: e.target.value as HorseStatus,
-                          })
-                        }
+                            status: nextStatus,
+                            soldAt:
+                              nextStatus === 'sold'
+                                ? editingHorse.soldAt ||
+                                  new Date().toISOString().slice(0, 10)
+                                : null,
+                          });
+                        }}
                         className="w-full h-10 px-3 bg-niebla border border-linea text-[14px] font-medium"
                       >
                         <option value="available">Disponible</option>
@@ -1372,10 +1563,151 @@ export function AdminDashboard({
                   </div>
                 </section>
 
-                {/* 5. Documentos Privados con Enlace Temporal Firmado (7 días) */}
+                {/* 5. Información del Cliente y Venta (PRIVADO — NUNCA PÚBLICO) */}
+                <section className="space-y-4 bg-arena/70 p-5 border border-linea">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="eyebrow">
+                      5. INFORMACIÓN DEL CLIENTE / VENTA (PRIVADO — NUNCA SE EXPONE AL PÚBLICO)
+                    </p>
+                    {editingHorse.status === 'sold' && (
+                      <span className="text-[11px] uppercase tracking-[0.14em] text-bronce font-semibold">
+                        Visible 30 días en sitio · Vendido en FB/IG
+                      </span>
+                    )}
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Nombre del cliente
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Ej. Ing. Carlos Méndez"
+                        value={editingHorse.buyerName || ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            buyerName: e.target.value || null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px]"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Teléfono / WhatsApp del cliente
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Ej. +52 33 1234 5678"
+                        value={editingHorse.buyerPhone || ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            buyerPhone: e.target.value || null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px] tabular-specs"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Ciudad / Rancho del cliente
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Ej. Querétaro, Qro."
+                        value={editingHorse.buyerCity || ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            buyerCity: e.target.value || null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px]"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Correo del cliente (opcional)
+                      </label>
+                      <input
+                        type="email"
+                        placeholder="cliente@correo.com"
+                        value={editingHorse.buyerEmail || ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            buyerEmail: e.target.value || null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px]"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Fecha de venta (regla 30 días)
+                      </label>
+                      <input
+                        type="date"
+                        value={editingHorse.soldAt || ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            soldAt: e.target.value || null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px] tabular-specs"
+                      />
+                    </div>
+                    <div>
+                      <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                        Precio final de cierre MXN
+                      </label>
+                      <input
+                        type="number"
+                        placeholder="Opcional"
+                        value={editingHorse.salePriceMxn ?? ''}
+                        onChange={(e) =>
+                          setEditingHorse({
+                            ...editingHorse,
+                            salePriceMxn: e.target.value
+                              ? Number(e.target.value)
+                              : null,
+                          })
+                        }
+                        className="w-full h-10 px-3 bg-niebla border border-linea text-[14px] tabular-specs"
+                      />
+                    </div>
+                  </div>
+
+                  <div>
+                    <label className="block text-[11px] uppercase tracking-[0.14em] text-tinta-diluida mb-1">
+                      Notas del cliente / entrega / pagos
+                    </label>
+                    <textarea
+                      rows={2}
+                      placeholder="Ej. Entregado con pasaporte KFPS original, traslado confirmado a..."
+                      value={editingHorse.saleNotes || ''}
+                      onChange={(e) =>
+                        setEditingHorse({
+                          ...editingHorse,
+                          saleNotes: e.target.value || null,
+                        })
+                      }
+                      className="w-full p-3 bg-niebla border border-linea text-[13.5px]"
+                    />
+                  </div>
+                </section>
+
+                {/* 6. Documentos Privados con Enlace Temporal Firmado (7 días) */}
                 <section className="space-y-3">
                   <p className="eyebrow border-b border-linea pb-2">
-                    5. DOCUMENTOS PRIVADOS (ENLACE TEMPORAL FIRMADO · EXPIRA EN 7 DÍAS)
+                    6. DOCUMENTOS PRIVADOS (ENLACE TEMPORAL FIRMADO · EXPIRA EN 7 DÍAS)
                   </p>
                   {editingHorse.privateDocuments.length === 0 ? (
                     <p className="text-[13px] text-tinta-diluida">
@@ -1421,8 +1753,8 @@ export function AdminDashboard({
                   )}
                 </section>
 
-                {/* 6. Archivar o Eliminar definitivo (Solo Admin escribiendo el nombre) */}
-                <section className="pt-4 border-t border-linea flex flex-col gap-4">
+                {/* 7. Archivar (Historial protegido: los ejemplares jamás se eliminan del panel) */}
+                <section className="pt-4 border-t border-linea flex flex-col gap-3">
                   <div className="flex flex-wrap items-center justify-between gap-4">
                     <button
                       type="button"
@@ -1441,36 +1773,14 @@ export function AdminDashboard({
                       className="inline-flex items-center gap-1.5 px-4 py-2 border border-linea text-[11px] uppercase tracking-[0.16em] text-tinta-diluida hover:text-tinta"
                     >
                       <Archive className="w-3.5 h-3.5" />
-                      <span>Archivar (conserva historial y leads)</span>
+                      <span>Archivar (conserva historial y datos del cliente)</span>
                     </button>
 
-                    {role === 'admin' && (
-                      <div className="flex items-center gap-2">
-                        <input
-                          type="text"
-                          value={deleteConfirmName}
-                          onChange={(e) => setDeleteConfirmName(e.target.value)}
-                          placeholder={`Escriba "${editingHorse.name}" para borrar`}
-                          className="h-9 px-3 bg-niebla border border-linea text-[12px]"
-                        />
-                        <button
-                          type="button"
-                          disabled={deleteConfirmName !== editingHorse.name}
-                          onClick={async () => {
-                            await callAdminApi({
-                              action: 'delete_horse',
-                              horseId: editingHorse.id,
-                            });
-                            setEditingHorse(null);
-                            showNotice(`${editingHorse.name} eliminado`);
-                          }}
-                          className="inline-flex items-center gap-1.5 h-9 px-3 border border-tinta text-[11px] uppercase tracking-[0.14em] disabled:opacity-40"
-                        >
-                          <Trash2 className="w-3.5 h-3.5" />
-                          <span>Borrar definitivo</span>
-                        </button>
-                      </div>
-                    )}
+                    <p className="text-[12px] text-tinta-diluida max-w-md">
+                      <strong className="text-tinta">Historial protegido:</strong>{' '}
+                      los ejemplares jamás se eliminan del panel. Al marcar como{' '}
+                      <em>Vendido</em>, permanece 30 días en el sitio público, se oculta automáticamente después y queda marcado como Vendido en Facebook e Instagram.
+                    </p>
                   </div>
                 </section>
               </div>

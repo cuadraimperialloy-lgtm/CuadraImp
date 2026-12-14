@@ -65,7 +65,18 @@ export async function POST(req: NextRequest) {
     if (action === 'save_horse') {
       const horse: AdminHorse = body.horse;
       const existingIndex = db.horses.findIndex((h) => h.id === horse.id);
-      horse.updatedAt = new Date().toISOString();
+      const nowIso = new Date().toISOString();
+      const todayYmd = nowIso.slice(0, 10);
+      horse.updatedAt = nowIso;
+
+      // Auto-manage soldAt for the 30-day public visibility rule
+      if (horse.status === 'sold') {
+        const previousSoldAt =
+          existingIndex >= 0 ? db.horses[existingIndex].soldAt : null;
+        horse.soldAt = horse.soldAt || previousSoldAt || todayYmd;
+      } else {
+        horse.soldAt = null;
+      }
 
       if (existingIndex >= 0) {
         const previous = db.horses[existingIndex];
@@ -76,7 +87,7 @@ export async function POST(req: NextRequest) {
           action: 'UPDATE_HORSE',
           entityType: 'horse',
           entityId: horse.id,
-          summary: `Actualizó ejemplar ${horse.name} (${horse.code}) · Estado: ${previous.status} → ${horse.status}`,
+          summary: `Actualizó ejemplar ${horse.name} (${horse.code}) · Estado: ${previous.status} → ${horse.status}${horse.buyerName ? ` · Cliente: ${horse.buyerName}` : ''}`,
         });
       } else {
         db.horses.push(horse);
@@ -92,6 +103,8 @@ export async function POST(req: NextRequest) {
 
       writeDatabase(db);
       revalidatePath('/', 'layout');
+      revalidatePath('/api/catalog/facebook');
+      revalidatePath('/api/catalog/facebook.xml');
       await syncDatabaseToGitHub(
         db,
         `cms(horse): update ${horse.name} (${horse.code}) [${horse.status}]`
@@ -100,32 +113,13 @@ export async function POST(req: NextRequest) {
     }
 
     if (action === 'delete_horse') {
-      if (role !== 'admin') {
-        return NextResponse.json(
-          { error: 'El rol Ventas no tiene permiso para borrar caballos.' },
-          { status: 403 }
-        );
-      }
-      const { horseId } = body;
-      const target = db.horses.find((h) => h.id === horseId);
-      if (target) {
-        db.horses = db.horses.filter((h) => h.id !== horseId);
-        appendAuditLog(db, {
-          actor,
-          role,
-          action: 'DELETE_HORSE',
-          entityType: 'horse',
-          entityId: horseId,
-          summary: `Eliminó definitivamente el ejemplar ${target.name} (${target.code})`,
-        });
-        writeDatabase(db);
-        revalidatePath('/', 'layout');
-        await syncDatabaseToGitHub(
-          db,
-          `cms(horse): delete ${target.name} (${target.code})`
-        );
-      }
-      return NextResponse.json({ ok: true, db });
+      return NextResponse.json(
+        {
+          error:
+            'Por política de historial de Cuadra Imperial Loy, los ejemplares jamás se eliminan del panel. Cambie su estado a Vendido o Archivado.',
+        },
+        { status: 403 }
+      );
     }
 
     if (action === 'reorder_horses') {
